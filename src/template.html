@@ -46,14 +46,14 @@
   <script type="application/ld+json">{{json:seo.jsonLd}}</script>
   {{/if}}
   <style data-critical-css>{{criticalCss}}</style>
-  <link rel="preload" href="{{assetPrefix}}style.css?v=20260901-mobile-nav-1" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="{{assetPrefix}}style.css?v=20261206-education-title" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <link rel="stylesheet" href="{{assetPrefix}}devices.min.css" media="print" onload="this.onload=null;this.media='all'">
   <noscript>
-    <link rel="stylesheet" href="{{assetPrefix}}style.css?v=20260901-mobile-nav-1">
+    <link rel="stylesheet" href="{{assetPrefix}}style.css?v=20261206-education-title">
     <link rel="stylesheet" href="{{assetPrefix}}devices.min.css">
   </noscript>
 </head>
-<body>
+<body class="portfolio-home">
 
   <a href="#main-content" class="skip-link" data-content="a11y.skip"></a>
 
@@ -69,11 +69,11 @@
         <span class="nav-logo-text">{{text:shared.name}}</span>
       </a>
       <nav class="nav-links" aria-label="" data-content-aria-label="nav.primaryAria">
-        <a href="#services" data-content="nav.items.0.label"></a>
+        {{servicesNav:desktop}}
         <a href="#process" data-content="nav.items.4.label"></a>
         <a href="#about" data-content="nav.items.2.label"></a>
         <a href="#experience-education" data-content="nav.items.3.label"></a>
-        <a href="#projects" data-content="nav.items.1.label"></a>
+        <a href="#featured-projects" data-content="nav.items.1.label"></a>
         <a href="#contact" data-content="nav.items.5.label"></a>
       </nav>
       <div class="nav-right">
@@ -106,28 +106,23 @@
             </svg>
           </button>
         </div>
-        <div class="nav-mobile-utility">
-          <div class="nav-mobile-controls">
-            {{localeMenu:mobile}}
-          </div>
-          <a href="#contact" class="nav-mobile-cta" data-content="nav.cta"></a>
-        </div>
+        <a href="#contact" class="nav-mobile-cta" data-content="nav.cta"></a>
       </div>
       <div class="nav-mobile-links">
-        <a href="#services" class="nav-mobile-link" data-content="nav.items.0.label"></a>
+        {{servicesNav:mobile}}
         <a href="#process" class="nav-mobile-link" data-content="nav.items.4.label"></a>
         <a href="#about" class="nav-mobile-link" data-content="nav.items.2.label"></a>
         <a href="#experience-education" class="nav-mobile-link" data-content="nav.items.3.label"></a>
-        <a href="#projects" class="nav-mobile-link" data-content="nav.items.1.label"></a>
+        <a href="#featured-projects" class="nav-mobile-link" data-content="nav.items.1.label"></a>
         <a href="#contact" class="nav-mobile-link" data-content="nav.items.5.label"></a>
       </div>
     </div>
   </nav>
 
-  <main id="main-content" tabindex="-1">
+  <main id="main-content" tabindex="-1" data-section-overview="{{attr:sectionOverview.label}}">
 
   <!-- ═══ HERO ══════════════════════════════════════════════════════════ -->
-  <section class="hero" id="home" aria-labelledby="hero-heading">
+  <section class="hero" id="home" aria-labelledby="hero-heading" data-section-label="{{attr:sectionOverview.home}}">
     <div class="hero-orb hero-orb-1"></div>
     <div class="hero-orb hero-orb-2"></div>
     <div class="hero-orb hero-orb-3"></div>
@@ -151,7 +146,7 @@
         <p class="hero-desc scroll-line-reveal scroll-line-reveal-soft" data-line-reveal-source>{{text:hero.description.prefix}}<strong>{{text:hero.description.emphasis1}}</strong>{{text:hero.description.middle}}<strong>{{text:hero.description.emphasis2}}</strong>{{text:hero.description.suffix}}</p>
 
         <div class="hero-ctas">
-          <a href="#projects" class="btn btn-primary">
+          <a href="#featured-projects" class="btn btn-primary">
             <span data-content="hero.ctas.0.label"></span>
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </a>
@@ -160,23 +155,40 @@
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
           </a>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="hero-stats">
-          <div class="hero-stat">
-            <div class="hero-stat-value" data-content="hero.proof.0.value"></div>
-            <div class="hero-stat-label" data-content="hero.proof.0.label"></div>
+  <div class="divider" aria-hidden="true"></div>
+
+  <section class="portfolio-work" id="featured-projects" aria-labelledby="portfolio-work-title" data-section-label="{{attr:featuredProjects.title}}">
+    <div class="container">
+      <h2 id="portfolio-work-title" class="section-title shopify-enter"><span class="gradient-text">{{text:featuredProjects.title}}</span></h2>
+      <div class="portfolio-work-grid">
+        <a class="portfolio-work-card portfolio-work-residences shopify-enter" href="{{attr:serviceGuide.web.route}}#work">
+          <div class="portfolio-work-image">
+            <img src="{{assetPrefix}}projects/kg-dev-residences.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
           </div>
-          <div class="hero-stat-divider"></div>
-          <div class="hero-stat">
-            <div class="hero-stat-value" data-content="hero.proof.1.value"></div>
-            <div class="hero-stat-label" data-content="hero.proof.1.label"></div>
+          <div class="portfolio-work-copy">
+            <div>
+              <h3>KG-DEV Residences</h3>
+              <p>{{text:featuredProjects.residences}}</p>
+            </div>
+            <span class="portfolio-work-arrow" aria-hidden="true">↗</span>
           </div>
-          <div class="hero-stat-divider"></div>
-          <div class="hero-stat">
-            <div class="hero-stat-value" data-content="hero.proof.2.value"></div>
-            <div class="hero-stat-label" data-content="hero.proof.2.label"></div>
+        </a>
+        <a class="portfolio-work-card portfolio-work-mystar shopify-enter" href="{{attr:serviceGuide.shopify.route}}#work">
+          <div class="portfolio-work-image">
+            <img src="{{assetPrefix}}projects/mystar-storefront.webp?v=20261205-crop" alt="" width="1440" height="838" loading="lazy" decoding="async">
           </div>
-        </div>
+          <div class="portfolio-work-copy">
+            <div>
+              <h3>MyStar</h3>
+              <p>{{text:featuredProjects.mystar}}</p>
+            </div>
+            <span class="portfolio-work-arrow" aria-hidden="true">↗</span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
@@ -184,123 +196,138 @@
   <div class="divider" aria-hidden="true"></div>
 
   <!-- ═══ SERVICES ══════════════════════════════════════════════════════ -->
-  <section class="services section" id="services" aria-labelledby="services-title" data-premium-section>
+  <section class="services section" id="services" aria-labelledby="services-title" data-section-label="{{attr:sectionOverview.services}}" data-premium-section>
     <div class="container">
       <div class="services-shell">
         <header class="services-header">
-          <div class="section-label reveal" data-content="services.label"></div>
+          <div class="section-label section-overview-label reveal" data-content="sectionOverview.services"></div>
           <div class="services-intro-grid">
-            <h2 class="section-title reveal reveal-delay-1" id="services-title" data-content="services.title"></h2>
+            <h2 class="section-title reveal reveal-delay-1" id="services-title">{{heading:services}}</h2>
             <p class="services-intro reveal reveal-delay-2" data-content="services.intro"></p>
           </div>
         </header>
 
         <div class="services-offers">
-          <article class="service-offer service-offer-websites reveal">
-            <div class="service-offer-identity">
-              <div class="service-offer-topline">
-                <div class="service-offer-eyebrow" data-content="services.items.0.eyebrow"></div>
-                <span class="service-offer-icon cyan" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M7 6.5h.01M10 6.5h.01"/><path d="m8 15 2-2 2 2 4-4"/>
-                  </svg>
-                </span>
-              </div>
-              <h3 class="service-offer-title" data-content="services.items.0.title"></h3>
-              <p class="service-offer-positioning" data-content="services.items.0.description"></p>
+          <article class="service-offer service-offer-websites shopify-enter">
+            <div class="service-offer-topline">
+              <div class="service-offer-eyebrow" data-content="services.items.0.eyebrow"></div>
+              <span class="service-offer-icon cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M7 6.5h.01M10 6.5h.01"/><path d="m8 15 2-2 2 2 4-4"/>
+                </svg>
+              </span>
             </div>
-            <div class="service-offer-details">
-              <div class="service-offer-best-for">
-                <p class="service-offer-group-label" data-content="services.groupLabels.bestFor"></p>
-                <ul class="service-offer-points">
-                  <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.0.points.0.label"></span></li>
-                  <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.0.points.1.label"></span></li>
-                  <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.0.points.2.label"></span></li>
-                </ul>
-              </div>
-              <div class="service-offer-value">
-                <p class="service-offer-group-label" data-content="services.groupLabels.whatYouGet"></p>
-                <p class="service-offer-solution" data-content="services.items.0.solution"></p>
-              </div>
-            </div>
-          </article>
-
-          <article class="service-offer service-offer-products reveal">
-            <div class="service-offer-identity">
-              <div class="service-offer-topline">
-                <div class="service-offer-eyebrow" data-content="services.items.1.eyebrow"></div>
-                <span class="service-offer-icon purple" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/>
-                  </svg>
-                </span>
-              </div>
-              <h3 class="service-offer-title" data-content="services.items.1.title"></h3>
-              <p class="service-offer-positioning" data-content="services.items.1.description"></p>
-            </div>
-            <div class="service-offer-details">
-              <div class="service-offer-best-for">
-                <p class="service-offer-group-label" data-content="services.groupLabels.bestFor"></p>
-                <ul class="service-offer-points">
-                  <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.1.points.0.label"></span></li>
-                  <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.1.points.1.label"></span></li>
-                  <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.1.points.2.label"></span></li>
-                </ul>
-              </div>
-              <div class="service-offer-value">
-                <p class="service-offer-group-label" data-content="services.groupLabels.whatYouGet"></p>
-                <p class="service-offer-solution" data-content="services.items.1.solution"></p>
+            <h3 class="service-offer-title" id="service-offer-title-0"><a href="{{attr:serviceGuide.web.route}}">{{text:services.items.0.title}}</a></h3>
+            <p class="service-offer-positioning" data-content="services.items.0.description"></p>
+            <div class="service-offer-disclosure">
+              <button class="service-offer-toggle service-offer-group-label" type="button" aria-expanded="false" aria-controls="service-offer-details-0" data-content="services.groupLabels.moreInfo" hidden></button>
+              <div class="service-offer-details" id="service-offer-details-0">
+                <div class="service-offer-best-for">
+                  <p class="service-offer-group-label" data-content="services.groupLabels.bestFor"></p>
+                  <ul class="service-offer-points">
+                    <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.0.points.0.label"></span></li>
+                    <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.0.points.1.label"></span></li>
+                    <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.0.points.2.label"></span></li>
+                  </ul>
+                </div>
+                <div class="service-offer-value">
+                  <p class="service-offer-group-label" data-content="services.groupLabels.whatYouGet"></p>
+                  <p class="service-offer-solution" data-content="services.items.0.solution"></p>
+                </div>
               </div>
             </div>
           </article>
 
-          <article class="service-offer service-offer-commerce reveal">
-            <div class="service-offer-identity">
-              <div class="service-offer-topline">
-                <div class="service-offer-eyebrow" data-content="services.items.2.eyebrow"></div>
-                <span class="service-offer-icon violet" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/><path d="M9 14h6"/>
-                  </svg>
-                </span>
-              </div>
-              <h3 class="service-offer-title" data-content="services.items.2.title"></h3>
-              <p class="service-offer-positioning" data-content="services.items.2.description"></p>
+          <article class="service-offer service-offer-products shopify-enter">
+            <div class="service-offer-topline">
+              <div class="service-offer-eyebrow" data-content="services.items.1.eyebrow"></div>
+              <span class="service-offer-icon purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/>
+                </svg>
+              </span>
             </div>
-            <div class="service-offer-details">
-              <div class="service-offer-best-for">
-                <p class="service-offer-group-label" data-content="services.groupLabels.bestFor"></p>
-                <ul class="service-offer-points">
-                  <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.2.points.0.label"></span></li>
-                  <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.2.points.1.label"></span></li>
-                  <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.2.points.2.label"></span></li>
-                </ul>
+            <h3 class="service-offer-title" id="service-offer-title-1" data-content="services.items.1.title"></h3>
+            <p class="service-offer-positioning" data-content="services.items.1.description"></p>
+            <div class="service-offer-disclosure">
+              <button class="service-offer-toggle service-offer-group-label" type="button" aria-expanded="false" aria-controls="service-offer-details-1" data-content="services.groupLabels.moreInfo" hidden></button>
+              <div class="service-offer-details" id="service-offer-details-1">
+                <div class="service-offer-best-for">
+                  <p class="service-offer-group-label" data-content="services.groupLabels.bestFor"></p>
+                  <ul class="service-offer-points">
+                    <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.1.points.0.label"></span></li>
+                    <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.1.points.1.label"></span></li>
+                    <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.1.points.2.label"></span></li>
+                  </ul>
+                </div>
+                <div class="service-offer-value">
+                  <p class="service-offer-group-label" data-content="services.groupLabels.whatYouGet"></p>
+                  <p class="service-offer-solution" data-content="services.items.1.solution"></p>
+                </div>
               </div>
-              <div class="service-offer-value">
-                <p class="service-offer-group-label" data-content="services.groupLabels.whatYouGet"></p>
-                <p class="service-offer-solution" data-content="services.items.2.solution"></p>
+            </div>
+          </article>
+
+          <article class="service-offer service-offer-commerce shopify-enter">
+            <div class="service-offer-topline">
+              <div class="service-offer-eyebrow" data-content="services.items.2.eyebrow"></div>
+              <span class="service-offer-icon violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/><path d="M9 14h6"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="service-offer-title" id="service-offer-title-2"><a href="{{attr:serviceGuide.shopify.route}}">{{text:services.items.2.title}}</a></h3>
+            <p class="service-offer-positioning" data-content="services.items.2.description"></p>
+            <div class="service-offer-disclosure">
+              <button class="service-offer-toggle service-offer-group-label" type="button" aria-expanded="false" aria-controls="service-offer-details-2" data-content="services.groupLabels.moreInfo" hidden></button>
+              <div class="service-offer-details" id="service-offer-details-2">
+                <div class="service-offer-best-for">
+                  <p class="service-offer-group-label" data-content="services.groupLabels.bestFor"></p>
+                  <ul class="service-offer-points">
+                    <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.2.points.0.label"></span></li>
+                    <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.2.points.1.label"></span></li>
+                    <li class="service-offer-point"><span class="service-offer-point-dot" aria-hidden="true"></span><span data-content="services.items.2.points.2.label"></span></li>
+                  </ul>
+                </div>
+                <div class="service-offer-value">
+                  <p class="service-offer-group-label" data-content="services.groupLabels.whatYouGet"></p>
+                  <p class="service-offer-solution" data-content="services.items.2.solution"></p>
+                </div>
               </div>
             </div>
           </article>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <footer class="services-footer reveal">
-          <div class="services-expertise">
-            <p class="services-expertise-label" data-content="services.expertise.label"></p>
-            <ul class="services-capabilities" data-content-aria-label="services.expertise.ariaLabel">
-              <li class="services-capability" data-content="services.expertise.items.0.label"></li>
-              <li class="services-capability" data-content="services.expertise.items.1.label"></li>
-              <li class="services-capability" data-content="services.expertise.items.2.label"></li>
-              <li class="services-capability" data-content="services.expertise.items.3.label"></li>
-              <li class="services-capability" data-content="services.expertise.items.4.label"></li>
-              <li class="services-capability" data-content="services.expertise.items.5.label"></li>
-            </ul>
+  <div class="divider" aria-hidden="true"></div>
+
+  <section class="service-guide section" id="vise-o-uslugama" aria-labelledby="service-guide-title">
+    <div class="container">
+      <h2 class="section-title" id="service-guide-title" data-content="services.guide.title"></h2>
+      <div class="service-guide-grid">
+        <a class="service-guide-link service-guide-link-shopify" href="{{attr:serviceGuide.shopify.route}}" aria-labelledby="service-guide-shopify">
+          <span class="service-guide-icon" aria-hidden="true">
+            <span class="nav-services-icon"><img src="{{assetPrefix}}brand/shopify-logo-inverted-primary.svg" alt="" width="84" height="24" loading="lazy" decoding="async"></span>
+          </span>
+          <div class="service-guide-copy">
+            <h3 id="service-guide-shopify" data-content="serviceGuide.shopify.title"></h3>
+            <p data-content="services.guide.shopify"></p>
           </div>
-          <a href="#contact" class="btn btn-primary services-cta">
-            <span data-content="services.cta"></span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
-        </footer>
+          <span class="service-guide-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="service-guide-link" href="{{attr:serviceGuide.web.route}}" aria-labelledby="service-guide-web">
+          <span class="service-guide-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m7.5 7-5 5 5 5m9-10 5 5-5 5m-3-12-3 14"/></svg>
+          </span>
+          <div class="service-guide-copy">
+            <h3 id="service-guide-web" data-content="serviceGuide.web.title"></h3>
+            <p data-content="services.guide.web"></p>
+          </div>
+          <span class="service-guide-arrow" aria-hidden="true">→</span>
+        </a>
       </div>
     </div>
   </section>
@@ -308,57 +335,58 @@
   <div class="divider" aria-hidden="true"></div>
 
   <!-- ═══ PROCESS ════════════════════════════════════════════════════════ -->
-  <section class="experience process-section section" id="process" aria-labelledby="process-title" data-premium-section>
+  <section class="experience process-section section" id="process" aria-labelledby="process-title" data-section-label="{{attr:sectionOverview.process}}">
     <div class="container">
       <div class="process-editorial">
         <header class="process-header">
-          <div class="section-label" data-content="process.label"></div>
+          <div class="section-label section-overview-label" data-content="sectionOverview.process"></div>
           <div class="process-header-row">
-            <h2 class="section-title" id="process-title" data-content="process.title"></h2>
-            <p class="process-intro" data-content="process.intro"></p>
+            <h2 class="section-title" id="process-title">{{heading:process}}</h2>
+            <p class="section-lead" data-content="process.intro"></p>
           </div>
         </header>
 
-        <ol class="process-flow">
-          <li class="process-flow-item">
-            <div class="process-step-marker" aria-hidden="true">
-              <span class="process-step-number">01</span>
-            </div>
-            <div class="process-step-content">
-              <h3 class="process-step-title" data-content="process.steps.0.title"></h3>
-              <p class="process-step-description" data-content="process.steps.0.description"></p>
-            </div>
-          </li>
-          <li class="process-flow-item">
-            <div class="process-step-marker" aria-hidden="true">
-              <span class="process-step-number">02</span>
-            </div>
-            <div class="process-step-content">
-              <h3 class="process-step-title" data-content="process.steps.1.title"></h3>
-              <p class="process-step-description" data-content="process.steps.1.description"></p>
-            </div>
-          </li>
-          <li class="process-flow-item">
-            <div class="process-step-marker" aria-hidden="true">
-              <span class="process-step-number">03</span>
-            </div>
-            <div class="process-step-content">
-              <h3 class="process-step-title" data-content="process.steps.2.title"></h3>
-              <p class="process-step-description" data-content="process.steps.2.description"></p>
-            </div>
-          </li>
-          <li class="process-flow-item">
-            <div class="process-step-marker" aria-hidden="true">
-              <span class="process-step-number">04</span>
-            </div>
-            <div class="process-step-content">
-              <h3 class="process-step-title" data-content="process.steps.3.title"></h3>
-              <p class="process-step-description" data-content="process.steps.3.description"></p>
-            </div>
-          </li>
-        </ol>
-
-        <p class="process-support-note" data-content="process.support"></p>
+        <div class="process-body">
+          <ol class="process-flow" role="list">
+            <li class="process-flow-item">
+              <div class="process-step-marker" aria-hidden="true">
+                <span class="process-step-number">01</span>
+              </div>
+              <div class="process-step-content">
+                <h3 class="process-step-title" data-content="process.steps.0.title"></h3>
+                <p class="process-step-description" data-content="process.steps.0.description"></p>
+              </div>
+            </li>
+            <li class="process-flow-item">
+              <div class="process-step-marker" aria-hidden="true">
+                <span class="process-step-number">02</span>
+              </div>
+              <div class="process-step-content">
+                <h3 class="process-step-title" data-content="process.steps.1.title"></h3>
+                <p class="process-step-description" data-content="process.steps.1.description"></p>
+              </div>
+            </li>
+            <li class="process-flow-item">
+              <div class="process-step-marker" aria-hidden="true">
+                <span class="process-step-number">03</span>
+              </div>
+              <div class="process-step-content">
+                <h3 class="process-step-title" data-content="process.steps.2.title"></h3>
+                <p class="process-step-description" data-content="process.steps.2.description"></p>
+              </div>
+            </li>
+            <li class="process-flow-item">
+              <div class="process-step-marker" aria-hidden="true">
+                <span class="process-step-number">04</span>
+              </div>
+              <div class="process-step-content">
+                <h3 class="process-step-title" data-content="process.steps.3.title"></h3>
+                <p class="process-step-description" data-content="process.steps.3.description"></p>
+              </div>
+            </li>
+          </ol>
+          <p class="process-support-note" data-content="process.support"></p>
+        </div>
       </div>
     </div>
   </section>
@@ -366,17 +394,17 @@
   <div class="divider" aria-hidden="true"></div>
 
   <!-- ═══ ABOUT ═════════════════════════════════════════════════════════ -->
-  <section class="about section" id="about" aria-labelledby="about-title" data-premium-section>
+  <section class="about section" id="about" aria-labelledby="about-title" data-section-label="{{attr:sectionOverview.about}}">
     <div class="container">
       <div class="about-editorial">
         <header class="about-header">
-          <div class="section-label reveal" data-content="about.label"></div>
-          <h2 class="section-title reveal reveal-delay-1" id="about-title" data-content="about.title"></h2>
+          <div class="section-label section-overview-label reveal" data-content="sectionOverview.about"></div>
+          <h2 class="section-title reveal reveal-delay-1" id="about-title">{{heading:about}}</h2>
           <p class="about-intro reveal reveal-delay-2" data-content="about.intro"></p>
         </header>
 
         <div class="about-body">
-          <div class="about-portrait reveal reveal-delay-2">
+          <div class="about-portrait shopify-enter">
             <div class="about-avatar">
               <div class="about-avatar-inner">
                 <div class="about-avatar-aura" aria-hidden="true"></div>
@@ -407,38 +435,35 @@
           </div>
 
           <div class="about-values">
-            <ol class="about-differentiators">
+            <ul class="about-differentiators" role="list">
               <li class="about-differentiator reveal reveal-delay-2">
-                <span class="about-differentiator-number" aria-hidden="true">01</span>
                 <div class="about-differentiator-content">
                   <h3 data-content="about.differentiators.0.title"></h3>
                   <p data-content="about.differentiators.0.description"></p>
                 </div>
               </li>
               <li class="about-differentiator reveal reveal-delay-3">
-                <span class="about-differentiator-number" aria-hidden="true">02</span>
                 <div class="about-differentiator-content">
                   <h3 data-content="about.differentiators.1.title"></h3>
                   <p data-content="about.differentiators.1.description"></p>
                 </div>
               </li>
               <li class="about-differentiator reveal reveal-delay-4">
-                <span class="about-differentiator-number" aria-hidden="true">03</span>
                 <div class="about-differentiator-content">
                   <h3 data-content="about.differentiators.2.title"></h3>
                   <p data-content="about.differentiators.2.description"></p>
                 </div>
               </li>
               <li class="about-differentiator reveal reveal-delay-5">
-                <span class="about-differentiator-number" aria-hidden="true">04</span>
                 <div class="about-differentiator-content">
                   <h3 data-content="about.differentiators.3.title"></h3>
                   <p data-content="about.differentiators.3.description"></p>
                 </div>
               </li>
-            </ol>
+            </ul>
 
             <p class="about-credibility reveal reveal-delay-5"><strong>{{text:about.credibility.emphasis}}</strong>{{text:about.credibility.remainder}}</p>
+            <a class="about-experience-link" href="#experience-education">{{text:about.experienceLink}} <span aria-hidden="true">↓</span></a>
           </div>
         </div>
       </div>
@@ -448,22 +473,23 @@
   <div class="divider" aria-hidden="true"></div>
 
   <!-- ═══ EXPERIENCE & EDUCATION ════════════════════════════════════════ -->
-  <section class="credibility-chapter section" id="experience-education" aria-labelledby="credibility-title" data-premium-section>
+  <section class="credibility-chapter section" id="experience-education" aria-labelledby="credibility-title" data-section-label="{{attr:sectionOverview.experience}}" data-premium-section>
     <div class="container">
       <header class="credibility-chapter-header">
-        <div class="section-label reveal" data-content="credibility.label"></div>
-        <h2 class="section-title reveal reveal-delay-1" id="credibility-title" data-content="credibility.title"></h2>
-        <p class="section-subtitle reveal reveal-delay-2" data-content="credibility.intro"></p>
+        <div class="section-label section-overview-label" data-content="sectionOverview.experience"></div>
+        <h2 class="section-title" id="credibility-title">{{heading:credibility}}</h2>
+        <p class="section-subtitle" data-content="credibility.intro"></p>
       </header>
 
-      <section class="credibility-subsection credibility-professional" aria-labelledby="professional-experience-title">
-        <header class="credibility-subsection-header reveal">
-          <span class="credibility-subsection-index" aria-hidden="true">01</span>
-          <h3 id="professional-experience-title" data-content="credibility.experienceTitle"></h3>
+      <section class="credibility-subsection credibility-professional" aria-labelledby="professional-experience">
+        <header class="credibility-subsection-header">
+          <h3 class="section-title" id="professional-experience" tabindex="-1">{{heading:credibility.experience}}</h3>
+          <p class="section-lead" data-content="credibility.experience.intro"></p>
         </header>
 
-        <div class="current-role-grid">
-          <article class="professional-role professional-role--codersy reveal">
+        <div class="professional-roles">
+          <article class="professional-role">
+            <span class="professional-role-marker" aria-hidden="true"></span>
             <header class="professional-role-header">
               <div class="credibility-brand-mark">
                 <img src="https://www.codersy.com/favicon/favicon-32x32.png" alt="" width="32" height="32" loading="lazy" decoding="async" />
@@ -472,20 +498,23 @@
                 <h4 data-content="credibility.roles.0.company"></h4>
                 <p data-content="credibility.roles.0.context"></p>
               </div>
-              <span class="credibility-current" data-content="credibility.current"></span>
             </header>
-            <div class="professional-role-primary">
-              <p class="professional-role-title" data-content="credibility.roles.0.role"></p>
+            <div class="professional-role-position professional-role-position--current">
+              <div class="professional-role-heading">
+                <span class="professional-role-status" data-content="credibility.currentRole"></span>
+                <h5 class="professional-role-title" data-content="credibility.roles.0.role"></h5>
+              </div>
               <p class="credibility-date">
                 <time datetime="2024-12" data-content="credibility.roles.0.start"></time>
-                <span aria-hidden="true"> - </span>
-                <span data-content="credibility.present"></span>
+                <span aria-hidden="true"> – </span>
+                <span class="professional-role-present" data-content="credibility.present"></span>
               </p>
             </div>
             <p class="professional-role-description" data-content="credibility.roles.0.description"></p>
           </article>
 
-          <article class="professional-role professional-role--bvk reveal reveal-delay-1">
+          <article class="professional-role">
+            <span class="professional-role-marker" aria-hidden="true"></span>
             <header class="professional-role-header">
               <div class="credibility-brand-mark credibility-brand-mark--bvk">
                 <img src="{{assetPrefix}}logo-bvk-128.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
@@ -494,135 +523,132 @@
                 <h4 data-content="credibility.roles.1.company"></h4>
                 <p data-content="credibility.roles.1.context"></p>
               </div>
-              <span class="credibility-current" data-content="credibility.current"></span>
             </header>
-
-            <ol class="role-progression">
-              <li class="role-progression-item role-progression-item--current">
-                <span class="role-progression-marker" aria-hidden="true"></span>
-                <div>
-                  <p class="professional-role-title" data-content="credibility.roles.1.progression.0.role"></p>
-                  <p class="credibility-date">
-                    <time datetime="2025-10" data-content="credibility.roles.1.progression.0.start"></time>
-                    <span aria-hidden="true"> - </span>
-                    <span data-content="credibility.present"></span>
-                  </p>
-                </div>
-              </li>
-              <li class="role-progression-item">
-                <span class="role-progression-marker" aria-hidden="true"></span>
-                <div>
-                  <p class="professional-role-title" data-content="credibility.roles.1.progression.1.role"></p>
-                  <p class="credibility-date">
-                    <time datetime="2023-10" data-content="credibility.roles.1.progression.1.start"></time>
-                    <span aria-hidden="true"> - </span>
-                    <time datetime="2025-10" data-content="credibility.roles.1.progression.1.end"></time>
-                  </p>
-                </div>
-              </li>
-            </ol>
+            <div class="professional-role-position professional-role-position--current">
+              <div class="professional-role-heading">
+                <span class="professional-role-status" data-content="credibility.currentRole"></span>
+                <h5 class="professional-role-title" data-content="credibility.roles.1.progression.0.role"></h5>
+              </div>
+              <p class="credibility-date">
+                <time datetime="2025-10" data-content="credibility.roles.1.progression.0.start"></time>
+                <span aria-hidden="true"> – </span>
+                <span class="professional-role-present" data-content="credibility.present"></span>
+              </p>
+            </div>
+            <div class="professional-role-position professional-role-previous">
+              <h5 data-content="credibility.roles.1.progression.1.role"></h5>
+              <p class="credibility-date">
+                <time datetime="2023-10" data-content="credibility.roles.1.progression.1.start"></time>
+                <span aria-hidden="true"> – </span>
+                <time datetime="2025-10" data-content="credibility.roles.1.progression.1.end"></time>
+              </p>
+            </div>
             <p class="professional-role-description" data-content="credibility.roles.1.description"></p>
           </article>
-        </div>
 
-        <article class="earlier-role-row reveal">
-          <div class="credibility-brand-mark credibility-brand-mark--nelt">
-            <img src="{{assetPrefix}}logo-nelt.jpg" alt="" width="226" height="223" loading="lazy" decoding="async" />
-          </div>
-          <div class="earlier-role-identity">
-            <span class="earlier-role-label" data-content="credibility.roles.2.label"></span>
-            <h4 data-content="credibility.roles.2.company"></h4>
-            <p class="professional-role-title" data-content="credibility.roles.2.role"></p>
-          </div>
-          <p class="credibility-date earlier-role-date">
-            <time datetime="2023-02" data-content="credibility.roles.2.start"></time>
-            <span aria-hidden="true"> - </span>
-            <time datetime="2023-07" data-content="credibility.roles.2.end"></time>
-          </p>
-          <p class="professional-role-description earlier-role-description" data-content="credibility.roles.2.description"></p>
-        </article>
-      </section>
-
-      <div class="credibility-transition" aria-hidden="true"></div>
-
-      <section class="credibility-subsection credibility-education" aria-labelledby="academic-distinction-title">
-        <header class="credibility-subsection-header credibility-education-header reveal">
-          <span class="credibility-subsection-index" aria-hidden="true">02</span>
-          <div>
-            <h3 id="academic-distinction-title" data-content="credibility.education.title"></h3>
-            <p data-content="credibility.education.intro"></p>
-          </div>
-        </header>
-
-        <article class="academic-feature reveal">
-          <div class="academic-degree">
-            <header class="academic-institution-header">
-              <div class="academic-brand-mark academic-brand-mark--its">
-                <img src="{{assetPrefix}}education-its-logo.svg" alt="" width="350" height="120" loading="lazy" decoding="async" />
+          <article class="professional-role">
+            <span class="professional-role-marker" aria-hidden="true"></span>
+            <header class="professional-role-header">
+              <div class="credibility-brand-mark credibility-brand-mark--nelt">
+                <img src="{{assetPrefix}}logo-nelt.jpg" alt="" width="226" height="223" loading="lazy" decoding="async" />
               </div>
-              <div>
-                <span class="academic-stage" data-content="credibility.education.its.stage"></span>
-                <h4 data-content="credibility.education.its.institution"></h4>
+              <div class="professional-role-identity">
+                <h4 data-content="credibility.roles.2.company"></h4>
+                <p data-content="credibility.roles.2.label"></p>
               </div>
             </header>
-            <p class="academic-degree-title" data-content="credibility.education.its.degree"></p>
-            <p class="credibility-date academic-date">
-              <time datetime="2022-10" data-content="credibility.education.its.start"></time>
-              <span aria-hidden="true"> - </span>
-              <time datetime="2024-09" data-content="credibility.education.its.end"></time>
-            </p>
-            <div class="academic-gpa">
-              <strong>{{text:shared.gpa.score}} <span>{{text:shared.gpa.scale}}</span></strong>
-              <span data-content="credibility.education.its.gpaLabel"></span>
+            <div class="professional-role-position">
+              <h5 class="professional-role-title" data-content="credibility.roles.2.role"></h5>
+              <p class="credibility-date">
+                <time datetime="2023-02" data-content="credibility.roles.2.start"></time>
+                <span aria-hidden="true"> – </span>
+                <time datetime="2023-07" data-content="credibility.roles.2.end"></time>
+              </p>
             </div>
+            <p class="professional-role-description" data-content="credibility.roles.2.description"></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="credibility-subsection credibility-education" aria-labelledby="academic-distinction">
+        <header class="credibility-subsection-header credibility-education-header">
+          <h3 class="section-title" id="academic-distinction" tabindex="-1">{{heading:credibility.education}}</h3>
+          <p data-content="credibility.education.intro"></p>
+        </header>
+
+        <div class="academic-layout">
+          <div class="academic-studies">
+            <article class="academic-study academic-study--master">
+              <header class="academic-institution-header">
+                <div class="academic-brand-mark academic-brand-mark--its">
+                  <img src="{{assetPrefix}}education-its-logo.svg" alt="" width="350" height="120" loading="lazy" decoding="async" />
+                </div>
+                <div>
+                  <span class="academic-stage" data-content="credibility.education.its.stage"></span>
+                  <h4 data-content="credibility.education.its.institution"></h4>
+                </div>
+              </header>
+              <p class="academic-degree-title" data-content="credibility.education.its.degree"></p>
+              <p class="credibility-date">
+                <time datetime="2022-10" data-content="credibility.education.its.start"></time>
+                <span aria-hidden="true"> – </span>
+                <time datetime="2024-09" data-content="credibility.education.its.end"></time>
+              </p>
+              <div class="academic-gpa">
+                <span data-content="credibility.education.its.gpaLabel"></span>
+                <strong>{{text:shared.gpa.score}} <span>{{text:shared.gpa.scale}}</span></strong>
+              </div>
+            </article>
+
+            <article class="academic-study" data-credentials-enter>
+              <header class="academic-institution-header">
+                <div class="academic-brand-mark">
+                  <img src="{{assetPrefix}}education-ict-logo.png" alt="" width="70" height="80" loading="lazy" decoding="async" />
+                </div>
+                <div>
+                  <span class="academic-stage" data-content="credibility.education.ict.stage"></span>
+                  <h4 data-content="credibility.education.ict.institution"></h4>
+                </div>
+              </header>
+              <p class="academic-degree-title" data-content="credibility.education.ict.degree"></p>
+              <p class="credibility-date">
+                <time datetime="2019-10" data-content="credibility.education.ict.start"></time>
+                <span aria-hidden="true"> – </span>
+                <time datetime="2022-09" data-content="credibility.education.ict.end"></time>
+              </p>
+              <p class="academic-foundation-description" data-content="credibility.education.ict.description"></p>
+            </article>
           </div>
 
-          <div class="recognition-groups">
-            <section class="recognition-group" aria-labelledby="recognition-2023-title">
-              <header class="recognition-group-header">
-                <span class="recognition-year">2023/24</span>
-                <h5 id="recognition-2023-title" data-content="credibility.education.recognitions.0.label"></h5>
-              </header>
-              <ul>
-                <li data-content="credibility.education.recognitions.0.items.0.label"></li>
-                <li data-content="credibility.education.recognitions.0.items.1.label"></li>
-                <li data-content="credibility.education.recognitions.0.items.2.label"></li>
-              </ul>
-              <a class="verification-link" href="{{attr:shared.urls.recognition2023}}" target="_blank" rel="noopener noreferrer" data-content="credibility.education.recognitions.0.verify" data-content-aria-label="credibility.education.recognitions.0.verifyAria"></a>
+          <section class="recognition-groups" aria-labelledby="recognitions-title">
+            <h4 id="recognitions-title" class="recognitions-title" data-content="credibility.education.recognitionsTitle"></h4>
+
+            <section class="recognition-group" aria-labelledby="recognition-2023-title" data-credentials-enter>
+              <span class="recognition-year">2023/24</span>
+              <div class="recognition-details">
+                <h5 id="recognition-2023-title" data-content="credibility.education.recognitions.0.items.0.label"></h5>
+                <p class="recognition-scope" data-content="credibility.education.recognitions.0.label"></p>
+                <ul>
+                  <li data-content="credibility.education.recognitions.0.items.1.label"></li>
+                  <li data-content="credibility.education.recognitions.0.items.2.label"></li>
+                </ul>
+                <a class="verification-link" href="{{attr:shared.urls.recognition2023}}" target="_blank" rel="noopener noreferrer" data-content="credibility.education.recognitions.0.verify" data-content-aria-label="credibility.education.recognitions.0.verifyAria"></a>
+              </div>
             </section>
 
-            <section class="recognition-group" aria-labelledby="recognition-2024-title">
-              <header class="recognition-group-header">
-                <span class="recognition-year">2024/25</span>
-                <h5 id="recognition-2024-title" data-content="credibility.education.recognitions.1.label"></h5>
-              </header>
-              <ul>
-                <li data-content="credibility.education.recognitions.1.items.0.label"></li>
-                <li data-content="credibility.education.recognitions.1.items.1.label"></li>
-              </ul>
-              <a class="verification-link" href="{{attr:shared.urls.recognition2024}}" target="_blank" rel="noopener noreferrer" data-content="credibility.education.recognitions.0.verify" data-content-aria-label="credibility.education.recognitions.1.verifyAria"></a>
+            <section class="recognition-group" aria-labelledby="recognition-2024-title" data-credentials-enter>
+              <span class="recognition-year">2024/25</span>
+              <div class="recognition-details">
+                <h5 id="recognition-2024-title" data-content="credibility.education.recognitions.1.items.0.label"></h5>
+                <p class="recognition-scope" data-content="credibility.education.recognitions.1.label"></p>
+                <ul>
+                  <li data-content="credibility.education.recognitions.1.items.1.label"></li>
+                </ul>
+                <a class="verification-link" href="{{attr:shared.urls.recognition2024}}" target="_blank" rel="noopener noreferrer" data-content="credibility.education.recognitions.1.verify" data-content-aria-label="credibility.education.recognitions.1.verifyAria"></a>
+              </div>
             </section>
-          </div>
-        </article>
-
-        <article class="academic-foundation-row reveal">
-          <div class="academic-brand-mark academic-brand-mark--ict">
-            <img src="{{assetPrefix}}education-ict-logo.png" alt="" width="70" height="80" loading="lazy" decoding="async" />
-          </div>
-          <div class="academic-foundation-identity">
-            <span class="academic-stage" data-content="credibility.education.ict.stage"></span>
-            <h4 data-content="credibility.education.ict.institution"></h4>
-          </div>
-          <div class="academic-foundation-degree">
-            <p data-content="credibility.education.ict.degree"></p>
-            <p class="credibility-date">
-              <time datetime="2019-10" data-content="credibility.education.ict.start"></time>
-              <span aria-hidden="true"> - </span>
-              <time datetime="2022-09" data-content="credibility.education.ict.end"></time>
-            </p>
-          </div>
-          <p class="academic-foundation-description" data-content="credibility.education.ict.description"></p>
-        </article>
+          </section>
+        </div>
       </section>
     </div>
   </section>
@@ -631,227 +657,33 @@
 
   <div class="divider" aria-hidden="true"></div>
 
-  <!-- ═══ PROJECTS ══════════════════════════════════════════════════════ -->
-  <section class="projects section" id="projects" aria-labelledby="projects-title" data-premium-section>
-    <div class="container">
-      <header class="case-study-intro">
-        <div class="section-label reveal" data-content="projects.label"></div>
-        <div class="case-study-intro-grid">
-          <div>
-            <h2 class="section-title reveal reveal-delay-1" id="projects-title" data-content="projects.title"></h2>
-            <p class="case-study-lead reveal reveal-delay-2" data-content="projects.intro"></p>
-          </div>
-          <ul class="case-study-meta reveal reveal-delay-2" data-content-aria-label="projects.metaAria">
-            <li data-content="projects.meta.0.label"></li>
-            <li data-content="projects.meta.1.label"></li>
-            <li data-content="projects.meta.2.label"></li>
-            <li data-content="projects.meta.3.label"></li>
-          </ul>
-        </div>
-      </header>
-
-      <figure class="case-study-primary-visual case-study-primary-visual-feature case-study-surface reveal">
-          <div class="case-study-device-stage">
-            <div class="case-study-laptop-shell">
-              <div class="device device-macbook-pro device-spacegray case-study-laptop-device">
-                <div class="device-frame">
-                  <img class="device-screen" src="{{assetPrefix}}mystar-home.avif" alt="" data-content-alt="projects.visuals.home.alt" width="1440" height="820" loading="lazy" decoding="async" />
-                </div>
-                <div class="device-stripe" aria-hidden="true"></div>
-                <div class="device-header" aria-hidden="true"></div>
-                <div class="device-sensors" aria-hidden="true"></div>
-                <div class="device-btns" aria-hidden="true"></div>
-                <div class="device-power" aria-hidden="true"></div>
-                <div class="device-home" aria-hidden="true"></div>
-              </div>
-            </div>
-            <div class="case-study-phone-shell">
-              <div class="device device-iphone-14-pro device-black case-study-phone-device">
-                <div class="device-frame">
-                  <img class="device-screen" src="{{assetPrefix}}mystar-mobile.avif" alt="" data-content-alt="projects.visuals.mobile.alt" width="390" height="760" loading="lazy" decoding="async" />
-                </div>
-                <div class="device-stripe" aria-hidden="true"></div>
-                <div class="device-header" aria-hidden="true"></div>
-                <div class="device-sensors" aria-hidden="true"></div>
-                <div class="device-btns" aria-hidden="true"></div>
-                <div class="device-power" aria-hidden="true"></div>
-                <div class="device-home" aria-hidden="true"></div>
-              </div>
-            </div>
-          </div>
-          <figcaption data-content="projects.visuals.home.caption"></figcaption>
-      </figure>
-
-      <ul class="case-study-snapshot case-study-surface reveal">
-        <li class="case-study-snapshot-item">
-          <span class="case-study-number">01</span>
-          <h3 data-content="projects.snapshot.0.title"></h3>
-          <p data-content="projects.snapshot.0.copy"></p>
-        </li>
-        <li class="case-study-snapshot-item">
-          <span class="case-study-number">02</span>
-          <h3 data-content="projects.snapshot.1.title"></h3>
-          <p data-content="projects.snapshot.1.copy"></p>
-        </li>
-        <li class="case-study-snapshot-item">
-          <span class="case-study-number">03</span>
-          <h3 data-content="projects.snapshot.2.title"></h3>
-          <p data-content="projects.snapshot.2.copy"></p>
-        </li>
-      </ul>
-
-      <article class="case-study-prescription case-study-surface reveal">
-        <div class="case-study-prescription-copy">
-          <div class="case-study-kicker" data-content="projects.prescription.label"></div>
-          <h3 data-content="projects.prescription.title"></h3>
-          <p data-content="projects.prescription.summary"></p>
-        </div>
-        <figure class="case-study-prescription-visual">
-          <img src="{{assetPrefix}}mystar-prescription.avif" alt="" data-content-alt="projects.visuals.prescription.alt" width="1360" height="900" loading="lazy" decoding="async" />
-          <figcaption data-content="projects.visuals.prescription.caption"></figcaption>
-        </figure>
-      </article>
-
-      <div class="case-study-disclosure reveal">
-        <button class="case-study-disclosure-button" type="button" aria-expanded="true" aria-controls="case-study-details" data-case-study-toggle hidden data-label-expand="{{attr:projects.details.expand}}" data-label-collapse="{{attr:projects.details.collapse}}">
-          <span data-case-study-toggle-label data-content="projects.details.collapse"></span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-      </div>
-
-      <div class="case-study-details" id="case-study-details" data-case-study-details>
-        <div class="case-study-details-copy case-study-surface">
-          <h3 data-content="projects.details.title"></h3>
-          <p data-content="projects.details.copy"></p>
-        </div>
-
-        <article class="case-study-overview case-study-overview-detail case-study-surface">
-          <div class="case-study-overview-copy">
-            <div class="case-study-ownership" data-content="projects.ownership"></div>
-            <section class="case-study-summary">
-              <h3 data-content="projects.overview.0.title"></h3>
-              <p data-content="projects.overview.0.copy"></p>
-            </section>
-            <section class="case-study-summary">
-              <h3 data-content="projects.overview.1.title"></h3>
-              <p data-content="projects.overview.1.copy"></p>
-            </section>
-            <section class="case-study-summary">
-              <h3 data-content="projects.overview.2.title"></h3>
-              <p data-content="projects.overview.2.copy"></p>
-            </section>
-          </div>
-        </article>
-
-        <ul class="case-study-highlights" data-content-aria-label="projects.highlightsAria">
-          <li class="case-study-highlight case-study-surface">
-            <span class="case-study-number">01</span>
-            <h3 data-content="projects.highlights.0.title"></h3>
-            <p data-content="projects.highlights.0.copy"></p>
-          </li>
-          <li class="case-study-highlight case-study-surface">
-            <span class="case-study-number">02</span>
-            <h3 data-content="projects.highlights.1.title"></h3>
-            <p data-content="projects.highlights.1.copy"></p>
-          </li>
-          <li class="case-study-highlight case-study-surface">
-            <span class="case-study-number">03</span>
-            <h3 data-content="projects.highlights.2.title"></h3>
-            <p data-content="projects.highlights.2.copy"></p>
-          </li>
-        </ul>
-
-        <article class="case-study-prescription-detail case-study-surface">
-          <div class="case-study-kicker" data-content="projects.prescription.label"></div>
-          <div class="case-study-prescription-detail-grid">
-            <div>
-              <h3 data-content="projects.prescription.title"></h3>
-              <p data-content="projects.prescription.copy"></p>
-            </div>
-            <ul class="case-study-contributions" data-content-aria-label="projects.prescription.contributionsAria">
-              <li data-content="projects.prescription.contributions.0.label"></li>
-              <li data-content="projects.prescription.contributions.1.label"></li>
-              <li data-content="projects.prescription.contributions.2.label"></li>
-              <li data-content="projects.prescription.contributions.3.label"></li>
-            </ul>
-          </div>
-        </article>
-
-        <section class="case-study-proof" aria-labelledby="case-study-proof-title">
-          <div class="case-study-proof-heading reveal">
-            <div class="case-study-kicker" id="case-study-proof-title" data-content="projects.proof.label"></div>
-          </div>
-          <div class="case-study-proof-grid">
-            <figure class="case-study-proof-card case-study-proof-card-collection case-study-surface reveal">
-              <img src="{{assetPrefix}}mystar-collection.avif" alt="" data-content-alt="projects.visuals.collection.alt" width="1360" height="650" loading="lazy" decoding="async" />
-              <figcaption data-content="projects.visuals.collection.caption"></figcaption>
-            </figure>
-            <figure class="case-study-proof-card case-study-proof-card-product case-study-surface reveal reveal-delay-1">
-              <img src="{{assetPrefix}}mystar-product.avif" alt="" data-content-alt="projects.visuals.product.alt" width="1360" height="818" loading="lazy" decoding="async" />
-              <figcaption data-content="projects.visuals.product.caption"></figcaption>
-            </figure>
-          </div>
-        </section>
-        <ul class="case-study-capabilities" data-content-aria-label="projects.capabilitiesAria">
-          <li data-content="projects.capabilities.0.label"></li>
-          <li data-content="projects.capabilities.1.label"></li>
-          <li data-content="projects.capabilities.2.label"></li>
-          <li data-content="projects.capabilities.3.label"></li>
-          <li data-content="projects.capabilities.4.label"></li>
-          <li data-content="projects.capabilities.5.label"></li>
-          <li data-content="projects.capabilities.6.label"></li>
-        </ul>
-      </div>
-
-      <section class="case-study-outcomes case-study-surface reveal" aria-labelledby="case-study-outcomes-title">
-        <div class="case-study-outcomes-heading">
-          <h3 class="case-study-kicker" id="case-study-outcomes-title" data-content="projects.outcomes.label"></h3>
-        </div>
-        <ul class="case-study-outcome-grid">
-          <li data-content="projects.outcomes.items.0.label"></li>
-          <li data-content="projects.outcomes.items.1.label"></li>
-          <li data-content="projects.outcomes.items.2.label"></li>
-          <li data-content="projects.outcomes.items.3.label"></li>
-        </ul>
-        <div class="case-study-outcomes-footer">
-          <a href="{{attr:shared.urls.mystar}}" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-primary case-study-cta">
-            <span data-content="projects.cta"></span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-          </a>
-        </div>
-      </section>
-    </div>
-  </section>
-
-  <div class="divider" aria-hidden="true"></div>
 
   <!-- ═══ PERSONAL STANDARD ══════════════════════════════════════════════ -->
-  <section class="guarantee section" id="guarantee" aria-labelledby="guarantee-title">
+  <section class="guarantee section" id="guarantee" aria-labelledby="guarantee-title" data-section-label="{{attr:sectionOverview.guarantee}}">
     <div class="container">
       <div class="guarantee-editorial">
         <div class="guarantee-copy">
-          <div class="section-label reveal" data-content="guarantee.label"></div>
-          <h2 class="section-title reveal reveal-delay-1" id="guarantee-title" data-content="guarantee.title"></h2>
+          <div class="section-label section-overview-label reveal" data-content="sectionOverview.guarantee"></div>
+          <h2 class="section-title reveal reveal-delay-1" id="guarantee-title">{{heading:guarantee}}</h2>
           <p class="guarantee-text reveal reveal-delay-2" data-content="guarantee.primary"></p>
           <p class="guarantee-followup reveal reveal-delay-3" data-content="guarantee.followup"></p>
         </div>
 
-        <div class="guarantee-signoff reveal reveal-delay-2">
+        <figure class="guarantee-signoff reveal">
           <div class="guarantee-signature-frame">
-            <svg class="guarantee-signature-svg" viewBox="0 0 199 163" aria-hidden="true" focusable="false">
+            <svg class="guarantee-signature-svg" viewBox="0 0 199 163" width="199" height="163" aria-hidden="true" focusable="false">
               <defs>
                 <path id="guarantee-signature-artwork" d="M0 0 C0.99 0.495 0.99 0.495 2 1 C1.95374599 13.92799601 -0.17685624 30.35371248 -6 42 C-5.10095947 41.88930176 -4.20191895 41.77860352 -3.27563477 41.66455078 C27.12425986 37.9441689 27.12425986 37.9441689 42.125 36.75 C43.11685303 36.67023926 44.10870605 36.59047852 45.13061523 36.50830078 C50.43715806 36.1097002 55.67881984 35.92487746 61 36 C60.65109117 38.76936941 60.21032978 39.81277095 58.09277344 41.69775391 C57.27325195 42.24351074 56.45373047 42.78926758 55.609375 43.3515625 C54.70251953 43.95645508 53.79566406 44.56134766 52.86132812 45.18457031 C48.38540508 48.02441364 43.8394646 50.72345367 39.25 53.375 C32.95748577 57.04677306 26.71193084 60.7456056 20.625 64.75 C15.85538459 67.85963007 11.0211598 70.7701354 6.0625 73.5625 C5.06718262 74.1335144 5.06718262 74.1335144 4.05175781 74.71606445 C0.71778776 76.60064086 -2.58101456 78.28327476 -6.13671875 79.7109375 C-12.19742008 82.26331256 -16.54268 84.21973614 -19.26953125 90.50390625 C-20.87058241 94.92970026 -22.01252235 99.40159663 -23 104 C-22.4750293 104.16943115 -21.95005859 104.3388623 -21.40917969 104.51342773 C-15.28416975 106.51922813 -9.27011375 108.76382802 -3.25 111.0625 C10.72520618 116.35772342 24.85139502 121.19244212 39 126 C38.67 126.66 38.34 127.32 38 128 C28.22137852 125.84694268 18.85863088 122.71048289 9.40869141 119.43920898 C6.87467876 118.56238884 4.33798827 117.69369981 1.80078125 116.82617188 C-5.63512892 114.2731803 -13.04023263 111.71980467 -20.28076172 108.64428711 C-22.00613567 107.88302686 -22.00613567 107.88302686 -24 108 C-25.27341024 111.79080602 -26.54324676 115.58280029 -27.8125 119.375 C-28.16892578 120.43589844 -28.52535156 121.49679688 -28.89257812 122.58984375 C-29.24384766 123.64042969 -29.59511719 124.69101563 -29.95703125 125.7734375 C-30.48224365 127.33529785 -30.48224365 127.33529785 -31.01806641 128.92871094 C-32.20258957 132.63365906 -33.18547971 136.3785769 -34.1003418 140.15869141 C-35 142 -35 142 -37.09301758 142.76708984 C-37.72232178 142.8439502 -38.35162598 142.92081055 -39 143 C-39.32685791 142.39115967 -39.65371582 141.78231934 -39.99047852 141.1550293 C-53.95605041 115.19581345 -66.66175795 96.15665192 -93.8125 83 C-94.77889404 82.53078125 -95.74528809 82.0615625 -96.7409668 81.578125 C-101.79021583 79.21773016 -106.52837712 77.39579376 -112.03393555 76.45703125 C-114.23806747 75.94465885 -116.01763956 75.07720718 -118 74 C-116.8120632 70.30419661 -114.68803489 68.92738648 -111.37573242 67.11083984 C-106.08767726 64.63826241 -100.49185801 62.95425694 -94.9375 61.1875 C-94.26104431 60.97034332 -93.58458862 60.75318665 -92.88763428 60.52944946 C-78.11729091 55.81035952 -63.16707728 52.22399001 -48 49 C-46.84081055 48.74847168 -45.68162109 48.49694336 -44.48730469 48.23779297 C-32.69468095 45.68971396 -21.10483272 43.23819886 -9 43 C-8.97421875 42.44957031 -8.9484375 41.89914063 -8.921875 41.33203125 C-8.46311938 34.60709095 -7.36976151 28.05306878 -6.125 21.4375 C-5.88281738 20.12712769 -5.88281738 20.12712769 -5.63574219 18.7902832 C-2.49098711 2.49098711 -2.49098711 2.49098711 0 0 Z M32.94140625 40.09375 C31.79711655 40.20473022 30.65282684 40.31571045 29.47386169 40.43005371 C25.8364268 40.78356011 22.19946687 41.14171368 18.5625 41.5 C16.08922266 41.7411927 13.61591565 41.9820815 11.14257812 42.22265625 C5.09470414 42.8115845 -0.9527871 43.40432398 -7 44 C-8.12253753 48.4653574 -9.24350239 52.93110559 -10.36303711 57.3972168 C-10.74379396 58.91522787 -11.12497387 60.4331329 -11.5065918 61.95092773 C-12.05630025 64.13757767 -12.60446622 66.32460945 -13.15234375 68.51171875 C-13.3221727 69.18587326 -13.49200165 69.86002777 -13.66697693 70.55461121 C-14.53398877 74.02224952 -15.33535849 77.48773884 -16 81 C4.08720898 75.21216012 22.22615154 61.27415755 38.8515625 49.0078125 C42.58476399 46.2578855 46.42967093 43.70760779 50.32568359 41.19482422 C51.15447021 40.60338623 51.15447021 40.60338623 52 40 C52 39.67 52 39.34 52 39 C45.59194791 38.84049653 39.31425368 39.46087383 32.94140625 40.09375 Z M-19.66796875 45.734375 C-20.55057373 45.89365479 -21.43317871 46.05293457 -22.3425293 46.21704102 C-26.30408343 46.95917374 -30.26516945 47.70272979 -34.22265625 48.46630859 C-35.88795974 48.78631153 -37.55432671 49.10095273 -39.22265625 49.40478516 C-54.36327358 52.17142927 -68.94297879 57.22998805 -83.56471252 61.93867493 C-87.19511368 63.10698988 -90.82880575 64.26222202 -94.47167969 65.39111328 C-95.55562515 65.72708275 -95.55562515 65.72708275 -96.66146851 66.06983948 C-98.02567667 66.49152084 -99.39040875 66.91151269 -100.75576782 67.32945251 C-104.24077824 68.40670022 -107.63501707 69.59103873 -111 71 C-111 71.99 -111 72.98 -111 74 C-110.030625 74.268125 -109.06125 74.53625 -108.0625 74.8125 C-92.21001797 79.37116186 -78.44925069 86.09951649 -66 97 C-65.48453613 97.44827148 -64.96907227 97.89654297 -64.43798828 98.35839844 C-52.97925897 108.5287833 -45.42242283 121.19179092 -39 135 C-38.3370191 136.33516986 -37.67145849 137.66907336 -37 139 C-34.91358554 135.87037831 -33.98030784 133.22554583 -32.8359375 129.65234375 C-32.43632813 128.40775391 -32.03671875 127.16316406 -31.625 125.88085938 C-31.42003906 125.2339917 -31.21507813 124.58712402 -31.00390625 123.9206543 C-30.3755838 121.93934093 -29.73915296 119.96076978 -29.1015625 117.98242188 C-26.9331166 112.10463638 -26.9331166 112.10463638 -26 106 C-30.62 103.69 -35.24 101.38 -40 99 C-40 97.68 -40 96.36 -40 95 C-37.63716995 93.26545428 -35.41968837 91.85042154 -32.875 90.4375 C-31.87726563 89.85838867 -31.87726563 89.85838867 -30.859375 89.26757812 C-27.81365299 87.51479497 -25.03724988 86.01312362 -21.70703125 84.83984375 C-17.43936454 81.93930837 -16.98620821 77.97489076 -15.8125 73.125 C-15.5654834 72.18277588 -15.3184668 71.24055176 -15.06396484 70.26977539 C-14.35039151 67.51886778 -13.67089826 64.76158046 -13 62 C-12.65271671 60.62099977 -12.30510815 59.24208138 -11.95703125 57.86328125 C-10.87981359 53.4279766 -10 49.57876232 -10 45 C-13.32867031 44.93081371 -16.39418091 45.13858817 -19.66796875 45.734375 Z M-21 86 C-23.84032202 87.61301141 -26.67093916 89.24233055 -29.5 90.875 C-30.31082031 91.33519531 -31.12164062 91.79539062 -31.95703125 92.26953125 C-32.72402344 92.71425781 -33.49101563 93.15898438 -34.28125 93.6171875 C-35.34956055 94.22989502 -35.34956055 94.22989502 -36.43945312 94.85498047 C-36.95443359 95.23283691 -37.46941406 95.61069336 -38 96 C-38 96.66 -38 97.32 -38 98 C-33.71 99.65 -29.42 101.3 -25 103 C-24.13670227 100.54453034 -23.28410564 98.08621957 -22.4375 95.625 C-22.0672168 94.57699219 -22.0672168 94.57699219 -21.68945312 93.5078125 C-21.06908951 91.69040925 -20.52893476 89.84608603 -20 88 C-20.33 87.34 -20.66 86.68 -21 86 Z"></path>
               </defs>
-              <use class="guarantee-signature-path guarantee-signature-path-ghost" href="#guarantee-signature-artwork" transform="translate(128,10)"></use>
               <use class="guarantee-signature-path guarantee-signature-path-fill" href="#guarantee-signature-artwork" transform="translate(128,10)"></use>
             </svg>
           </div>
-          <div class="guarantee-signoff-meta">
+          <figcaption class="guarantee-signoff-meta">
             <div class="guarantee-name">{{text:shared.name}}</div>
             <div class="guarantee-role" data-content="guarantee.role"></div>
             <div class="guarantee-signature-note" data-content="guarantee.signatureNote"></div>
-          </div>
-        </div>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -859,13 +691,13 @@
   <div class="divider" aria-hidden="true"></div>
 
   <!-- ═══ CONTACT ═══════════════════════════════════════════════════════ -->
-  <section class="contact section" id="contact" aria-labelledby="contact-title">
+  <section class="contact section" id="contact" aria-labelledby="contact-title" data-section-label="{{attr:sectionOverview.contact}}">
     <div class="container">
       <div class="contact-editorial">
 
         <header class="contact-copy">
-          <div class="section-label reveal" data-content="contact.label"></div>
-          <h2 class="section-title reveal reveal-delay-1" id="contact-title" data-content="contact.title"></h2>
+          <div class="section-label section-overview-label reveal" data-content="sectionOverview.contact"></div>
+          <h2 class="section-title reveal reveal-delay-1" id="contact-title">{{text:contact.title}}</h2>
           <p class="contact-intro reveal reveal-delay-2" data-content="contact.intro"></p>
         </header>
 
@@ -983,7 +815,7 @@
         &copy; 2026 <a href="#home">{{text:shared.name}}</a><span data-content="footer.copySuffix"></span>
       </p>
       <nav class="footer-links" aria-label="" data-content-aria-label="footer.navAria">
-        <a href="#projects" data-content="footer.items.0.label"></a>
+        <a href="#featured-projects" data-content="footer.items.0.label"></a>
         <a href="#services" data-content="footer.items.1.label"></a>
         <a href="#about" data-content="nav.items.2.label"></a>
         <a href="#contact" data-content="nav.items.5.label"></a>
@@ -994,7 +826,7 @@
   <!-- ═══════════════════════════════════════════════════════════════════
        JAVASCRIPT
   ══════════════════════════════════════════════════════════════════════ -->
-  <script src="{{assetPrefix}}main.js?v=20260901-mobile-nav-1" defer></script>
+  <script src="{{assetPrefix}}main.js?v=20261205-service-card-toggle" defer></script>
 
 </body>
 </html>

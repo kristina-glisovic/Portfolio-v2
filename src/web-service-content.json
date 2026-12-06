@@ -1,0 +1,824 @@
+{
+  "defaultLocale": "en",
+  "locales": {
+    "en": {
+      "route": "/services/web-development/",
+      "output": "services/web-development/index.html",
+      "lang": "en",
+      "hreflang": "en",
+      "meta": {
+        "title": "Custom Web Development Services | Kristina Glišović",
+        "description": "Professional website development and redesign tailored to your business. Responsive design, fast performance, accessible UX and technical SEO.",
+        "ogLocale": "en_US",
+        "ogImageAlt": "Kristina Glišović, web developer"
+      },
+      "nav": {
+        "servicesLabel": "Services",
+        "servicesTitle": "Web Development",
+        "homeLabel": "Home",
+        "workLabel": "Project",
+        "processLabel": "Approach",
+        "faqLabel": "FAQ",
+        "cta": "Contact me"
+      },
+      "breadcrumb": {
+        "home": "Home",
+        "current": "Web Development"
+      },
+      "hero": {
+        "intro": "I build and redesign business websites with clear content, responsive design and a technical foundation you can maintain.",
+        "support": "",
+        "primaryCta": "Contact me",
+        "visualLabel": "View the KG-DEV Residences case study",
+        "desktopAlt": "KG-DEV Residences homepage on desktop",
+        "mobileAlt": "KG-DEV Residences homepage on mobile",
+        "title": "Development and redesign of business websites.",
+        "titleHighlight": "business websites"
+      },
+      "services": {
+        "label": "WHAT I BUILD",
+        "intro": "Two core ways to move forward, supported by the work that makes a website useful.",
+        "primaryLabel": "CORE SERVICES",
+        "supportLabel": "SUPPORTING CAPABILITIES",
+        "primary": [
+          {
+            "id": "website-development",
+            "title": "Custom website development",
+            "copy": "A website shaped around your content and requirements, with a maintainable foundation for future updates."
+          },
+          {
+            "id": "website-redesign",
+            "title": "Website redesign",
+            "copy": "A considered update to structure and presentation so visitors can understand and use your site more easily."
+          }
+        ],
+        "supporting": [
+          {
+            "id": "responsive-design",
+            "title": "Responsive web design",
+            "copy": "Layouts and interactions that remain clear and usable on phones, tablets and desktops."
+          },
+          {
+            "id": "ux-ui",
+            "title": "UX/UI implementation",
+            "copy": "Design decisions translated into accessible, consistent interfaces with attention to real interaction states."
+          },
+          {
+            "id": "seo-performance",
+            "title": "Technical SEO & performance",
+            "copy": "Semantic pages, crawlable content and efficient loading built into the implementation from the start."
+          },
+          {
+            "id": "maintenance",
+            "title": "Maintenance & improvements",
+            "copy": "Focused changes that keep an existing website useful as your content and business needs evolve."
+          }
+        ],
+        "title": "The right solution for the website you need.",
+        "titleHighlight": "website you need"
+      },
+      "work": {
+        "label": "Case study",
+        "subtitle": "An interactive website for a residential development",
+        "intro": "I built a website for a fictional development on the Mediterranean where visitors can explore the building, compare apartments and enquire about individual homes.",
+        "coverAlt": "KG-DEV Residences overlooking the Mediterranean at dusk",
+        "galleryTitle": "Project gallery",
+        "expandImage": "View larger image",
+        "closeImage": "Close image",
+        "previousImage": "Previous image",
+        "nextImage": "Next image",
+        "reelLink": "Watch the Reel",
+        "projectLink": "Open the live demo",
+        "title": "KG-DEV Residences",
+        "story": [
+          {
+            "title": "The challenge",
+            "copy": "Help prospective buyers understand where each home sits in the building, what makes it different and how to enquire about it."
+          },
+          {
+            "title": "The approach",
+            "copy": "Connect the architectural visuals to apartment data. The exterior reveal, selectable terraces and eight illustrated construction stages give visitors a sense of the building before they browse individual homes."
+          },
+          {
+            "title": "The result",
+            "copy": "Visitors can shortlist and compare homes, explore a sample layout and open a simulated enquiry with the selected apartment already filled in."
+          }
+        ],
+        "items": [
+          {
+            "title": "From photograph to 3D model",
+            "copy": "The exterior image gives way to a model visitors can rotate to see the building from different angles.",
+            "alt": "Rotatable 3D model of the building with the Riviera Dusk theme selected"
+          },
+          {
+            "title": "Apartment selection on the façade",
+            "copy": "Select a terrace to see the apartment’s floor, area, price and availability, then open its detail page.",
+            "alt": "Selected terrace with a line leading to the apartment details card"
+          },
+          {
+            "title": "Interactive 3D floor plan",
+            "copy": "Rotate, zoom or switch to an overhead view of the sample apartment to understand how its rooms connect.",
+            "alt": "Three-dimensional floor plan with rotation and zoom controls"
+          },
+          {
+            "title": "Sample apartment interiors",
+            "copy": "Explore the same sample layout in a 3D tour and see its materials and furnishings in the interior gallery.",
+            "alt": "Bedroom in the sample apartment, shown in the 3D tour"
+          },
+          {
+            "title": "Filters and comparison",
+            "copy": "Filter homes by building section, bedrooms, availability or price and compare up to three apartments side by side.",
+            "alt": "Apartment finder with four filters and a list of matching apartments"
+          },
+          {
+            "title": "Languages and colour themes",
+            "copy": "Switch between English, Serbian and German, and change the site’s colour palette from the theme menu.",
+            "alt": "KG-DEV Residences building with the colour theme menu open and Coastal Blue selected"
+          }
+        ]
+      },
+      "why": {
+        "label": "PERSONAL APPROACH",
+        "items": [
+          {
+            "id": "communication",
+            "title": "One point of contact",
+            "copy": "Questions and feedback reach the person implementing the website."
+          },
+          {
+            "id": "judgment",
+            "title": "Engineering judgment",
+            "copy": "Experience across websites and business applications informs practical decisions."
+          },
+          {
+            "id": "delivery",
+            "title": "Ownership through delivery",
+            "copy": "I review the work against the agreed scope and explain what comes next."
+          }
+        ],
+        "intro": "I stay involved from the first technical decision through the final review. You speak directly with the developer doing the work, and important details keep their context.",
+        "title": "Direct collaboration. Clear accountability.",
+        "titleHighlight": "Direct collaboration"
+      },
+      "process": {
+        "label": "FROM IDEA TO INTERFACE",
+        "liveLabel": "Live",
+        "items": [
+          {
+            "title": "Discovery",
+            "copy": "We clarify goals, audience, content and constraints."
+          },
+          {
+            "title": "Structure",
+            "copy": "I map pages, information and key user journeys."
+          },
+          {
+            "title": "Development",
+            "copy": "The direction becomes a responsive, accessible interface."
+          },
+          {
+            "title": "Launch",
+            "copy": "I test the agreed scope and prepare the site for release."
+          }
+        ],
+        "title": "A website takes shape through 4 clear decisions.",
+        "titleHighlight": "4 clear decisions"
+      },
+      "faq": {
+        "label": "FREQUENTLY ASKED QUESTIONS",
+        "title": "Useful answers before we start.",
+        "items": [
+          {
+            "question": "Do I need a new website or a redesign?",
+            "answer": "We start by assessing what already works and what gets in the way. A focused redesign can be enough; a new build makes sense when the current structure or technology cannot support your needs."
+          },
+          {
+            "question": "Will the website be custom designed and developed?",
+            "answer": "The structure and implementation are planned around your content and requirements. The exact design and development scope is agreed before work begins."
+          },
+          {
+            "question": "Will it work on mobile devices?",
+            "answer": "Yes. Responsive behavior and usable interactions across phone, tablet and desktop widths are part of development and testing."
+          },
+          {
+            "question": "Do you consider SEO and performance?",
+            "answer": "I build semantic structure, crawlable content and efficient loading into the technical foundation. Search rankings depend on many factors beyond a website build and cannot be guaranteed."
+          },
+          {
+            "question": "Can you improve my existing website?",
+            "answer": "Yes. I can review its structure, usability, responsiveness and technical issues, then propose a focused improvement scope."
+          },
+          {
+            "question": "How do timing and collaboration work?",
+            "answer": "We define the scope, materials, responsibilities and review points together. Timing depends on the content and complexity, so I confirm it after understanding your project."
+          }
+        ]
+      },
+      "contactSection": {
+        "label": "Contact me",
+        "title": "Contact me about your website project.",
+        "copy": "Tell me what you want to build or improve. I will review the details and respond personally."
+      },
+      "problems": {
+        "label": "THE PROBLEM",
+        "title": "A website should solve problems, not create new ones.",
+        "titleHighlight": "solve problems",
+        "items": [
+          {
+            "id": "outdated-design",
+            "problem": "Dated design hurts first impressions",
+            "solution": "A modern design and a consistent visual style help visitors understand what you do and why they should get in touch."
+          },
+          {
+            "id": "findability",
+            "problem": "Important information is hard to find",
+            "solution": "Clear navigation helps visitors find your services, see examples of your work and know where to get in touch."
+          },
+          {
+            "id": "performance",
+            "problem": "The site is slow or hard to maintain",
+            "solution": "Optimised images and code speed up page loads, while a clear structure makes it easy to update content and services."
+          }
+        ]
+      },
+      "quality": {
+        "label": "BUILT WITH PURPOSE",
+        "items": [
+          {
+            "id": "performance",
+            "title": "Performance",
+            "copy": "Efficient assets and focused code keep pages quick to load."
+          },
+          {
+            "id": "accessibility",
+            "title": "Accessibility",
+            "copy": "Semantic structure, keyboard access and visible states support more people."
+          },
+          {
+            "id": "seo",
+            "title": "Technical SEO",
+            "copy": "Clear markup and crawlable pages give search engines a sound foundation."
+          },
+          {
+            "id": "responsive",
+            "title": "Responsive design",
+            "copy": "Content and actions remain usable across screen sizes."
+          },
+          {
+            "id": "maintenance",
+            "title": "Maintainability",
+            "copy": "Understandable components make future updates less fragile."
+          }
+        ],
+        "title": "The details that make a website dependable.",
+        "titleHighlight": "dependable"
+      }
+    },
+    "sr": {
+      "route": "/sr/izrada-sajtova/",
+      "output": "sr/izrada-sajtova/index.html",
+      "lang": "sr-Latn",
+      "hreflang": "sr-Latn",
+      "meta": {
+        "title": "Izrada i redizajn sajtova | Kristina Glišović",
+        "description": "Izrada i redizajn poslovnih sajtova. Responzivan dizajn, brzo učitavanje, kvalitetan UX i tehnički SEO za vaše poslovanje.",
+        "ogLocale": "sr_RS",
+        "ogImageAlt": "Kristina Glišović, web programer"
+      },
+      "nav": {
+        "servicesLabel": "Usluge",
+        "servicesTitle": "Izrada sajtova",
+        "homeLabel": "Početna",
+        "workLabel": "Projekat",
+        "processLabel": "Proces",
+        "faqLabel": "Česta pitanja",
+        "cta": "Kontaktirajte me"
+      },
+      "breadcrumb": {
+        "home": "Početna",
+        "current": "Izrada sajtova"
+      },
+      "hero": {
+        "intro": "Izrađujem i redizajniram poslovne sajtove sa jasnim sadržajem, preglednim prikazom na telefonu i tehničkom osnovom za dalje unapređenje.",
+        "support": "",
+        "primaryCta": "Pošaljite upit",
+        "visualLabel": "Pogledajte studiju slučaja KG-DEV Residences",
+        "desktopAlt": "Početna stranica KG-DEV Residences na računaru",
+        "mobileAlt": "Početna stranica KG-DEV Residences na telefonu",
+        "title": "Izrada i redizajn poslovnih sajtova.",
+        "titleHighlight": "poslovnih sajtova"
+      },
+      "services": {
+        "label": "ŠTA RAZVIJAM",
+        "intro": "Dva glavna pravca rada, uz sve što sajt čini korisnim u praksi.",
+        "primaryLabel": "OSNOVNE USLUGE",
+        "supportLabel": "PRATEĆE OBLASTI",
+        "primary": [
+          {
+            "id": "website-development",
+            "title": "Izrada novih sajtova",
+            "copy": "Sajt oblikovan prema vašem sadržaju i zahtevima, sa tehničkom osnovom koja omogućava dalja unapređenja."
+          },
+          {
+            "id": "website-redesign",
+            "title": "Redizajn postojećih sajtova",
+            "copy": "Promišljena promena strukture i izgleda kako bi posetioci lakše razumeli i koristili sajt."
+          }
+        ],
+        "supporting": [
+          {
+            "id": "responsive-design",
+            "title": "Responzivan web dizajn",
+            "copy": "Raspored i interakcije koji ostaju jasni i upotrebljivi na telefonu, tabletu i računaru."
+          },
+          {
+            "id": "ux-ui",
+            "title": "Implementacija UX/UI dizajna",
+            "copy": "Dizajnerske odluke pretvorene u pristupačan i dosledan interfejs, uključujući važna stanja interakcije."
+          },
+          {
+            "id": "seo-performance",
+            "title": "Tehnički SEO i performanse",
+            "copy": "Semantičke stranice, sadržaj dostupan pretraživačima i efikasno učitavanje od početka razvoja."
+          },
+          {
+            "id": "maintenance",
+            "title": "Održavanje i unapređenja sajtova",
+            "copy": "Ciljane dorade koje pomažu da postojeći sajt prati promene u sadržaju i poslovanju."
+          }
+        ],
+        "title": "Pravo rešenje za sajt koji vam je potreban.",
+        "titleHighlight": "sajt koji vam je potreban"
+      },
+      "work": {
+        "label": "Studija slučaja",
+        "subtitle": "Interaktivni sajt za stambeni kompleks",
+        "intro": "Za izmišljeni kompleks na mediteranskoj obali razvila sam sajt na kojem posetioci mogu da istraže zgradu, uporede stanove i pošalju upit.",
+        "coverAlt": "Kompleks KG-DEV Residences s pogledom na Mediteran u sumrak",
+        "galleryTitle": "Galerija projekta",
+        "expandImage": "Uvećaj sliku",
+        "closeImage": "Zatvori sliku",
+        "previousImage": "Prethodna slika",
+        "nextImage": "Sledeća slika",
+        "reelLink": "Pogledajte Reel",
+        "projectLink": "Otvorite demo sajt",
+        "title": "KG-DEV Residences",
+        "story": [
+          {
+            "title": "Izazov",
+            "copy": "Pomoći budućim kupcima da vide gde se svaki stan nalazi u zgradi, po čemu se razlikuje i kako da pošalju upit za njega."
+          },
+          {
+            "title": "Pristup",
+            "copy": "Povezala sam arhitektonske prikaze sa podacima o stanovima. Prikaz zgrade, izbor terasa i osam ilustrovanih faza gradnje pružaju pregled kompleksa pre pretrage stanova."
+          },
+          {
+            "title": "Rezultat",
+            "copy": "Posetioci mogu da izdvoje i uporede stanove, istraže ogledni raspored i otvore probni upit sa već odabranim stanom."
+          }
+        ],
+        "items": [
+          {
+            "title": "Od fotografije do 3D modela",
+            "copy": "Prikaz fasade prelazi u model koji posetioci mogu da rotiraju i pogledaju sa više strana.",
+            "alt": "3D model zgrade koji se može rotirati, u temi Riviera Dusk"
+          },
+          {
+            "title": "Izbor stana na fasadi",
+            "copy": "Izborom terase otvaraju se podaci o spratu, površini, ceni i dostupnosti stana, uz link ka stranici stana.",
+            "alt": "Odabrana terasa povezana linijom sa karticom sa podacima o stanu"
+          },
+          {
+            "title": "Interaktivni 3D tlocrt",
+            "copy": "Rotiranje, zumiranje i pogled odozgo pomažu posetiocima da vide kako su prostorije oglednog stana povezane.",
+            "alt": "Trodimenzionalni tlocrt sa kontrolama za rotiranje i zumiranje"
+          },
+          {
+            "title": "Enterijer oglednog stana",
+            "copy": "Isti ogledni stan može da se istraži u 3D obilasku, a galerija enterijera prikazuje materijale i nameštaj.",
+            "alt": "Spavaća soba oglednog stana prikazana u 3D obilasku"
+          },
+          {
+            "title": "Filteri i poređenje",
+            "copy": "Stanovi mogu da se filtriraju po delu zgrade, broju spavaćih soba, dostupnosti ili ceni. Do tri stana mogu da se porede jedan pored drugog.",
+            "alt": "Pretraga stanova sa četiri filtera i listom rezultata"
+          },
+          {
+            "title": "Jezici i teme boja",
+            "copy": "Sajt je dostupan na engleskom, srpskom i nemačkom, a paleta boja se menja preko menija za izbor teme.",
+            "alt": "Zgrada KG-DEV Residences sa otvorenim menijem tema i izabranom temom Coastal Blue"
+          }
+        ]
+      },
+      "why": {
+        "label": "LIČNI PRISTUP",
+        "items": [
+          {
+            "id": "communication",
+            "title": "Jedna osoba za komunikaciju",
+            "copy": "Pitanja i povratne informacije stižu direktno do osobe koja razvija sajt."
+          },
+          {
+            "id": "judgment",
+            "title": "Inženjerska procena",
+            "copy": "Iskustvo na sajtovima i poslovnim aplikacijama pomaže mi da donesem praktične odluke."
+          },
+          {
+            "id": "delivery",
+            "title": "Odgovornost do isporuke",
+            "copy": "Proveravam rezultat prema dogovorenom obimu i objašnjavam sledeće korake."
+          }
+        ],
+        "intro": "Ostajem uključena od prvih tehničkih odluka do završne provere. Razgovarate direktno sa programerom koji realizuje sajt, pa važni detalji zadržavaju kontekst.",
+        "title": "Direktna saradnja. Jasna odgovornost.",
+        "titleHighlight": "Direktna saradnja"
+      },
+      "process": {
+        "label": "OD IDEJE DO INTERFEJSA",
+        "liveLabel": "Uživo",
+        "items": [
+          {
+            "title": "Razumevanje",
+            "copy": "Razjašnjavamo ciljeve, publiku, sadržaj i ograničenja."
+          },
+          {
+            "title": "Struktura",
+            "copy": "Organizujem stranice, informacije i važne korisničke puteve."
+          },
+          {
+            "title": "Razvoj",
+            "copy": "Dogovoreni pravac postaje responzivan i pristupačan interfejs."
+          },
+          {
+            "title": "Lansiranje",
+            "copy": "Testiram dogovoreni obim i pripremam sajt za objavljivanje."
+          }
+        ],
+        "title": "Sajt nastaje kroz 4 jasne odluke.",
+        "titleHighlight": "4 jasne odluke"
+      },
+      "faq": {
+        "label": "ČESTA PITANJA",
+        "title": "Korisni odgovori pre početka.",
+        "items": [
+          {
+            "question": "Da li mi je potreban novi sajt ili redizajn?",
+            "answer": "Najpre proveravamo šta već funkcioniše, a šta otežava korišćenje. Ciljani redizajn može biti dovoljan; nova izrada ima smisla kada postojeća struktura ili tehnologija ne podržavaju vaše potrebe."
+          },
+          {
+            "question": "Da li su dizajn i razvoj prilagođeni mom poslovanju?",
+            "answer": "Strukturu i realizaciju planiram prema vašem sadržaju i zahtevima. Tačan obim dizajna i razvoja dogovaramo pre početka rada."
+          },
+          {
+            "question": "Da li će sajt raditi na mobilnim uređajima?",
+            "answer": "Da. Responzivno ponašanje i upotrebljive interakcije na telefonu, tabletu i računaru deo su razvoja i testiranja."
+          },
+          {
+            "question": "Da li vodite računa o SEO-u i brzini učitavanja?",
+            "answer": "Semantičku strukturu, sadržaj dostupan pretraživačima i efikasno učitavanje ugrađujem u tehničku osnovu. Pozicije u pretrazi zavise i od faktora van izrade sajta i ne mogu se garantovati."
+          },
+          {
+            "question": "Možete li unaprediti postojeći sajt?",
+            "answer": "Da. Mogu da pregledam strukturu, upotrebljivost, responzivnost i tehničke probleme, pa da predložim ciljani obim unapređenja."
+          },
+          {
+            "question": "Kako izgledaju rokovi i saradnja?",
+            "answer": "Zajedno definišemo obim, materijale, odgovornosti i tačke pregleda. Rok zavisi od sadržaja i složenosti, zato ga potvrđujem nakon razumevanja projekta."
+          }
+        ]
+      },
+      "contactSection": {
+        "label": "Kontaktirajte me",
+        "title": "Kako mogu da vam pomognem oko sajta?",
+        "copy": "Pišite mi šta želite da izgradite ili unapredite. Pregledaću detalje i odgovoriti vam lično."
+      },
+      "problems": {
+        "label": "PROBLEM",
+        "title": "Dobar sajt rešava probleme, ne stvara nove.",
+        "titleHighlight": "rešava probleme",
+        "items": [
+          {
+            "id": "outdated-design",
+            "problem": "Zastareo dizajn slabi prvi utisak",
+            "solution": "Savremen dizajn i dosledan izgled pomažu posetiocima da brzo shvate čime se bavite i zašto da vam se obrate."
+          },
+          {
+            "id": "findability",
+            "problem": "Važne informacije se teško pronalaze",
+            "solution": "Jasna navigacija pomaže posetiocima da lako pronađu usluge, pogledaju primere vašeg rada i pošalju upit."
+          },
+          {
+            "id": "performance",
+            "problem": "Sajt je spor ili težak za održavanje",
+            "solution": "Optimizovane slike i kod ubrzavaju učitavanje sajta, a jasna struktura olakšava izmene sadržaja i ponude."
+          }
+        ]
+      },
+      "quality": {
+        "label": "RAZVIJENO SA SVRHOM",
+        "items": [
+          {
+            "id": "performance",
+            "title": "Performanse",
+            "copy": "Efikasni resursi i fokusiran kod pomažu da se stranice brzo učitavaju."
+          },
+          {
+            "id": "accessibility",
+            "title": "Pristupačnost",
+            "copy": "Semantička struktura, pristup tastaturom i jasna stanja podržavaju više korisnika."
+          },
+          {
+            "id": "seo",
+            "title": "Tehnički SEO",
+            "copy": "Jasan HTML i stranice dostupne pretraživačima daju dobru tehničku osnovu."
+          },
+          {
+            "id": "responsive",
+            "title": "Responzivan dizajn",
+            "copy": "Sadržaj i akcije ostaju upotrebljivi na različitim ekranima."
+          },
+          {
+            "id": "maintenance",
+            "title": "Održavanje",
+            "copy": "Razumljivi delovi sajta olakšavaju buduće izmene."
+          }
+        ],
+        "title": "Detalji koji sajt čine pouzdanim.",
+        "titleHighlight": "pouzdanim"
+      }
+    },
+    "de": {
+      "route": "/de/webentwicklung/",
+      "output": "de/webentwicklung/index.html",
+      "lang": "de",
+      "hreflang": "de",
+      "meta": {
+        "title": "Professionelle Webentwicklung | Kristina Glišović",
+        "description": "Individuelle Websites für Unternehmen. Professionelle Webentwicklung, Website-Relaunch, responsives Design, Performance und technisches SEO.",
+        "ogLocale": "de_DE",
+        "ogImageAlt": "Kristina Glišović, Webentwicklerin"
+      },
+      "nav": {
+        "servicesLabel": "Leistungen",
+        "servicesTitle": "Webentwicklung",
+        "homeLabel": "Startseite",
+        "workLabel": "Projekt",
+        "processLabel": "Ablauf",
+        "faqLabel": "Häufige Fragen",
+        "cta": "Kontaktieren Sie mich"
+      },
+      "breadcrumb": {
+        "home": "Startseite",
+        "current": "Webentwicklung"
+      },
+      "hero": {
+        "intro": "Ich entwickle und überarbeite Unternehmenswebsites mit klaren Inhalten, responsivem Design und einer wartbaren technischen Grundlage.",
+        "support": "",
+        "primaryCta": "Kontaktieren Sie mich",
+        "visualLabel": "Die Fallstudie zu KG-DEV Residences ansehen",
+        "desktopAlt": "Startseite von KG-DEV Residences auf dem Desktop",
+        "mobileAlt": "Startseite von KG-DEV Residences auf einem Smartphone",
+        "title": "Entwicklung und Redesign von Firmenwebsites.",
+        "titleHighlight": "Firmenwebsites"
+      },
+      "services": {
+        "label": "WAS ICH ENTWICKLE",
+        "intro": "Zwei zentrale Leistungen, ergänzt durch die Arbeit, die eine Website im Alltag nützlich macht.",
+        "primaryLabel": "KERNLEISTUNGEN",
+        "supportLabel": "ERGÄNZENDE KOMPETENZEN",
+        "primary": [
+          {
+            "id": "website-development",
+            "title": "Individuelle Website-Entwicklung",
+            "copy": "Eine Website auf Ihre Inhalte und Anforderungen zugeschnitten, mit einer wartbaren Grundlage für spätere Anpassungen."
+          },
+          {
+            "id": "website-redesign",
+            "title": "Website-Relaunch",
+            "copy": "Eine durchdachte Überarbeitung von Struktur und Darstellung, damit Besucher Ihr Angebot leichter verstehen."
+          }
+        ],
+        "supporting": [
+          {
+            "id": "responsive-design",
+            "title": "Responsives Webdesign",
+            "copy": "Layouts und Interaktionen, die auf Smartphone, Tablet und Desktop verständlich und nutzbar bleiben."
+          },
+          {
+            "id": "ux-ui",
+            "title": "UX/UI-Umsetzung",
+            "copy": "Gestalterische Entscheidungen werden zu barrierearmen, konsistenten Oberflächen mit klaren Interaktionszuständen."
+          },
+          {
+            "id": "seo-performance",
+            "title": "Technisches SEO & Performance",
+            "copy": "Semantische Seiten, auffindbare Inhalte und effizientes Laden als Teil der technischen Umsetzung."
+          },
+          {
+            "id": "maintenance",
+            "title": "Wartung & Weiterentwicklung",
+            "copy": "Gezielte Anpassungen, damit Ihre bestehende Website mit Inhalten und Anforderungen mitwachsen kann."
+          }
+        ],
+        "title": "Die passende Lösung für Ihre Website.",
+        "titleHighlight": "passende Lösung"
+      },
+      "work": {
+        "label": "Fallstudie",
+        "subtitle": "Interaktive Website für ein Wohnprojekt",
+        "intro": "Für ein fiktives Wohnprojekt an der Mittelmeerküste habe ich eine Website entwickelt, auf der Interessierte das Gebäude erkunden, Wohnungen vergleichen und Anfragen stellen können.",
+        "coverAlt": "KG-DEV Residences mit Blick auf das Mittelmeer in der Abenddämmerung",
+        "galleryTitle": "Projektgalerie",
+        "expandImage": "Bild vergrößern",
+        "closeImage": "Bild schließen",
+        "previousImage": "Vorheriges Bild",
+        "nextImage": "Nächstes Bild",
+        "reelLink": "Reel ansehen",
+        "projectLink": "Live-Demo öffnen",
+        "title": "KG-DEV Residences",
+        "story": [
+          {
+            "title": "Die Aufgabe",
+            "copy": "Kaufinteressenten sollen erkennen, wo jede Wohnung im Gebäude liegt, was sie auszeichnet und wie sie eine Anfrage stellen können."
+          },
+          {
+            "title": "Der Ansatz",
+            "copy": "Ich habe die Architekturvisualisierungen mit Wohnungsdaten verknüpft. Die Gebäudeansicht, auswählbare Terrassen und acht illustrierte Bauphasen vermitteln einen Überblick, bevor Besucher einzelne Wohnungen ansehen."
+          },
+          {
+            "title": "Das Ergebnis",
+            "copy": "Besucher können Wohnungen vormerken und vergleichen, einen Beispielgrundriss erkunden und eine Demo-Anfrage mit vorausgewählter Wohnung öffnen."
+          }
+        ],
+        "items": [
+          {
+            "title": "Vom Foto zum 3D-Modell",
+            "copy": "Die Außenansicht geht in ein drehbares Modell über, das das Gebäude aus mehreren Blickwinkeln zeigt.",
+            "alt": "Drehbares 3D-Gebäudemodell im Farbthema Riviera Dusk"
+          },
+          {
+            "title": "Wohnungsauswahl an der Fassade",
+            "copy": "Wer eine Terrasse auswählt, sieht Etage, Fläche, Preis und Verfügbarkeit und gelangt zur Detailseite der Wohnung.",
+            "alt": "Ausgewählte Terrasse mit einer Verbindungslinie zur Wohnungskarte"
+          },
+          {
+            "title": "Interaktiver 3D-Grundriss",
+            "copy": "Der Beispielgrundriss lässt sich drehen, vergrößern und von oben betrachten. So wird die Raumaufteilung verständlich.",
+            "alt": "Dreidimensionaler Grundriss mit Bedienelementen zum Drehen und Zoomen"
+          },
+          {
+            "title": "Innenräume der Musterwohnung",
+            "copy": "Ein 3D-Rundgang führt durch dieselbe Musterwohnung. Die Innenraumgalerie zeigt Materialien und Einrichtung.",
+            "alt": "Schlafzimmer der Musterwohnung im 3D-Rundgang"
+          },
+          {
+            "title": "Filter und Wohnungsvergleich",
+            "copy": "Wohnungen lassen sich nach Gebäudeteil, Schlafzimmern, Verfügbarkeit oder Preis filtern. Bis zu drei Einheiten lassen sich direkt vergleichen.",
+            "alt": "Wohnungssuche mit vier Filtern und einer Ergebnisliste"
+          },
+          {
+            "title": "Sprachen und Farbthemen",
+            "copy": "Die Website kann auf Englisch, Serbisch und Deutsch genutzt werden. Das Themenmenü wechselt die Farbpalette.",
+            "alt": "Gebäude von KG-DEV Residences mit geöffnetem Farbthemenmenü und ausgewähltem Thema Coastal Blue"
+          }
+        ]
+      },
+      "why": {
+        "label": "PERSÖNLICHER ANSATZ",
+        "items": [
+          {
+            "id": "communication",
+            "title": "Ein direkter Kontakt",
+            "copy": "Fragen und Feedback erreichen die Person, die Ihre Website entwickelt."
+          },
+          {
+            "id": "judgment",
+            "title": "Technisches Urteilsvermögen",
+            "copy": "Erfahrung mit Websites und Geschäftsanwendungen unterstützt praktische Entscheidungen."
+          },
+          {
+            "id": "delivery",
+            "title": "Verantwortung bis zur Übergabe",
+            "copy": "Ich prüfe das Ergebnis am vereinbarten Umfang und erkläre die nächsten Schritte."
+          }
+        ],
+        "intro": "Ich bleibe von den ersten technischen Entscheidungen bis zur abschließenden Prüfung beteiligt. Sie sprechen direkt mit der Entwicklerin, die Ihre Website umsetzt; wichtige Details behalten ihren Kontext.",
+        "title": "Direkte Zusammenarbeit. Klare Verantwortung.",
+        "titleHighlight": "Direkte Zusammenarbeit"
+      },
+      "process": {
+        "label": "VON DER IDEE ZUR OBERFLÄCHE",
+        "liveLabel": "Live",
+        "items": [
+          {
+            "title": "Verstehen",
+            "copy": "Wir klären Ziele, Zielgruppe, Inhalte und Rahmenbedingungen."
+          },
+          {
+            "title": "Struktur",
+            "copy": "Ich ordne Seiten, Informationen und wichtige Nutzerwege."
+          },
+          {
+            "title": "Entwicklung",
+            "copy": "Die Richtung wird zu einer responsiven, zugänglichen Oberfläche."
+          },
+          {
+            "title": "Launch",
+            "copy": "Ich teste den vereinbarten Umfang und bereite die Veröffentlichung vor."
+          }
+        ],
+        "title": "Eine Website entsteht durch 4 klare Entscheidungen.",
+        "titleHighlight": "4 klare Entscheidungen"
+      },
+      "faq": {
+        "label": "HÄUFIGE FRAGEN",
+        "title": "Antworten vor dem Projektstart.",
+        "items": [
+          {
+            "question": "Brauche ich eine neue Website oder einen Relaunch?",
+            "answer": "Zuerst prüfen wir, was bereits funktioniert und was die Nutzung erschwert. Eine gezielte Überarbeitung kann genügen; eine Neuentwicklung ist sinnvoll, wenn Struktur oder Technik Ihre Anforderungen nicht mehr tragen."
+          },
+          {
+            "question": "Werden Design und Entwicklung individuell umgesetzt?",
+            "answer": "Struktur und Umsetzung plane ich passend zu Ihren Inhalten und Anforderungen. Den genauen Umfang für Design und Entwicklung vereinbaren wir vor Projektbeginn."
+          },
+          {
+            "question": "Funktioniert die Website auf Mobilgeräten?",
+            "answer": "Ja. Responsive Darstellung und nutzbare Interaktionen auf Smartphone, Tablet und Desktop gehören zu Entwicklung und Tests."
+          },
+          {
+            "question": "Berücksichtigen Sie SEO und Ladegeschwindigkeit?",
+            "answer": "Semantische Struktur, auffindbare Inhalte und effizientes Laden fließen in die technische Grundlage ein. Suchrankings hängen auch von Faktoren außerhalb der Website-Entwicklung ab und können nicht garantiert werden."
+          },
+          {
+            "question": "Können Sie meine bestehende Website verbessern?",
+            "answer": "Ja. Ich kann Struktur, Bedienbarkeit, Responsivität und technische Probleme prüfen und einen gezielten Verbesserungsumfang vorschlagen."
+          },
+          {
+            "question": "Wie laufen Zeitplanung und Zusammenarbeit ab?",
+            "answer": "Wir legen Umfang, Materialien, Zuständigkeiten und Abstimmungspunkte gemeinsam fest. Der Zeitrahmen hängt von Inhalt und Komplexität ab; ich bestätige ihn nach der Projektklärung."
+          }
+        ]
+      },
+      "contactSection": {
+        "label": "Kontaktieren Sie mich",
+        "title": "Kontaktieren Sie mich zu Ihrem Website-Projekt.",
+        "copy": "Beschreiben Sie, was Sie entwickeln oder verbessern möchten. Ich prüfe Ihre Angaben und antworte persönlich."
+      },
+      "problems": {
+        "label": "DIE HERAUSFORDERUNG",
+        "title": "Eine gute Website löst Probleme, statt neue zu schaffen.",
+        "titleHighlight": "löst Probleme",
+        "items": [
+          {
+            "id": "outdated-design",
+            "problem": "Veraltetes Design, schwacher Eindruck",
+            "solution": "Ein modernes, einheitliches Design zeigt Besuchern, was Sie anbieten und warum sich eine Anfrage lohnt."
+          },
+          {
+            "id": "findability",
+            "problem": "Wichtige Infos sind schwer zu finden",
+            "solution": "Eine klare Navigation führt Besucher zu Ihren Leistungen, Arbeitsbeispielen und Kontaktmöglichkeiten."
+          },
+          {
+            "id": "performance",
+            "problem": "Langsame Website, aufwendige Pflege",
+            "solution": "Optimierte Bilder und schlanker Code verkürzen die Ladezeit. Eine klare Struktur erleichtert die Pflege."
+          }
+        ]
+      },
+      "quality": {
+        "label": "MIT ABSICHT ENTWICKELT",
+        "items": [
+          {
+            "id": "performance",
+            "title": "Performance",
+            "copy": "Effiziente Dateien und fokussierter Code unterstützen kurze Ladezeiten."
+          },
+          {
+            "id": "accessibility",
+            "title": "Barrierefreiheit",
+            "copy": "Semantische Struktur, Tastaturzugang und sichtbare Zustände helfen mehr Menschen."
+          },
+          {
+            "id": "seo",
+            "title": "Technisches SEO",
+            "copy": "Klares HTML und auffindbare Seiten bilden eine solide technische Grundlage."
+          },
+          {
+            "id": "responsive",
+            "title": "Responsives Design",
+            "copy": "Inhalte und Aktionen bleiben auf verschiedenen Bildschirmgrößen nutzbar."
+          },
+          {
+            "id": "maintenance",
+            "title": "Wartbarkeit",
+            "copy": "Verständliche Bausteine machen spätere Änderungen weniger anfällig."
+          }
+        ],
+        "title": "Details, die eine Website verlässlich machen.",
+        "titleHighlight": "verlässlich"
+      }
+    }
+  }
+}

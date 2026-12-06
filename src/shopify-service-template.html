@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="{{attr:lang}}" class="performance-mode" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title data-content="meta.title"></title>
+  <meta name="description" content="" data-content-content="meta.description" />
+  <meta name="author" content="{{attr:shared.site.author}}" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="theme-color" content="{{attr:shared.site.themeColor}}" />
+  <link rel="canonical" href="{{attr:seo.canonical}}" />
+  {{seoHeadAlternates}}
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="" data-content-content="meta.title" />
+  <meta property="og:description" content="" data-content-content="meta.description" />
+  <meta property="og:site_name" content="{{attr:shared.site.name}}" />
+  <meta property="og:locale" content="{{attr:meta.ogLocale}}" />
+  {{ogAlternateLocales}}
+  <meta property="og:url" content="{{attr:seo.canonical}}" />
+  <meta property="og:image" content="{{attr:seo.ogImageUrl}}" />
+  <meta property="og:image:width" content="{{attr:shared.site.ogImageWidth}}" />
+  <meta property="og:image:height" content="{{attr:shared.site.ogImageHeight}}" />
+  <meta property="og:image:alt" content="{{attr:meta.ogImageAlt}}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="" data-content-content="meta.title" />
+  <meta name="twitter:description" content="" data-content-content="meta.description" />
+  <meta name="twitter:image" content="{{attr:seo.ogImageUrl}}" />
+  <meta name="twitter:image:alt" content="{{attr:meta.ogImageAlt}}" />
+  <link rel="icon" href="{{assetPrefix}}favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="{{assetPrefix}}favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="{{assetPrefix}}favicon-16.png" type="image/png" sizes="16x16" />
+  <link rel="icon" href="{{rootPrefix}}favicon.ico" type="image/x-icon" sizes="32x32" />
+  <link rel="apple-touch-icon" href="{{assetPrefix}}apple-touch-icon.png" sizes="180x180" />
+  <script type="application/ld+json">{{json:seo.jsonLd}}</script>
+  <style data-critical-css>{{criticalCss}}</style>
+  <link rel="preload" href="{{assetPrefix}}style.css?v=20261206-project-gallery" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="{{assetPrefix}}style.css?v=20261206-project-gallery"></noscript>
+</head>
+<body class="shopify-page">
+  <a href="#main-content" class="skip-link" data-content="a11y.skip"></a>
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="{{homePath}}" class="nav-logo" aria-label="{{attr:shared.name}}">
+        <span class="nav-logo-mark" aria-hidden="true"><img class="nav-signature-svg" src="{{assetPrefix}}brand/signature-symbol-source.svg" alt="" width="61" height="50" /></span>
+        <span class="nav-logo-text">{{text:shared.name}}</span>
+      </a>
+      <nav class="nav-links" aria-label="" data-content-aria-label="nav.primaryAria">
+        <a href="{{homePath}}" data-content="nav.homeLabel"></a>
+        {{servicesNav:desktop}}
+        <a href="#work" data-content="nav.workLabel"></a>
+        <a href="#process" data-content="nav.processLabel"></a>
+        <a href="#faq" data-content="nav.faqLabel"></a>
+      </nav>
+      <div class="nav-right">
+        <div class="nav-controls">{{localeMenu:desktop}}</div>
+        <a href="{{contactPath}}" class="nav-cta" data-content="nav.cta"></a>
+        <button class="nav-hamburger" id="hamburger" aria-label="{{attr:ui.menuOpen}}" data-label-open="{{attr:ui.menuOpen}}" data-label-close="{{attr:ui.menuClose}}" aria-controls="nav-mobile" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <nav class="nav-mobile" id="nav-mobile" aria-hidden="true" aria-label="" data-content-aria-label="nav.mobileAria">
+    <div class="nav-mobile-panel">
+      <div class="nav-mobile-top">
+        <div class="nav-mobile-brand-row">
+          <a href="{{homePath}}" class="nav-mobile-brand"><span class="nav-logo-mark" aria-hidden="true"><img class="nav-signature-svg" src="{{assetPrefix}}brand/signature-symbol-source.svg" alt="" width="61" height="50" /></span><span class="nav-mobile-brand-name">{{text:shared.name}}</span></a>
+          <button class="nav-mobile-close" type="button" data-mobile-menu-close aria-label="{{attr:ui.menuClose}}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg></button>
+        </div>
+        <a href="{{contactPath}}" class="nav-mobile-cta" data-content="nav.cta"></a>
+      </div>
+      <div class="nav-mobile-links">
+        <a href="{{homePath}}" class="nav-mobile-link" data-content="nav.homeLabel"></a>
+        {{servicesNav:mobile}}
+        <a href="#work" class="nav-mobile-link" data-content="nav.workLabel"></a>
+        <a href="#process" class="nav-mobile-link" data-content="nav.processLabel"></a>
+        <a href="#faq" class="nav-mobile-link" data-content="nav.faqLabel"></a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content" tabindex="-1" data-section-overview="{{attr:sectionOverview.label}}">
+    <section class="shopify-hero" id="home" aria-labelledby="shopify-heading" data-section-label="{{attr:sectionOverview.home}}">
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div><div class="hero-orb hero-orb-2" aria-hidden="true"></div><div class="hero-orb hero-orb-3" aria-hidden="true"></div><div class="hero-grid" aria-hidden="true"></div>
+      <div class="container shopify-hero-inner">
+        <nav class="shopify-breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{homePath}}"><svg class="shopify-breadcrumb-home" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.75 9 7.25-6 7.25 6v7.5a.75.75 0 0 1-.75.75H3.5a.75.75 0 0 1-.75-.75V9Z"/><path d="M7.5 17.25v-5.5h5v5.5"/></svg><span data-content="breadcrumb.home"></span></a></li>
+            <li><svg class="shopify-breadcrumb-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 2.5 3.5 3.5-3.5 3.5"/></svg><span aria-current="page" data-content="breadcrumb.current"></span></li>
+          </ol>
+        </nav>
+        <div class="shopify-hero-layout">
+          <div class="shopify-hero-copy">
+            <a class="shopify-hero-mark" href="https://www.shopify.com/" aria-label="Shopify">
+              <img src="{{assetPrefix}}brand/shopify-logo-inverted-primary.svg" alt="" width="304" height="87" decoding="async">
+            </a>
+            <h1 id="shopify-heading" data-service-title>{{heading:hero}}</h1>
+            <p class="shopify-hero-intro shopify-enter" data-content="hero.intro"></p>
+            <p class="shopify-hero-support shopify-enter" data-content="hero.support"></p>
+            <div class="shopify-hero-actions shopify-enter"><a class="btn btn-primary" href="{{contactPath}}"><span data-content="hero.primaryCta"></span><span aria-hidden="true">→</span></a><a class="btn btn-ghost" href="#work" data-content="hero.secondaryCta"></a></div>
+          </div>
+          <div class="shopify-hero-visual shopify-enter">
+            <a class="shopify-project-preview" href="#work" aria-label="{{attr:hero.visualLabel}}">
+              <div class="shopify-project-desktop">
+                <div class="shopify-project-window" aria-hidden="true">
+                  <span class="project-browser-controls"><i></i><i></i><i></i></span>
+                  <span class="project-browser-address">mystaroptic.com</span>
+                </div>
+                <img src="{{assetPrefix}}projects/mystar-storefront.webp?v=20261205-crop" alt="{{attr:caseStudy.visuals.home.alt}}" width="1440" height="838" decoding="async" fetchpriority="high">
+              </div>
+              <div class="shopify-project-phone phone-iphone-17-pro">
+                <div class="phone-display">
+                  <img src="{{assetPrefix}}mystar-mobile.avif?v=20261205" alt="{{attr:caseStudy.visuals.mobile.alt}}" width="540" height="1080" decoding="async">
+                </div>
+                <span class="phone-left-buttons" aria-hidden="true"></span>
+                <span class="phone-right-buttons" aria-hidden="true"></span>
+              </div>
+              <span class="project-preview-caption">{{text:hero.visualLabel}} <span aria-hidden="true">↘</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <section class="shopify-section shopify-paths" id="paths" aria-labelledby="shopify-paths-title" data-section-label="{{attr:sectionOverview.paths}}">
+      <div class="container">
+        <header class="shopify-path-heading shopify-enter">
+          <p class="section-label section-overview-label" data-content="sectionOverview.paths"></p>
+          <h2 id="shopify-paths-title" data-service-title>{{heading:paths}}</h2>
+        </header>
+        <div class="shopify-path-options">{{pathOptions}}</div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <section class="shopify-section shopify-section-tinted" id="services" aria-labelledby="shopify-services-title" data-section-label="{{attr:sectionOverview.services}}">
+      <div class="container shopify-services-layout">
+        <header class="shopify-section-header shopify-services-header shopify-enter">
+          <p class="section-label section-overview-label" data-content="sectionOverview.services"></p>
+          <h2 id="shopify-services-title" data-service-title>{{heading:services}}</h2>
+          <p class="shopify-services-intro" data-content="services.intro"></p>
+        </header>
+        <ol class="shopify-service-list process-flow" role="list">{{serviceItems}}
+        </ol>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+  <section class="projects section shopify-section" id="work" aria-labelledby="shopify-work-title" data-section-label="{{attr:sectionOverview.caseStudy}}" data-premium-section>
+    <div class="container">
+      <div class="mystar-showcase">
+        <header class="mystar-intro">
+          <p class="section-label section-overview-label" data-content="sectionOverview.caseStudy"></p>
+          <h2 id="shopify-work-title"><span class="gradient-text">MyStar</span> <span class="mystar-subtitle" data-content="caseStudy.subtitle"></span></h2>
+          <p class="mystar-lead" data-content="caseStudy.intro"></p>
+        </header>
+
+        <div class="mystar-preview" id="mystar-storefront">
+          <div class="mystar-desktop">
+            <img src="{{assetPrefix}}projects/mystar-storefront.webp?v=20261205-crop" alt="{{attr:caseStudy.visuals.home.alt}}" width="1440" height="838" loading="lazy" decoding="async">
+          </div>
+          <div class="mystar-phone case-study-phone-device phone-iphone-17-pro">
+            <div class="phone-display">
+              <img src="{{assetPrefix}}mystar-mobile.avif?v=20261205" alt="{{attr:caseStudy.visuals.mobile.alt}}" width="540" height="1080" loading="lazy" decoding="async">
+            </div>
+            <span class="phone-left-buttons" aria-hidden="true"></span>
+            <span class="phone-right-buttons" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+
+      <ul class="case-study-snapshot" role="list">
+        <li class="case-study-snapshot-item">
+          <p class="case-study-kicker" data-content="caseStudy.snapshot.0.title"></p>
+          <h3 data-content="caseStudy.snapshot.0.headline"></h3>
+          <p data-content="caseStudy.snapshot.0.copy"></p>
+        </li>
+        <li class="case-study-snapshot-item">
+          <p class="case-study-kicker" data-content="caseStudy.snapshot.1.title"></p>
+          <h3 data-content="caseStudy.snapshot.1.headline"></h3>
+          <p data-content="caseStudy.snapshot.1.copy"></p>
+        </li>
+        <li class="case-study-snapshot-item case-study-snapshot-result">
+          <p class="case-study-kicker" data-content="caseStudy.snapshot.2.title"></p>
+          <h3 data-content="caseStudy.snapshot.2.headline"></h3>
+          <p data-content="caseStudy.snapshot.2.copy"></p>
+        </li>
+      </ul>
+
+      <article class="case-study-prescription case-study-surface reveal" id="mystar-prescription" aria-labelledby="mystar-prescription-title">
+        <div class="case-study-prescription-copy">
+          <div class="case-study-kicker" data-content="caseStudy.prescription.label"></div>
+          <h3 id="mystar-prescription-title" data-content="caseStudy.prescription.title"></h3>
+          <p data-content="caseStudy.prescription.summary"></p>
+        </div>
+        <a class="case-study-image-link" href="{{attr:prescriptionImage.image}}" aria-labelledby="mystar-prescription-caption mystar-prescription-expand" data-gallery-open>
+          <img src="{{attr:prescriptionImage.image}}" alt="{{attr:caseStudy.visuals.prescription.alt}}" width="{{attr:prescriptionImage.width}}" height="{{attr:prescriptionImage.height}}" loading="lazy" decoding="async">
+          <span class="case-study-image-footer">
+            <span id="mystar-prescription-caption" data-content="caseStudy.visuals.prescription.caption"></span>
+            <span class="case-study-image-expand">
+              <span id="mystar-prescription-expand" data-content="galleryUi.expandImage"></span>
+              <span aria-hidden="true">⤢</span>
+            </span>
+          </span>
+        </a>
+      </article>
+
+      <details class="case-study-disclosure">
+        <summary class="case-study-disclosure-toggle">
+          <span class="case-study-disclosure-show" data-content="caseStudy.details.show"></span>
+          <span class="case-study-disclosure-hide" data-content="caseStudy.details.hide"></span>
+          <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5"/></svg>
+        </summary>
+        <article class="case-study-build" id="case-study-details" aria-labelledby="case-study-implementation-title">
+          <header class="case-study-build-heading">
+            <h3 id="case-study-implementation-title" data-content="caseStudy.details.title"></h3>
+            <p data-content="caseStudy.details.intro"></p>
+          </header>
+
+          <div class="case-study-build-store">
+            <section>
+              <h4 class="case-study-build-topic">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></svg>
+                <span data-content="caseStudy.details.catalog.title"></span>
+              </h4>
+              <ul class="case-study-build-points" role="list">
+                <li data-content="caseStudy.details.catalog.copy"></li>
+                <li data-content="caseStudy.details.catalog.shopperBenefit"></li>
+              </ul>
+            </section>
+            <section>
+              <h4 class="case-study-build-topic">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21v-4a5 5 0 0 0-5-5H4m4-4-4 4 4 4m4 1v-2a5 5 0 0 1 5-5h3m-4-4 4 4-4 4"/></svg>
+                <span data-content="caseStudy.details.product.title"></span>
+              </h4>
+              <ul class="case-study-build-points" role="list">
+                <li data-content="caseStudy.details.product.copy"></li>
+                <li data-content="caseStudy.details.product.shopperBenefit"></li>
+              </ul>
+            </section>
+          </div>
+
+          <section class="case-study-build-prescription">
+            <h4 class="case-study-build-topic">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="14" r="4"/><circle cx="18" cy="14" r="4"/><path d="M10 14a2 2 0 0 1 4 0M2 13l2-7m18 7-2-7"/></svg>
+              <span data-content="caseStudy.details.prescription.title"></span>
+            </h4>
+            <p data-content="caseStudy.details.prescription.copy"></p>
+            <ol class="case-study-build-steps" role="list">
+              <li>
+                <span class="case-study-build-step-number" aria-hidden="true"></span>
+                <h5 data-content="caseStudy.details.prescription.steps.0.title"></h5>
+                <p data-content="caseStudy.details.prescription.steps.0.copy"></p>
+              </li>
+              <li>
+                <span class="case-study-build-step-number" aria-hidden="true"></span>
+                <h5 data-content="caseStudy.details.prescription.steps.1.title"></h5>
+                <p data-content="caseStudy.details.prescription.steps.1.copy"></p>
+              </li>
+              <li>
+                <span class="case-study-build-step-number" aria-hidden="true"></span>
+                <h5 data-content="caseStudy.details.prescription.steps.2.title"></h5>
+                <p data-content="caseStudy.details.prescription.steps.2.copy"></p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="case-study-build-launch" aria-labelledby="mystar-launch-title">
+            <div>
+              <h4 class="case-study-build-topic" id="mystar-launch-title">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 16l-2-2m2 2c4.8-.4 9-4.6 10-12-7.4 1-11.6 5.2-12 10m2 2-.5 3.5L14 16v-2M8 14l-3.5.5L8 10h2m-4 8-2 2"/><circle cx="15.2" cy="8.8" r="1.3"/></svg>
+                <span data-content="caseStudy.details.launch.title"></span>
+              </h4>
+              <p data-content="caseStudy.details.launch.result"></p>
+            </div>
+            <ul class="case-study-launch-tasks" role="list">
+              <li><span data-content="caseStudy.details.launch.tasks.0"></span></li>
+              <li><span data-content="caseStudy.details.launch.tasks.1"></span></li>
+              <li><span data-content="caseStudy.details.launch.tasks.2"></span></li>
+            </ul>
+          </section>
+        </article>
+      </details>
+
+      {{projectGallery}}
+      <section class="mystar-outcomes" aria-labelledby="mystar-outcomes-title">
+        <header class="mystar-outcomes-summary">
+          <p class="mystar-outcomes-status" data-content="caseStudy.outcomes.label"></p>
+          <h3 id="mystar-outcomes-title">MyStar</h3>
+          <p class="mystar-outcomes-platform" data-content="caseStudy.outcomes.items.0.label"></p>
+          <a href="{{attr:shared.urls.mystar}}" target="_blank" rel="noopener noreferrer" class="mystar-outcomes-link">
+            <span data-content="caseStudy.cta"></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </header>
+        <ul class="mystar-outcomes-features" role="list">
+          <li class="mystar-outcomes-featured">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="14" r="4"/><circle cx="18" cy="14" r="4"/><path d="M10 14a2 2 0 0 1 4 0M2 13l2-7m18 7-2-7"/></svg>
+            <span data-content="caseStudy.outcomes.items.2.label"></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>
+            <span data-content="caseStudy.outcomes.items.1.label"></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></svg>
+            <span data-content="caseStudy.outcomes.items.4.label"></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="16" height="12" rx="2"/><rect x="15" y="10" width="7" height="11" rx="1.5"/><path d="M10 16v4m-3 0h6"/></svg>
+            <span data-content="caseStudy.outcomes.items.3.label"></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h10v4a5 5 0 0 1-10 0zM9 3v5m6-5v5m-3 9v4M5 8h14"/></svg>
+            <span data-content="caseStudy.outcomes.items.5.label"></span>
+          </li>
+        </ul>
+      </section>
+      {{relatedProject}}
+    </div>
+  </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <section class="shopify-section shopify-section-tinted" id="collaboration" aria-labelledby="shopify-why-title" data-section-label="{{attr:sectionOverview.collaboration}}"><div class="container"><header class="shopify-section-header shopify-why-header shopify-enter"><p class="section-label section-overview-label" data-content="sectionOverview.collaboration"></p><h2 id="shopify-why-title" data-service-title>{{heading:why}}</h2></header>{{whyCards}}</div></section>
+    <div class="divider" aria-hidden="true"></div>
+    <section class="shopify-section shopify-process" id="process" aria-labelledby="shopify-process-title" data-section-label="{{attr:sectionOverview.process}}">
+      <div class="container">
+        <header class="shopify-section-header">
+          <p class="section-label section-overview-label" data-content="sectionOverview.process"></p>
+          <h2 id="shopify-process-title" data-service-title>{{heading:process}}</h2>
+        </header>
+        <ol class="shopify-process-steps" role="list">{{processSteps}}
+        </ol>
+      </div>
+    </section>
+    <div class="divider" aria-hidden="true"></div>
+    <section class="shopify-section" id="faq" aria-labelledby="shopify-faq-title" data-section-label="{{attr:sectionOverview.faq}}"><div class="container shopify-faq-layout"><header class="shopify-section-header"><p class="section-label section-overview-label" data-content="sectionOverview.faq"></p><h2 id="shopify-faq-title" data-service-title>{{text:faq.title}}</h2></header><div class="shopify-faq-list">{{faqItems}}</div></div></section>
+    <div class="divider" aria-hidden="true"></div>
+    <section class="contact section" id="contact" aria-labelledby="shopify-contact-title" data-section-label="{{attr:sectionOverview.contact}}"><div class="container"><div class="contact-editorial"><header class="contact-copy"><div class="section-label section-overview-label reveal" data-content="sectionOverview.contact"></div><h2 class="section-title" id="shopify-contact-title" data-service-title>{{text:finalCta.title}}</h2><p class="contact-intro reveal reveal-delay-2" data-content="finalCta.copy"></p></header>{{contactDirect}}{{contactForm}}</div></div></section>
+  </main>
+
+  {{footer}}
+  <script src="{{assetPrefix}}main.js?v=20261206-project-gallery" defer></script>
+</body>
+</html>

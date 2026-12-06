@@ -28,7 +28,7 @@ test('country mapping, enabled DE, missing and invalid country', async () => {
 });
 
 test('explicit paths, assets and unsafe methods bypass routing', async () => {
-  for (const path of ['/sr/', '/de/', '/assets/style.css', '/robots.txt', '/favicon.ico', '/unknown']) {
+  for (const path of ['/sr/', '/de/', '/services/shopify-development/', '/sr/izrada-shopify-prodavnica/', '/de/shopify-entwicklung/', '/services/web-development/', '/sr/izrada-sajtova/', '/de/webentwicklung/', '/assets/style.css', '/robots.txt', '/favicon.ico', '/unknown']) {
     assert.equal((await request(path, { country: 'RS', cookie: 'en' })).status, 200);
   }
   assert.equal((await request('/', { country: 'RS', method: 'POST' })).status, 200);

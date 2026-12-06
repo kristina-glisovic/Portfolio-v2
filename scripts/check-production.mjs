@@ -179,6 +179,63 @@ for (const [locale, route] of Object.entries(routes)) {
   }
 }
 
+const shopifyGroup = content.pageGroups?.shopifyService;
+if (!shopifyGroup?.locales?.en || !shopifyGroup?.locales?.sr || !shopifyGroup?.locales?.de) fail('Shopify service page group is incomplete');
+const shopifyPages = Object.fromEntries(await Promise.all(Object.entries(shopifyGroup.locales).map(async ([locale, page]) => [
+  locale,
+  { page, html: await readFile(resolve(rootDir, page.output), 'utf8'), url: `${origin}${page.route}` }
+])));
+const shopifyDefaultUrl = shopifyPages[shopifyGroup.defaultLocale].url;
+for (const [locale, { page, html, url }] of Object.entries(shopifyPages)) {
+  const head = html.match(/<head>([\s\S]*?)<\/head>/)?.[1] || '';
+  if (!html.includes(`<html lang="${page.lang}"`) || (html.match(/<h1\b/g) || []).length !== 1) fail(`${page.output} has invalid language or H1 structure`);
+  const canonical = head.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+  if (canonical !== url || meta(html, 'property', 'og:url') !== url) fail(`${page.output} canonical or og:url is incorrect`);
+  const alternates = Object.fromEntries([...head.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map(match => [match[1], match[2]]));
+  const expectedAlternates = Object.fromEntries(Object.entries(shopifyPages).map(([id, item]) => [item.page.hreflang, item.url]));
+  expectedAlternates['x-default'] = shopifyDefaultUrl;
+  if (JSON.stringify(alternates) !== JSON.stringify(expectedAlternates)) fail(`${page.output} has an invalid Shopify hreflang cluster`);
+  const jsonLdText = head.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1];
+  let graph;
+  try { graph = JSON.parse(jsonLdText)?.['@graph']; } catch { fail(`${page.output} JSON-LD does not parse`); }
+  const types = new Set(graph?.map(item => item['@type']));
+  for (const type of ['WebPage', 'Service', 'BreadcrumbList']) if (!types.has(type)) fail(`${page.output} is missing ${type} structured data`);
+  if ((html.match(/class="shopify-service-item process-flow-item"/g) || []).length !== 6 || (html.match(/<details class="shopify-faq-item" open\b/g) || []).length !== 6) {
+    fail(`${page.output} must expose six service entries and six FAQs`);
+  }
+  for (const counterpart of Object.values(shopifyPages)) {
+    if (!html.includes(counterpart.page.route)) fail(`${page.output} does not link to ${counterpart.page.route}`);
+  }
+}
+
+const webGroup = JSON.parse(await readFile(resolve(rootDir, 'src/web-service-content.json'), 'utf8'));
+if (webGroup.defaultLocale !== 'en' || !webGroup.locales?.en || !webGroup.locales?.sr || !webGroup.locales?.de) fail('Web service page group is incomplete');
+const webPages = Object.fromEntries(await Promise.all(Object.entries(webGroup.locales).map(async ([locale, page]) => [
+  locale,
+  { page, html: await readFile(resolve(rootDir, page.output), 'utf8'), url: `${origin}${page.route}` }
+])));
+const webDefaultUrl = webPages[webGroup.defaultLocale].url;
+for (const [locale, { page, html, url }] of Object.entries(webPages)) {
+  const head = html.match(/<head>([\s\S]*?)<\/head>/)?.[1] || '';
+  if (!html.includes(`<html lang="${page.lang}"`) || (html.match(/<h1\b/g) || []).length !== 1) fail(`${page.output} has invalid language or H1 structure`);
+  if (!head.includes(`<title>${page.meta.title}</title>`) || meta(html, 'name', 'description') !== page.meta.description) fail(`${page.output} metadata is incorrect`);
+  if (head.match(/<link rel="canonical" href="([^"]+)"/)?.[1] !== url || meta(html, 'property', 'og:url') !== url) fail(`${page.output} canonical or og:url is incorrect`);
+  const alternates = Object.fromEntries([...head.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map(match => [match[1], match[2]]));
+  const expectedAlternates = Object.fromEntries(Object.values(webPages).map(item => [item.page.hreflang, item.url]));
+  expectedAlternates['x-default'] = webDefaultUrl;
+  if (JSON.stringify(alternates) !== JSON.stringify(expectedAlternates)) fail(`${page.output} Web service hreflang cluster is incorrect`);
+  let graph;
+  try { graph = JSON.parse(head.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1])?.['@graph']; } catch { fail(`${page.output} JSON-LD does not parse`); }
+  for (const type of ['WebPage', 'Service', 'BreadcrumbList']) if (!graph?.some(item => item['@type'] === type)) fail(`${page.output} is missing ${type} structured data`);
+  if (!graph.some(item => item['@type'] === 'WebPage' && item.author?.['@id'] === `${origin}/#person`)) fail(`${page.output} Person reference is incorrect`);
+  if ((html.match(/class="web-primary-service shopify-enter"/g) || []).length !== 2 || (html.match(/class="web-support-service shopify-enter"/g) || []).length !== 4 || (html.match(/<details class="shopify-faq-item" open\b/g) || []).length !== 6) fail(`${page.output} must expose six services and six FAQs`);
+  if (!html.includes('data-contact-form') || !html.includes(`data-contact-endpoint="${contactEndpoint}"`)) fail(`${page.output} contact form is incomplete`);
+  for (const counterpart of Object.values(webPages)) if (!html.includes(`href="${counterpart.page.route}"`)) fail(`${page.output} language switching does not link to ${counterpart.page.route}`);
+  if (!html.includes(`href="${shopifyGroup.locales[locale].route}"`)) fail(`${page.output} is missing the related Shopify link`);
+  const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]));
+  for (const anchor of [...html.matchAll(/href="#([^"]+)"/g)].map(match => match[1])) if (!ids.has(anchor)) fail(`${page.output} contains a dead #${anchor} anchor`);
+}
+
 if (/translations\.json|\b(?:localStorage|sessionStorage|indexedDB)\b|document\.cookie/.test(mainJs)) {
   fail('production JavaScript contains obsolete localization or persistent browser-storage logic');
 }
@@ -189,7 +246,11 @@ if (/googletagmanager|google-analytics|\bgtag\s*\(|\bfbq\s*\(|tracking pixel/i.t
 if (!robots.includes(`Sitemap: ${origin}/sitemap.xml`)) fail('robots.txt does not reference the production sitemap');
 if (/example\.com/i.test(robots) || /example\.com/i.test(sitemap)) fail('crawl files contain example.com');
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-const expectedSitemapUrls = enabledLocales.map(locale => routes[locale.id].url);
+const expectedSitemapUrls = [
+  ...enabledLocales.map(locale => routes[locale.id].url),
+  ...Object.values(shopifyPages).map(item => item.url),
+  ...Object.values(webPages).map(item => item.url)
+];
 if (JSON.stringify(sitemapUrls) !== JSON.stringify(expectedSitemapUrls)) {
   fail('sitemap.xml does not contain exactly the enabled locale routes');
 }

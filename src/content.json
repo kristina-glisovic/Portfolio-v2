@@ -76,6 +76,7 @@
     },
     "urls": {
       "mystar": "https://mystaroptic.com",
+      "kgResidences": "https://kg-residences-app.kristinaglisovic.dev/",
       "recognition2023": "https://www.its.edu.rs/2025/03/18/its-obelezio-svecanu-dodelu-diploma-160-novih-its-diplomaca/",
       "recognition2024": "https://www.its.edu.rs/2026/01/15/its-izabrao-studenta-generacije-i-studente-generacije-na-studijskim-programima-za-2024-25-godinu/",
       "linkedin": "https://www.linkedin.com/in/kristina-glišović",
@@ -86,8 +87,1356 @@
       "endpoint": "/api/contact"
     }
   },
+  "pageGroups": {
+    "shopifyService": {
+      "defaultLocale": "en",
+      "locales": {
+        "en": {
+          "route": "/services/shopify-development/",
+          "output": "services/shopify-development/index.html",
+          "lang": "en",
+          "hreflang": "en",
+          "meta": {
+            "title": "Shopify Developer & Store Development | Kristina Glišović",
+            "description": "Independent Shopify developer for complete store builds, custom themes, redesigns, integrations, technical SEO and performance optimization.",
+            "ogLocale": "en_US",
+            "ogImageAlt": "MyStar Shopify storefront developed by Kristina Glišović"
+          },
+          "a11y": {
+            "skip": "Skip to content"
+          },
+          "ui": {
+            "menuOpen": "Open menu",
+            "menuClose": "Close menu",
+            "languageMenuLabel": "Choose language",
+            "languageCurrent": "Current language"
+          },
+          "nav": {
+            "primaryAria": "Shopify service navigation",
+            "mobileAria": "Mobile Shopify service navigation",
+            "cta": "Contact me",
+            "homeLabel": "Home",
+            "servicesLabel": "Services",
+            "workLabel": "Selected Work",
+            "processLabel": "Process",
+            "faqLabel": "FAQ"
+          },
+          "breadcrumb": {
+            "home": "Home",
+            "current": "Shopify Development"
+          },
+          "hero": {
+            "brandLabel": "Shopify Development",
+            "brandDescriptor": "Custom e-commerce solutions",
+            "serviceLabel": "Shopify Development",
+            "title": "Shopify stores built for easier shopping.",
+            "titleHighlight": "for easier shopping",
+            "intro": "I build and redesign Shopify stores so customers can find the right products and get through checkout easily.",
+            "support": "You work directly with the developer building your store.",
+            "primaryCta": "Contact me",
+            "secondaryCta": "View Selected Work",
+            "visualLabel": "Explore the MyStar case study"
+          },
+          "paths": {
+            "title": "Do you already have a Shopify store?",
+            "titleHighlight": "Shopify store",
+            "items": [
+              {
+                "id": "new-store",
+                "title": "New Shopify store",
+                "points": [
+                  "Store setup and product catalog",
+                  "Theme setup and localization",
+                  "Store navigation and product collections",
+                  "Product page setup",
+                  "Payment methods and shipping setup",
+                  "Device testing and launch support"
+                ],
+                "mobilePoints": [
+                  "Catalog, navigation and product pages",
+                  "Theme setup and localization",
+                  "Payment and shipping setup",
+                  "Testing and launch support"
+                ]
+              },
+              {
+                "id": "custom-work",
+                "title": "Existing store improvements",
+                "points": [
+                  "Redesign and new features",
+                  "App integrations",
+                  "Technical SEO and performance",
+                  "Improved product search and filters",
+                  "Custom Shopify theme sections",
+                  "Cart improvements and a clearer path to checkout"
+                ],
+                "mobilePoints": [
+                  "Theme redesign and new features",
+                  "App integrations",
+                  "Technical SEO and performance",
+                  "Search, filters, cart and checkout improvements"
+                ]
+              }
+            ]
+          },
+          "services": {
+            "label": "Shopify Services",
+            "title": "Build and improve your Shopify store.",
+            "titleHighlight": "your Shopify store",
+            "intro": "I build new stores and improve existing ones, with the scope tailored to what your business needs.",
+            "items": [
+              {
+                "id": "store-development",
+                "title": "Store Development",
+                "copy": "Shopify setup, product and collection structure, localization and testing before launch."
+              },
+              {
+                "id": "redesign",
+                "title": "Store Redesign",
+                "copy": "A clearer, more consistent storefront that helps customers find their way."
+              },
+              {
+                "id": "integrations",
+                "title": "Shopify Apps & Integrations",
+                "copy": "Selection and setup of apps and integrations that fit your business workflows."
+              },
+              {
+                "id": "custom-themes",
+                "title": "Custom Shopify Themes",
+                "copy": "Theme sections and features tailored to your brand and how customers shop."
+              },
+              {
+                "id": "ux-cro",
+                "title": "UX & Conversion",
+                "copy": "Easier product discovery, clearer product pages and fewer steps in the buying process."
+              },
+              {
+                "id": "seo-performance",
+                "title": "Technical SEO & Performance",
+                "copy": "Semantic content structure, technical SEO and faster loading built in from the start."
+              }
+            ]
+          },
+          "caseStudy": {
+            "label": "Selected Shopify Work",
+            "subtitle": "A new online store for Staroptic",
+            "intro": "I built MyStar from the ground up as a bilingual Shopify sales channel for eyewear and prescription ordering.",
+            "snapshot": [
+              {
+                "id": "challenge",
+                "title": "Challenge",
+                "headline": "A complex catalogue, one clear ordering flow",
+                "copy": "Bring frame selection and the optical sales process together online."
+              },
+              {
+                "id": "role",
+                "title": "My Role",
+                "headline": "End-to-end Shopify development",
+                "copy": "Store architecture, frontend, UX/UI, localization, integrations and QA."
+              },
+              {
+                "id": "result",
+                "title": "Result",
+                "headline": "Prescription eyewear available online",
+                "copy": "A bilingual Shopify store built for desktop and mobile."
+              }
+            ],
+            "overview": [
+              {
+                "id": "context",
+                "title": "Business Context",
+                "copy": "Staroptic launched MyStar as a dedicated online brand and sales channel."
+              },
+              {
+                "id": "challenge",
+                "title": "Challenge",
+                "copy": "A complex eyewear catalogue and key parts of the in-store optical process needed a clear online structure."
+              },
+              {
+                "id": "role",
+                "title": "My Role",
+                "copy": "I owned storefront architecture, Shopify and frontend development, UX/UI, localization, technical SEO, app integration, QA and ongoing improvements."
+              }
+            ],
+            "highlightsAria": "Key implementation highlights",
+            "highlights": [
+              {
+                "id": "highlight-1",
+                "title": "Store Architecture",
+                "copy": "A clear structure connects sunglasses, prescription glasses, women’s and men’s collections across the storefront."
+              },
+              {
+                "id": "highlight-2",
+                "title": "Product Discovery",
+                "copy": "Collections and filters help customers narrow the catalogue by relevant eyewear characteristics."
+              },
+              {
+                "id": "highlight-3",
+                "title": "Product Page UX",
+                "copy": "Pricing, frame specifications, sizing and purchase options are organized to reduce uncertainty."
+              }
+            ],
+            "prescription": {
+              "label": "Standout Feature",
+              "title": "Order prescription glasses online",
+              "summary": "I adapted a third-party app to Staroptic’s sales process. Customers can enter their prescription and pupillary distance and optionally upload a copy of their prescription.",
+              "copy": "I integrated and configured a third-party application, adapting the flow to Staroptic’s requirements and the information customers need when ordering prescription glasses.",
+              "contributionsAria": "Prescription ordering contributions",
+              "contributions": [
+                {
+                  "id": "contribution-1",
+                  "label": "App Integration"
+                },
+                {
+                  "id": "contribution-2",
+                  "label": "Configuration & Adaptation"
+                },
+                {
+                  "id": "contribution-3",
+                  "label": "UX Flow"
+                },
+                {
+                  "id": "contribution-4",
+                  "label": "Collaboration with the Star Optika team"
+                }
+              ]
+            },
+            "details": {
+              "show": "More information",
+              "hide": "Less information",
+              "title": "How did I build MyStar?",
+              "intro": "MyStar gave Star Optika an online sales channel for eyewear. I organized the catalogue to make frames easier to find and designed the ordering flow so shoppers can add prescription lenses directly from the frame’s product page.",
+              "catalog": {
+                "title": "Catalogue and filters",
+                "copy": "I organized sunglasses and prescription eyewear into women’s and men’s collections.",
+                "shopperBenefit": "Shoppers can filter each collection by frame color, shape and material."
+              },
+              "product": {
+                "title": "Two ways to order",
+                "copy": "I put the frame price, specifications and dimensions beside the ordering options.",
+                "shopperBenefit": "Shoppers can order the frame on its own or add prescription lenses from the same product page."
+              },
+              "prescription": {
+                "title": "From frame selection to prescription review",
+                "copy": "I worked with Star Optika employees to determine which details they need before making prescription glasses. I configured a third-party Shopify app to collect those details during ordering so the team can review them before production.",
+                "steps": [
+                  {
+                    "title": "Choose a frame and lenses",
+                    "copy": "Shoppers start the prescription lens order on the selected frame’s product page."
+                  },
+                  {
+                    "title": "Enter prescription details",
+                    "copy": "Shoppers enter the prescription for each eye and their pupillary distance. They can also attach a copy of the prescription."
+                  },
+                  {
+                    "title": "Review before production",
+                    "copy": "Star Optika employees can review the prescription details from the order before making the glasses."
+                  }
+                ]
+              },
+              "launch": {
+                "title": "Preparing and launching the store",
+                "result": "In the live Shopify store, shoppers can choose a frame and submit their prescription details online.",
+                "tasks": ["Store localized in Serbian and English", "Technical SEO implemented", "Checkout tested on desktop and mobile"]
+              }
+            },
+            "visuals": {
+              "home": {
+                "alt": "MyStar Serbian storefront homepage displayed in a desktop browser layout",
+                "caption": "Dedicated online storefront for Staroptic"
+              },
+              "mobile": {
+                "alt": "Responsive MyStar storefront homepage on mobile"
+              },
+              "prescription": {
+                "shortTitle": "Prescription",
+                "copy": "Shoppers enter the prescription for each eye and their pupillary distance. They can also upload their prescription.",
+                "alt": "Leopard ROMA glasses beside the MyStar form for manually entering a prescription",
+                "caption": "Manual prescription entry when ordering"
+              },
+              "collection": {
+                "shortTitle": "Collection",
+                "copy": "Filters by color, frame shape, and material help shoppers narrow the collection before opening a product.",
+                "alt": "MyStar women’s prescription glasses collection with color, shape and material filters",
+                "caption": "Collection filters for finding glasses"
+              },
+              "product": {
+                "shortTitle": "Product page",
+                "copy": "The product page shows the frame price and explains how to order it on its own or with prescription lenses.",
+                "alt": "MyStar prescription glasses product page with product imagery, pricing and ordering information",
+                "caption": "Frame price and options on the product page"
+              }
+            },
+            "outcomes": {
+              "label": "Delivered & Live",
+              "context": "MyStar · Shopify project",
+              "title": "Built, launched and still evolving.",
+              "items": [
+                {
+                  "id": "outcome-1",
+                  "label": "Live Shopify store"
+                },
+                {
+                  "id": "outcome-2",
+                  "label": "Serbian and English versions"
+                },
+                {
+                  "id": "outcome-3",
+                  "label": "Prescription eyewear ordering"
+                },
+                {
+                  "id": "outcome-4",
+                  "label": "Responsive storefront"
+                },
+                {
+                  "id": "outcome-5",
+                  "label": "Product and collection structure"
+                },
+                {
+                  "id": "outcome-6",
+                  "label": "Shopify app integration"
+                }
+              ]
+            },
+            "capabilitiesAria": "Project capabilities",
+            "capabilities": [
+              {
+                "id": "capability-1",
+                "label": "Shopify Development"
+              },
+              {
+                "id": "capability-2",
+                "label": "Frontend Development"
+              },
+              {
+                "id": "capability-3",
+                "label": "Store Architecture"
+              },
+              {
+                "id": "capability-4",
+                "label": "UX/UI"
+              },
+              {
+                "id": "capability-5",
+                "label": "App Integration"
+              },
+              {
+                "id": "capability-6",
+                "label": "Localization"
+              },
+              {
+                "id": "capability-7",
+                "label": "Technical SEO"
+              }
+            ],
+            "cta": "Visit MyStar"
+          },
+          "why": {
+            "label": "Why Work With Me",
+            "title": "Work directly with the person building your store.",
+            "titleHighlight": "Work directly",
+            "items": [
+              {
+                "id": "ownership",
+                "title": "Direct Collaboration",
+                "copy": "Talk with the person building your store, without handoffs or extra layers of communication."
+              },
+              {
+                "id": "business-fit",
+                "title": "A Store Shaped Around You",
+                "copy": "Your products, customers and everyday operations guide the build. Your business should not have to fit the limits of an off-the-shelf theme."
+              },
+              {
+                "id": "quality",
+                "title": "Technical Quality",
+                "copy": "I consider performance, responsive behavior, accessibility and technical SEO from the start of development."
+              },
+              {
+                "id": "communication",
+                "title": "A Clear Process",
+                "copy": "You know what is being built, why key decisions are made and what comes next."
+              }
+            ]
+          },
+          "process": {
+            "label": "Development Process",
+            "title": "From planning to store launch.",
+            "titleHighlight": "store launch",
+            "items": [
+              {
+                "id": "discovery",
+                "number": "01",
+                "title": "Discovery & Scope",
+                "copy": "We agree on goals, project scope, catalogue requirements and integrations."
+              },
+              {
+                "id": "architecture",
+                "number": "02",
+                "title": "Architecture & UX",
+                "copy": "I plan the store structure, content layout and key steps in the buying journey."
+              },
+              {
+                "id": "development",
+                "number": "03",
+                "title": "Development & Integration",
+                "copy": "I build the theme, add integrations and adapt the store for each language and screen size."
+              },
+              {
+                "id": "qa",
+                "number": "04",
+                "title": "QA & Launch",
+                "copy": "I test the buying journey on key devices and prepare the store for launch."
+              }
+            ]
+          },
+          "faq": {
+            "label": "Frequently Asked Questions",
+            "title": "Useful answers before we start.",
+            "items": [
+              {
+                "id": "new-or-existing",
+                "question": "Do you build new Shopify stores and work on existing ones?",
+                "answer": "Yes. I work on complete store builds as well as custom development, redesign and optimization for existing Shopify stores."
+              },
+              {
+                "id": "custom-theme",
+                "question": "Can you customize an existing Shopify theme?",
+                "answer": "Yes. I can create custom sections, adjust storefront behavior and extend a suitable theme without forcing a full rebuild when it is not needed."
+              },
+              {
+                "id": "migration",
+                "question": "Can you help restructure or migrate an existing store?",
+                "answer": "Yes. The scope can include catalogue and navigation restructuring, theme implementation, content migration planning, localization and launch QA."
+              },
+              {
+                "id": "integrations",
+                "question": "Do you work with Shopify apps and integrations?",
+                "answer": "Yes. I can evaluate, configure and adapt Shopify apps and connect third-party services when they support a real operational or customer need."
+              },
+              {
+                "id": "seo",
+                "question": "Are SEO and performance included?",
+                "answer": "Technical SEO, semantic structure, responsive behavior and performance are considered throughout development. The exact optimization scope depends on the store and project goals."
+              },
+              {
+                "id": "international",
+                "question": "Do you work with clients outside Serbia?",
+                "answer": "Yes. I work remotely in English and Serbian with businesses in Serbia and internationally."
+              }
+            ]
+          },
+          "finalCta": {
+            "label": "Have a Shopify project in mind?",
+            "title": "Contact me about your Shopify project.",
+            "copy": "Tell me whether you're launching a new store, improving an existing one or looking for custom functionality. I'll review your requirements and respond personally.",
+            "button": "Contact me"
+          }
+        },
+        "de": {
+          "route": "/de/shopify-entwicklung/",
+          "output": "de/shopify-entwicklung/index.html",
+          "lang": "de",
+          "hreflang": "de",
+          "meta": {
+            "title": "Shopify-Entwicklung & Onlineshops | Kristina Glišović",
+            "description": "Shopify-Shops erstellen lassen oder bestehende Shops optimieren. Individuelle Themes, Funktionen, Integrationen und technische SEO-Optimierung.",
+            "ogLocale": "de_DE",
+            "ogImageAlt": "Von Kristina Glišović entwickelter MyStar Shopify-Shop"
+          },
+          "a11y": {
+            "skip": "Zum Inhalt springen"
+          },
+          "ui": {
+            "menuOpen": "Menü öffnen",
+            "menuClose": "Menü schließen",
+            "languageMenuLabel": "Sprache wählen",
+            "languageCurrent": "Aktuelle Sprache"
+          },
+          "nav": {
+            "primaryAria": "Navigation Shopify-Leistungen",
+            "mobileAria": "Mobile Navigation Shopify-Leistungen",
+            "cta": "Kontaktieren Sie mich",
+            "homeLabel": "Startseite",
+            "servicesLabel": "Leistungen",
+            "workLabel": "Ausgewählte Arbeiten",
+            "processLabel": "Ablauf",
+            "faqLabel": "FAQ"
+          },
+          "breadcrumb": {
+            "home": "Startseite",
+            "current": "Shopify-Entwicklung"
+          },
+          "hero": {
+            "brandLabel": "Shopify-Entwicklung",
+            "brandDescriptor": "Individuelle E-Commerce-Lösungen",
+            "serviceLabel": "Shopify-Entwicklung",
+            "title": "Shopify-Shops für einfaches Einkaufen.",
+            "titleHighlight": "für einfaches Einkaufen",
+            "intro": "Ich entwickle und überarbeite Shopify-Shops, damit Ihre Kunden Produkte schnell finden und einfach zur Kasse gelangen.",
+            "support": "Sie arbeiten direkt mit der Entwicklerin Ihres Shops zusammen.",
+            "primaryCta": "Kontaktieren Sie mich",
+            "secondaryCta": "Arbeiten ansehen",
+            "visualLabel": "MyStar-Fallstudie ansehen"
+          },
+          "paths": {
+            "title": "Haben Sie bereits einen Shopify-Shop?",
+            "titleHighlight": "Shopify-Shop",
+            "items": [
+              {
+                "id": "new-store",
+                "title": "Neuer Shopify-Shop",
+                "points": [
+                  "Shop-Einrichtung und Produktkatalog",
+                  "Theme-Umsetzung und Lokalisierung",
+                  "Shop-Navigation und Produktkollektionen",
+                  "Einrichtung der Produktseiten",
+                  "Einrichtung von Zahlungsarten und Versand",
+                  "Gerätetests und Launch-Begleitung"
+                ],
+                "mobilePoints": [
+                  "Katalog, Navigation und Produktseiten",
+                  "Theme-Umsetzung und Lokalisierung",
+                  "Zahlungsarten und Versand",
+                  "Tests und Launch-Begleitung"
+                ]
+              },
+              {
+                "id": "custom-work",
+                "title": "Bestehenden Shop optimieren",
+                "points": [
+                  "Redesign und neue Funktionen",
+                  "App-Integrationen",
+                  "Technische SEO und Performance",
+                  "Verbesserte Produktsuche und Filter",
+                  "Individuelle Shopify-Theme-Abschnitte",
+                  "Verbesserter Warenkorb und einfacherer Weg zur Kasse"
+                ],
+                "mobilePoints": [
+                  "Theme-Redesign und neue Funktionen",
+                  "App-Integrationen",
+                  "Technische SEO und Performance",
+                  "Suche, Filter, Warenkorb und Checkout"
+                ]
+              }
+            ]
+          },
+          "services": {
+            "label": "Shopify-Leistungen",
+            "title": "Ihren Shopify-Shop aufbauen und verbessern.",
+            "titleHighlight": "Shopify-Shop",
+            "intro": "Ich entwickle neue Shops und verbessere bestehende. Der Umfang richtet sich nach dem, was Ihr Unternehmen braucht.",
+            "items": [
+              {
+                "id": "store-development",
+                "title": "Shop-Entwicklung",
+                "copy": "Shopify-Einrichtung, Produkt- und Kollektionsstruktur, Lokalisierung und Tests vor dem Start."
+              },
+              {
+                "id": "redesign",
+                "title": "Shop-Redesign",
+                "copy": "Ein klarer, einheitlicher Shop, in dem sich Ihre Kundschaft leichter zurechtfindet."
+              },
+              {
+                "id": "integrations",
+                "title": "Shopify-Apps & Integrationen",
+                "copy": "Auswahl und Einrichtung von Apps und Schnittstellen passend zu Ihren Geschäftsabläufen."
+              },
+              {
+                "id": "custom-themes",
+                "title": "Individuelle Shopify-Themes",
+                "copy": "Theme-Bereiche und Funktionen, die zu Ihrer Marke und zum Einkaufsverhalten Ihrer Kundschaft passen."
+              },
+              {
+                "id": "ux-cro",
+                "title": "UX & Conversion",
+                "copy": "Leichtere Produktsuche, verständlichere Produktseiten und weniger Hürden beim Kauf."
+              },
+              {
+                "id": "seo-performance",
+                "title": "Technische SEO & Performance",
+                "copy": "Semantische Inhaltsstruktur, technische SEO und schnelle Ladezeiten von Anfang an."
+              }
+            ]
+          },
+          "caseStudy": {
+            "label": "Ausgewählte Shopify-Arbeit",
+            "subtitle": "Ein neuer Onlineshop für Staroptic",
+            "intro": "Ich habe MyStar von Grund auf als zweisprachigen Shopify-Vertriebskanal für Brillen und Bestellungen mit Sehstärke aufgebaut.",
+            "snapshot": [
+              {
+                "id": "challenge",
+                "title": "Herausforderung",
+                "headline": "Ein klares Bestellerlebnis für ein komplexes Sortiment",
+                "copy": "Brillenfassungen und den Verkaufsprozess aus der Optik online zusammenführen."
+              },
+              {
+                "id": "role",
+                "title": "Meine Rolle",
+                "headline": "Shopify-Entwicklung von Grund auf",
+                "copy": "Shop-Architektur, Frontend, UX/UI, Lokalisierung, Integrationen und Qualitätssicherung."
+              },
+              {
+                "id": "result",
+                "title": "Ergebnis",
+                "headline": "Korrektionsbrillen online bestellbar",
+                "copy": "Ein zweisprachiger Shopify-Shop für Desktop und Mobilgeräte."
+              }
+            ],
+            "overview": [
+              {
+                "id": "context",
+                "title": "Geschäftlicher Kontext",
+                "copy": "Staroptic startete MyStar als eigenständige Online-Marke und Vertriebskanal."
+              },
+              {
+                "id": "challenge",
+                "title": "Herausforderung",
+                "copy": "Ein komplexes Brillensortiment und wichtige Teile des optischen Verkaufsprozesses brauchten eine klare Online-Struktur."
+              },
+              {
+                "id": "role",
+                "title": "Meine Rolle",
+                "copy": "Ich verantwortete Shop-Architektur, Shopify- und Frontend-Entwicklung, UX/UI, Lokalisierung, technische SEO, App-Integration, Qualitätssicherung und laufende Verbesserungen."
+              }
+            ],
+            "highlightsAria": "Wichtige Aspekte der Umsetzung",
+            "highlights": [
+              {
+                "id": "highlight-1",
+                "title": "Shop-Architektur",
+                "copy": "Eine klare Struktur verbindet Sonnenbrillen, Korrektionsbrillen sowie Damen- und Herrenkollektionen im Shop."
+              },
+              {
+                "id": "highlight-2",
+                "title": "Produktsuche",
+                "copy": "Kollektionen und Filter helfen Kundinnen und Kunden, das Sortiment nach relevanten Brillenmerkmalen einzugrenzen."
+              },
+              {
+                "id": "highlight-3",
+                "title": "UX der Produktseiten",
+                "copy": "Preise, Fassungsmerkmale, Größen und Kaufoptionen sind übersichtlich angeordnet."
+              }
+            ],
+            "prescription": {
+              "label": "Besondere Funktion",
+              "title": "Korrektionsbrillen online bestellen",
+              "summary": "Ich habe eine Drittanbieter-App an den Verkaufsprozess von Staroptic angepasst. Kundinnen und Kunden können ihre Sehstärke und Pupillendistanz eingeben und bei Bedarf ihren Brillenpass hochladen.",
+              "copy": "Ich habe eine Drittanbieter-App integriert und konfiguriert und den Ablauf an die Anforderungen von Staroptic und die benötigten Kundenangaben angepasst.",
+              "contributionsAria": "Beiträge zum Bestellablauf",
+              "contributions": [
+                {
+                  "id": "contribution-1",
+                  "label": "App-Integration"
+                },
+                {
+                  "id": "contribution-2",
+                  "label": "Konfiguration & Anpassung"
+                },
+                {
+                  "id": "contribution-3",
+                  "label": "UX-Ablauf"
+                },
+                {
+                  "id": "contribution-4",
+                  "label": "Zusammenarbeit mit dem Team von Star Optika"
+                }
+              ]
+            },
+            "details": {
+              "show": "Weitere Informationen",
+              "hide": "Weniger Informationen",
+              "title": "Wie habe ich MyStar entwickelt?",
+              "intro": "Mit MyStar erhielt Star Optika einen Online-Vertriebskanal für Brillen. Ich habe das Sortiment so gegliedert, dass passende Fassungen leichter zu finden sind, und den Bestellablauf so gestaltet, dass sich Korrektionsgläser direkt auf der Produktseite hinzufügen lassen.",
+              "catalog": {
+                "title": "Sortiment und Filter",
+                "copy": "Ich habe Sonnenbrillen und Korrektionsbrillen in Kollektionen für Damen und Herren gegliedert.",
+                "shopperBenefit": "Jede Kollektion lässt sich nach Farbe, Form und Material der Fassung filtern."
+              },
+              "product": {
+                "title": "Zwei Bestelloptionen",
+                "copy": "Preis, technische Daten und Maße der Fassung habe ich neben den Bestelloptionen platziert.",
+                "shopperBenefit": "Auf derselben Produktseite können Kunden die Fassung einzeln oder mit Gläsern in Sehstärke bestellen."
+              },
+              "prescription": {
+                "title": "Von der Fassung zur Prüfung der Sehwerte",
+                "copy": "Gemeinsam mit den Mitarbeitenden von Star Optika habe ich festgelegt, welche Angaben sie vor der Fertigung einer Korrektionsbrille benötigen. Ich habe eine Shopify-App eines Drittanbieters so eingerichtet, dass sie diese Angaben bei der Bestellung erfasst und das Team sie vor der Fertigung prüfen kann.",
+                "steps": [
+                  {
+                    "title": "Fassung und Gläser auswählen",
+                    "copy": "Auf der Produktseite der gewählten Fassung startet die Bestellung mit Korrektionsgläsern."
+                  },
+                  {
+                    "title": "Sehwerte eingeben",
+                    "copy": "Kundinnen und Kunden geben die Werte für beide Augen und den Pupillenabstand ein. Bei Bedarf können sie eine Kopie ihres Rezepts hochladen."
+                  },
+                  {
+                    "title": "Prüfung vor der Fertigung",
+                    "copy": "Die Mitarbeitenden von Star Optika können die Sehwerte aus der Bestellung vor der Fertigung prüfen."
+                  }
+                ]
+              },
+              "launch": {
+                "title": "Vorbereitung und Veröffentlichung",
+                "result": "Im veröffentlichten Shopify-Shop können Kunden eine Fassung auswählen und ihre Sehwerte online übermitteln.",
+                "tasks": ["Shop auf Serbisch und Englisch lokalisiert", "Technisches SEO umgesetzt", "Kaufablauf auf Desktop- und Mobilgeräten getestet"]
+              }
+            },
+            "visuals": {
+              "home": {
+                "alt": "Serbische MyStar-Startseite in einer Desktop-Browseransicht",
+                "caption": "Eigenständiger Onlineshop für Staroptic"
+              },
+              "mobile": {
+                "alt": "Responsive MyStar-Startseite auf einem Mobilgerät"
+              },
+              "prescription": {
+                "shortTitle": "Sehstärke",
+                "copy": "Im Bestellformular lassen sich die Werte für beide Augen und die Pupillendistanz eingeben. Der Brillenpass kann angehängt werden.",
+                "alt": "Leopard-ROMA-Brille neben dem Formular zur manuellen Eingabe der Sehstärke in MyStar",
+                "caption": "Sehstärke bei der Bestellung eingeben"
+              },
+              "collection": {
+                "shortTitle": "Kollektion",
+                "copy": "Mit Filtern für Farbe, Form und Material lässt sich die Auswahl eingrenzen, bevor man eine Produktseite öffnet.",
+                "alt": "MyStar-Kollektion für Damen-Korrektionsbrillen mit Filtern für Farbe, Form und Material",
+                "caption": "Filter für die Suche nach einer Brille"
+              },
+              "product": {
+                "shortTitle": "Produktseite",
+                "copy": "Die Produktseite zeigt den Preis der Fassung und erklärt, wie sie einzeln oder mit Korrekturgläsern bestellt werden kann.",
+                "alt": "MyStar-Produktseite für Korrektionsbrillen mit Bildern, Preis und Bestellinformationen",
+                "caption": "Preis und Bestelloptionen auf der Produktseite"
+              }
+            },
+            "outcomes": {
+              "label": "Umgesetzt & live",
+              "context": "MyStar · Shopify-Projekt",
+              "title": "Entwickelt, veröffentlicht und weiterhin in Arbeit.",
+              "items": [
+                {
+                  "id": "outcome-1",
+                  "label": "Aktiver Shopify-Shop"
+                },
+                {
+                  "id": "outcome-2",
+                  "label": "Serbische und englische Version"
+                },
+                {
+                  "id": "outcome-3",
+                  "label": "Bestellung von Korrektionsbrillen"
+                },
+                {
+                  "id": "outcome-4",
+                  "label": "Responsiver Shop"
+                },
+                {
+                  "id": "outcome-5",
+                  "label": "Produkt- und Kollektionsstruktur"
+                },
+                {
+                  "id": "outcome-6",
+                  "label": "Shopify-App-Integration"
+                }
+              ]
+            },
+            "capabilitiesAria": "Projektkompetenzen",
+            "capabilities": [
+              {
+                "id": "capability-1",
+                "label": "Shopify-Entwicklung"
+              },
+              {
+                "id": "capability-2",
+                "label": "Frontend-Entwicklung"
+              },
+              {
+                "id": "capability-3",
+                "label": "Shop-Architektur"
+              },
+              {
+                "id": "capability-4",
+                "label": "UX/UI"
+              },
+              {
+                "id": "capability-5",
+                "label": "App-Integration"
+              },
+              {
+                "id": "capability-6",
+                "label": "Lokalisierung"
+              },
+              {
+                "id": "capability-7",
+                "label": "Technische SEO"
+              }
+            ],
+            "cta": "MyStar besuchen"
+          },
+          "why": {
+            "label": "Warum mit mir arbeiten",
+            "title": "Arbeiten Sie direkt mit der Person, die Ihren Shop entwickelt.",
+            "titleHighlight": "direkt mit der Person",
+            "items": [
+              {
+                "id": "ownership",
+                "title": "Direkte Zusammenarbeit",
+                "copy": "Sie sprechen direkt mit der Entwicklerin Ihres Shops, ohne Übergaben oder zusätzliche Kommunikationsebenen."
+              },
+              {
+                "id": "business-fit",
+                "title": "Lösungen nach Maß",
+                "copy": "Ihre Produkte, Ihre Kundschaft und Ihre Abläufe bestimmen die Umsetzung. Ihr Geschäft muss sich nicht an die Grenzen eines Standard-Themes anpassen."
+              },
+              {
+                "id": "quality",
+                "title": "Technische Qualität",
+                "copy": "Performance, responsives Verhalten, Barrierefreiheit und technische SEO berücksichtige ich von Beginn an."
+              },
+              {
+                "id": "communication",
+                "title": "Klarer Ablauf",
+                "copy": "Sie wissen, was gerade entwickelt wird, warum Entscheidungen getroffen werden und welcher Schritt als Nächstes folgt."
+              }
+            ]
+          },
+          "process": {
+            "label": "Entwicklungsablauf",
+            "title": "Von der Planung bis zum Shop-Start.",
+            "titleHighlight": "Shop-Start",
+            "items": [
+              {
+                "id": "discovery",
+                "number": "01",
+                "title": "Analyse & Umfang",
+                "copy": "Gemeinsam klären wir Ziele, Projektumfang, Anforderungen ans Sortiment und Anbindungen."
+              },
+              {
+                "id": "architecture",
+                "number": "02",
+                "title": "Architektur & UX",
+                "copy": "Ich plane den Aufbau des Shops, die Inhalte und die wichtigsten Schritte beim Einkauf."
+              },
+              {
+                "id": "development",
+                "number": "03",
+                "title": "Entwicklung & Integration",
+                "copy": "Ich entwickle das Theme, binde Dienste an und passe den Shop an Sprachen und Geräte an."
+              },
+              {
+                "id": "qa",
+                "number": "04",
+                "title": "Qualitätssicherung & Launch",
+                "copy": "Ich teste den Einkauf auf den wichtigsten Geräten und bereite den Shop-Start vor."
+              }
+            ]
+          },
+          "faq": {
+            "label": "Häufige Fragen",
+            "title": "Antworten vor dem Projektstart.",
+            "items": [
+              {
+                "id": "new-or-existing",
+                "question": "Entwickeln Sie neue Shopify-Shops und arbeiten Sie auch an bestehenden?",
+                "answer": "Ja. Ich entwickle vollständige Shops und übernehme individuelle Entwicklung, Redesign und Optimierung bestehender Shopify-Shops."
+              },
+              {
+                "id": "custom-theme",
+                "question": "Können Sie ein bestehendes Shopify-Theme anpassen?",
+                "answer": "Ja. Ich kann individuelle Bereiche erstellen, Shop-Funktionen anpassen und ein geeignetes Theme erweitern, ohne unnötig alles neu aufzubauen."
+              },
+              {
+                "id": "migration",
+                "question": "Können Sie einen bestehenden Shop umstrukturieren oder migrieren?",
+                "answer": "Ja. Dazu können die Neuordnung von Sortiment und Navigation, Theme-Umsetzung, Planung einer Inhaltsmigration, Lokalisierung und Tests vor dem Launch gehören."
+              },
+              {
+                "id": "integrations",
+                "question": "Arbeiten Sie mit Shopify-Apps und Integrationen?",
+                "answer": "Ja. Ich bewerte, konfiguriere und passe Shopify-Apps an und verbinde Dienste von Drittanbietern, wenn sie einen tatsächlichen betrieblichen oder kundenseitigen Bedarf erfüllen."
+              },
+              {
+                "id": "seo",
+                "question": "Sind SEO und Performance enthalten?",
+                "answer": "Technische SEO, semantische Struktur, responsives Verhalten und Performance fließen in die Entwicklung ein. Der genaue Optimierungsumfang richtet sich nach Shop und Projektzielen."
+              },
+              {
+                "id": "international",
+                "question": "Arbeiten Sie mit Kundinnen und Kunden außerhalb Serbiens?",
+                "answer": "Ja. Ich arbeite remote auf Deutsch, Englisch und Serbisch mit Unternehmen in Serbien und international."
+              }
+            ]
+          },
+          "finalCta": {
+            "label": "Haben Sie ein Shopify-Projekt im Sinn?",
+            "title": "Kontaktieren Sie mich zu Ihrem Shopify-Projekt.",
+            "copy": "Erzählen Sie mir, ob Sie einen neuen Shop starten, einen bestehenden verbessern oder individuelle Funktionen benötigen. Ich prüfe Ihre Anforderungen und antworte Ihnen persönlich.",
+            "button": "Kontaktieren Sie mich"
+          }
+        },
+        "sr": {
+          "route": "/sr/izrada-shopify-prodavnica/",
+          "output": "sr/izrada-shopify-prodavnica/index.html",
+          "lang": "sr-Latn",
+          "hreflang": "sr-Latn",
+          "meta": {
+            "title": "Izrada Shopify prodavnica | Kristina Glišović",
+            "description": "Samostalni Shopify developer za kompletnu izradu prodavnica, razvoj tema, redizajn, integracije, tehnički SEO i optimizaciju performansi.",
+            "ogLocale": "sr_RS",
+            "ogImageAlt": "MyStar Shopify prodavnica koju je razvila Kristina Glišović"
+          },
+          "a11y": {
+            "skip": "Pređi na sadržaj"
+          },
+          "ui": {
+            "menuOpen": "Otvori meni",
+            "menuClose": "Zatvori meni",
+            "languageMenuLabel": "Izaberite jezik",
+            "languageCurrent": "Trenutni jezik"
+          },
+          "nav": {
+            "primaryAria": "Navigacija Shopify usluge",
+            "mobileAria": "Mobilna navigacija Shopify usluge",
+            "cta": "Kontaktirajte me",
+            "homeLabel": "Početna",
+            "servicesLabel": "Usluge",
+            "workLabel": "Odabrani rad",
+            "processLabel": "Proces",
+            "faqLabel": "Pitanja"
+          },
+          "breadcrumb": {
+            "home": "Početna",
+            "current": "Izrada Shopify prodavnica"
+          },
+          "hero": {
+            "brandLabel": "Izrada Shopify prodavnica",
+            "brandDescriptor": "Razvoj i optimizacija prodavnica",
+            "serviceLabel": "Izrada Shopify prodavnica",
+            "title": "Shopify prodavnice za lakšu kupovinu.",
+            "titleHighlight": "za lakšu kupovinu",
+            "intro": "Izrađujem i redizajniram Shopify prodavnice kako bi kupci lakše pronašli proizvode i završili kupovinu.",
+            "support": "Sarađujete direktno sa programerom koji razvija vašu prodavnicu.",
+            "primaryCta": "Kontaktirajte me",
+            "secondaryCta": "Pogledajte odabrani rad",
+            "visualLabel": "Pogledajte studiju slučaja MyStar"
+          },
+          "paths": {
+            "title": "Da li već imate Shopify prodavnicu?",
+            "titleHighlight": "Shopify prodavnicu",
+            "items": [
+              {
+                "id": "new-store",
+                "title": "Izrada nove prodavnice",
+                "points": [
+                  "Postavka prodavnice i katalog proizvoda",
+                  "Podešavanje i lokalizacija teme",
+                  "Organizacija navigacije i kolekcija",
+                  "Postavka stranica proizvoda",
+                  "Podešavanje načina plaćanja i dostave",
+                  "Testiranje i podrška pri lansiranju"
+                ],
+                "mobilePoints": [
+                  "Katalog, navigacija i stranice proizvoda",
+                  "Podešavanje i lokalizacija teme",
+                  "Podešavanje plaćanja i dostave",
+                  "Testiranje i podrška pri lansiranju"
+                ]
+              },
+              {
+                "id": "custom-work",
+                "title": "Unapređenje postojeće prodavnice",
+                "points": [
+                  "Redizajn i nove funkcionalnosti",
+                  "Integracije aplikacija",
+                  "Tehnički SEO i performanse",
+                  "Unapređenje pretrage i filtera proizvoda",
+                  "Izrada prilagođenih sekcija Shopify teme",
+                  "Optimizacija korpe i koraka do plaćanja"
+                ],
+                "mobilePoints": [
+                  "Redizajn teme i nove funkcionalnosti",
+                  "Integracije aplikacija",
+                  "Tehnički SEO i performanse",
+                  "Pretraga, filteri, korpa i koraci do plaćanja"
+                ]
+              }
+            ]
+          },
+          "services": {
+            "label": "Shopify usluge",
+            "title": "Izrada i unapređenje Shopify prodavnica.",
+            "titleHighlight": "Shopify prodavnica",
+            "intro": "Izrađujem nove i unapređujem postojeće prodavnice, prema potrebama vašeg poslovanja.",
+            "items": [
+              {
+                "id": "store-development",
+                "title": "Izrada prodavnice",
+                "copy": "Shopify postavka, struktura proizvoda i kolekcija, lokalizacija i testiranje pre lansiranja."
+              },
+              {
+                "id": "redesign",
+                "title": "Redizajn prodavnice",
+                "copy": "Jasniji i dosledniji izgled prodavnice u kojoj se kupci lakše snalaze."
+              },
+              {
+                "id": "integrations",
+                "title": "Shopify aplikacije i integracije",
+                "copy": "Izbor, podešavanje i povezivanje aplikacija prema načinu na koji poslujete."
+              },
+              {
+                "id": "custom-themes",
+                "title": "Razvoj Shopify tema",
+                "copy": "Sekcije i funkcionalnosti teme prilagođene vašem brendu i navikama kupaca."
+              },
+              {
+                "id": "ux-cro",
+                "title": "UX i konverzija",
+                "copy": "Lakše pronalaženje proizvoda, jasnije stranice proizvoda i jednostavniji put do kupovine."
+              },
+              {
+                "id": "seo-performance",
+                "title": "Tehnički SEO i performanse",
+                "copy": "Semantička struktura sadržaja, tehnički SEO i brzo učitavanje od početka razvoja."
+              }
+            ]
+          },
+          "caseStudy": {
+            "label": "Odabrani Shopify rad",
+            "subtitle": "Nova online prodavnica za Staroptic",
+            "intro": "MyStar sam razvila od početka kao dvojezični Shopify prodajni kanal za naočare i online poručivanje dioptrijskih modela.",
+            "snapshot": [
+              {
+                "id": "challenge",
+                "title": "Izazov",
+                "headline": "Složen katalog, jasna kupovina",
+                "copy": "Izbor okvira i prodajni proces optike trebalo je preneti na internet."
+              },
+              {
+                "id": "role",
+                "title": "Moja uloga",
+                "headline": "Shopify razvoj od početka",
+                "copy": "Arhitektura prodavnice, frontend, UX/UI, lokalizacija, integracije i testiranje."
+              },
+              {
+                "id": "result",
+                "title": "Rezultat",
+                "headline": "Online kupovina dioptrijskih naočara",
+                "copy": "Dvojezična Shopify prodavnica prilagođena računaru i telefonu."
+              }
+            ],
+            "overview": [
+              {
+                "id": "context",
+                "title": "Poslovni kontekst",
+                "copy": "Staroptic je kroz MyStar pokrenuo zaseban online brend i prodajni kanal."
+              },
+              {
+                "id": "challenge",
+                "title": "Izazov",
+                "copy": "Složen katalog i ključne delove stručnog procesa prodaje naočara trebalo je jasno prilagoditi online okruženju."
+              },
+              {
+                "id": "role",
+                "title": "Moja uloga",
+                "copy": "Preuzela sam arhitekturu prodavnice, Shopify i frontend razvoj, UX/UI, lokalizaciju, tehnički SEO, integraciju aplikacija, QA i dalja unapređenja."
+              }
+            ],
+            "highlightsAria": "Ključni delovi implementacije",
+            "highlights": [
+              {
+                "id": "highlight-1",
+                "title": "Arhitektura prodavnice",
+                "copy": "Jasna podela povezuje sunčane i dioptrijske modele sa ženskim i muškim kolekcijama."
+              },
+              {
+                "id": "highlight-2",
+                "title": "Pronalaženje proizvoda",
+                "copy": "Kolekcije i filteri pomažu kupcima da suze izbor prema relevantnim karakteristikama naočara."
+              },
+              {
+                "id": "highlight-3",
+                "title": "UX produkt stranice",
+                "copy": "Cena, specifikacije rama, dimenzije i opcije kupovine organizovane su tako da smanje nedoumice."
+              }
+            ],
+            "prescription": {
+              "label": "Ključna funkcionalnost",
+              "title": "Poručivanje dioptrijskih naočara",
+              "summary": "Aplikaciju treće strane prilagodila sam prodajnom procesu staroptika. Kupci mogu da unesu dioptriju i razmak zenica, uz opciju da prilože recept.",
+              "copy": "Integrisala sam i konfigurisala aplikaciju treće strane, prilagođavajući tok zahtevima staroptika i informacijama potrebnim za poručivanje dioptrijskih naočara.",
+              "contributionsAria": "Doprinos procesu poručivanja",
+              "contributions": [
+                {
+                  "id": "contribution-1",
+                  "label": "Integracija aplikacije"
+                },
+                {
+                  "id": "contribution-2",
+                  "label": "Konfiguracija i prilagođavanje"
+                },
+                {
+                  "id": "contribution-3",
+                  "label": "UX tok"
+                },
+                {
+                  "id": "contribution-4",
+                  "label": "Saradnja sa timom Star Optike"
+                }
+              ]
+            },
+            "details": {
+              "show": "Više informacija",
+              "hide": "Manje informacija",
+              "title": "Kako sam izgradila MyStar?",
+              "intro": "MyStar je Staroptiku otvorio novi kanal za prodaju naočara. Organizovala sam katalog tako da kupci lakše pronađu odgovarajući ram i osmislila poručivanje tako da dioptrijska stakla mogu da dodaju direktno na stranici izabranog rama.",
+              "catalog": {
+                "title": "Katalog i filteri",
+                "copy": "Sunčane i dioptrijske naočare organizovala sam u ženske i muške kolekcije.",
+                "shopperBenefit": "U svakoj kolekciji kupac može da suzi izbor po boji, obliku i materijalu rama."
+              },
+              "product": {
+                "title": "Dve opcije poručivanja",
+                "copy": "Cenu, specifikacije i dimenzije rama stavila sam uz opcije poručivanja.",
+                "shopperBenefit": "Sa iste stranice kupac može da poruči samo ram ili da doda dioptrijska stakla."
+              },
+              "prescription": {
+                "title": "Od izbora rama do provere dioptrije",
+                "copy": "Sa zaposlenima u Staroptiku definisala sam koje podatke treba prikupiti za izradu dioptrijskih naočara. Podesila sam Shopify aplikaciju treće strane tako da kupac unese te podatke pri poručivanju, a zaposleni mogu da ih pregledaju pre izrade.",
+                "steps": [
+                  {
+                    "title": "Izbor rama i stakala",
+                    "copy": "Kupac sa stranice izabranog rama pokreće poručivanje sa dioptrijskim staklima."
+                  },
+                  {
+                    "title": "Unos podataka",
+                    "copy": "Unosi dioptriju za svako oko i razmak zenica. Recept može da priloži uz porudžbinu."
+                  },
+                  {
+                    "title": "Provera pre izrade",
+                    "copy": "Zaposleni u Staroptiku mogu da provere podatke o dioptriji iz porudžbine pre izrade naočara."
+                  }
+                ]
+              },
+              "launch": {
+                "title": "Priprema i lansiranje",
+                "result": "U aktivnoj Shopify prodavnici kupci mogu da izaberu ram i pošalju podatke za izradu dioptrijskih naočara online.",
+                "tasks": ["Prodavnica na srpskom i engleskom", "Postavljen tehnički SEO", "Kupovina testirana na računaru i telefonu"]
+              }
+            },
+            "visuals": {
+              "home": {
+                "alt": "Početna stranica MyStar prodavnice na srpskom jeziku u desktop prikazu",
+                "caption": "Zasebna online prodavnica za Staroptic"
+              },
+              "mobile": {
+                "alt": "Responsive prikaz početne stranice MyStar prodavnice na mobilnom uređaju"
+              },
+              "prescription": {
+                "shortTitle": "Dioptrija",
+                "copy": "Kupci unose dioptriju za svako oko posebno i razmak zenica. Pre nastavka poručivanja mogu da prilože i recept.",
+                "alt": "Leopard ROMA naočare pored MyStar obrasca za ručni unos dioptrije",
+                "caption": "Ručni unos dioptrije tokom poručivanja"
+              },
+              "collection": {
+                "shortTitle": "Kolekcija",
+                "copy": "Filteri po boji, obliku i materijalu okvira pomažu kupcima da suze izbor pre otvaranja stranice proizvoda.",
+                "alt": "MyStar kolekcija ženskih dioptrijskih naočara sa filterima za boju, oblik i materijal",
+                "caption": "Filteri za pronalaženje modela naočara"
+              },
+              "product": {
+                "shortTitle": "Proizvod",
+                "copy": "Na stranici proizvoda kupci vide cenu okvira i biraju da li će ga poručiti zasebno ili sa dioptrijskim staklima.",
+                "alt": "MyStar produkt stranica sa fotografijama, cenom i informacijama za poručivanje dioptrijskih naočara",
+                "caption": "Cena okvira i opcije na stranici proizvoda"
+              }
+            },
+            "outcomes": {
+              "label": "Isporučeno i aktivno",
+              "context": "MyStar · Shopify projekat",
+              "title": "Izgrađena, lansirana i nastavlja da se razvija.",
+              "items": [
+                {
+                  "id": "outcome-1",
+                  "label": "Aktivna Shopify prodavnica"
+                },
+                {
+                  "id": "outcome-2",
+                  "label": "Srpska i engleska verzija"
+                },
+                {
+                  "id": "outcome-3",
+                  "label": "Poručivanje dioptrijskih naočara"
+                },
+                {
+                  "id": "outcome-4",
+                  "label": "Responzivan prikaz"
+                },
+                {
+                  "id": "outcome-5",
+                  "label": "Struktura proizvoda i kolekcija"
+                },
+                {
+                  "id": "outcome-6",
+                  "label": "Shopify aplikacija i integracija"
+                }
+              ]
+            },
+            "capabilitiesAria": "Oblasti rada na projektu",
+            "capabilities": [
+              {
+                "id": "capability-1",
+                "label": "Shopify Development"
+              },
+              {
+                "id": "capability-2",
+                "label": "Frontend Development"
+              },
+              {
+                "id": "capability-3",
+                "label": "Arhitektura prodavnice"
+              },
+              {
+                "id": "capability-4",
+                "label": "UX/UI"
+              },
+              {
+                "id": "capability-5",
+                "label": "Integracija aplikacija"
+              },
+              {
+                "id": "capability-6",
+                "label": "Lokalizacija"
+              },
+              {
+                "id": "capability-7",
+                "label": "Tehnički SEO"
+              }
+            ],
+            "cta": "Poseti MyStar"
+          },
+          "why": {
+            "label": "Zašto saradnja sa mnom",
+            "title": "Direktno sa programerom.\nOd prve ideje do gotove prodavnice.",
+            "titleHighlight": "Direktno sa programerom",
+            "items": [
+              {
+                "id": "ownership",
+                "title": "Direktna saradnja",
+                "copy": "Razgovarate direktno sa programerom koji razvija vašu prodavnicu, bez posrednika i nepotrebnih koraka u komunikaciji."
+              },
+              {
+                "id": "business-fit",
+                "title": "Rešenje za vaše poslovanje",
+                "copy": "Vaši proizvodi, kupci i način poslovanja određuju kako će prodavnica funkcionisati. Ne prilagođavamo poslovanje ograničenjima gotove teme."
+              },
+              {
+                "id": "quality",
+                "title": "Tehnički kvalitet",
+                "copy": "Performanse, responzivnost, pristupačnost i tehnički SEO uzimam u obzir od samog početka razvoja."
+              },
+              {
+                "id": "communication",
+                "title": "Jasan proces",
+                "copy": "U svakom trenutku znate šta se razvija, zbog čega se donose određene odluke i koji je sledeći korak."
+              }
+            ]
+          },
+          "process": {
+            "label": "Proces razvoja",
+            "title": "Od plana do lansiranja prodavnice.",
+            "titleHighlight": "lansiranja prodavnice",
+            "items": [
+              {
+                "id": "discovery",
+                "number": "01",
+                "title": "Ciljevi i obim projekta",
+                "copy": "Zajedno definišemo ciljeve, obim projekta, potrebe kataloga i integracije."
+              },
+              {
+                "id": "architecture",
+                "number": "02",
+                "title": "Struktura prodavnice",
+                "copy": "Oblikujem strukturu prodavnice, raspored sadržaja i ključne korake kupovine."
+              },
+              {
+                "id": "development",
+                "number": "03",
+                "title": "Razvoj i integracije",
+                "copy": "Razvijam temu, dodajem integracije i prilagođavam prodavnicu jezicima i ekranima."
+              },
+              {
+                "id": "qa",
+                "number": "04",
+                "title": "Provera i lansiranje",
+                "copy": "Testiram kupovinu na ključnim uređajima i pripremam prodavnicu za lansiranje."
+              }
+            ]
+          },
+          "faq": {
+            "label": "Česta pitanja",
+            "title": "Korisni odgovori pre početka.",
+            "items": [
+              {
+                "id": "new-or-existing",
+                "question": "Da li izrađujete nove Shopify prodavnice i radite na postojećim?",
+                "answer": "Da. Radim kompletnu izradu novih prodavnica, kao i razvoj novih funkcionalnosti, redizajn i optimizaciju postojećih Shopify prodavnica."
+              },
+              {
+                "id": "custom-theme",
+                "question": "Da li možete da prilagodite postojeću Shopify temu?",
+                "answer": "Da. Mogu da razvijem nove sekcije, prilagodim ponašanje online prodavnice i proširim odgovarajuću temu bez nepotrebne kompletne izrade iznova."
+              },
+              {
+                "id": "migration",
+                "question": "Da li pomažete pri reorganizaciji ili migraciji prodavnice?",
+                "answer": "Da. Obim može da obuhvati reorganizaciju kataloga i navigacije, implementaciju teme, planiranje migracije sadržaja, lokalizaciju i završni QA."
+              },
+              {
+                "id": "integrations",
+                "question": "Da li radite sa Shopify aplikacijama i integracijama?",
+                "answer": "Da. Mogu da procenim, konfigurišem i prilagodim Shopify aplikacije i povežem servise trećih strana kada podržavaju stvarnu poslovnu ili korisničku potrebu."
+              },
+              {
+                "id": "seo",
+                "question": "Da li su SEO i performanse uključeni?",
+                "answer": "Tehnički SEO, semantička struktura, prilagođavanje različitim ekranima i performanse razmatraju se tokom razvoja. Tačan obim optimizacije zavisi od prodavnice i ciljeva projekta."
+              },
+              {
+                "id": "international",
+                "question": "Da li radite sa klijentima izvan Srbije?",
+                "answer": "Da. Radim na daljinu, na srpskom i engleskom jeziku, sa poslovanjima iz Srbije i inostranstva."
+              }
+            ]
+          },
+          "finalCta": {
+            "label": "Imate Shopify projekat?",
+            "title": "Šta vam je potrebno za prodavnicu?",
+            "copy": "Napišite mi da li pokrećete novu prodavnicu, unapređujete postojeću ili vam je potrebna posebna funkcionalnost. Pregledaću vaš zahtev i lično odgovoriti.",
+            "button": "Kontaktirajte me"
+          }
+        }
+      }
+    }
+  },
   "locales": {
     "en": {
+      "sectionOverview": {
+        "label": "Page sections",
+        "home": "Intro",
+        "services": "Services",
+        "process": "Process",
+        "about": "About",
+        "experience": "Experience",
+        "testimonials": "Testimonials",
+        "guarantee": "Guarantee",
+        "contact": "Contact",
+        "problems": "Challenges",
+        "work": "Approach",
+        "quality": "Quality",
+        "collaboration": "Collaboration",
+        "faq": "FAQ",
+        "paths": "Project options",
+        "caseStudy": "Case study"
+      },
       "lang": "en",
       "meta": {
         "title": "Kristina Glišović | Web Developer & Shopify Specialist",
@@ -111,7 +1460,7 @@
       "nav": {
         "primaryAria": "Primary navigation",
         "mobileAria": "Mobile navigation",
-        "cta": "Let's Talk",
+        "cta": "Contact me",
         "items": [
           {
             "id": "services",
@@ -139,6 +1488,12 @@
           }
         ]
       },
+      "featuredProjects": {
+        "title": "Selected work",
+        "nextProject": "Next project",
+        "residences": "Interactive real estate website with 3D apartment exploration",
+        "mystar": "Shopify eyewear store with a custom prescription flow"
+      },
       "hero": {
         "badge": "Available for new projects",
         "title": {
@@ -161,7 +1516,7 @@
           },
           {
             "id": "contact",
-            "label": "Discuss a Project"
+            "label": "Contact me"
           }
         ],
         "proof": [
@@ -182,192 +1537,6 @@
           }
         ]
       },
-      "projects": {
-        "label": "Selected Work",
-        "title": "MyStar - Taking Staroptic from physical retail to e-commerce",
-        "intro": "I built MyStar from the ground up as Staroptic’s bilingual Shopify sales channel for eyewear and prescription ordering.",
-        "metaAria": "Project metadata",
-        "meta": [
-          {
-            "id": "storefront",
-            "label": "Shopify Storefront"
-          },
-          {
-            "id": "role",
-            "label": "Sole Developer"
-          },
-          {
-            "id": "languages",
-            "label": "Serbian & English"
-          },
-          {
-            "id": "status",
-            "label": "Live / Ongoing"
-          }
-        ],
-        "ownership": "Sole Developer · Built from the Ground Up",
-        "snapshot": [
-          {
-            "id": "challenge",
-            "title": "Challenge",
-            "copy": "Translate a complex eyewear catalogue and optical sales process into a clear online experience."
-          },
-          {
-            "id": "role",
-            "title": "My Role",
-            "copy": "Storefront architecture, Shopify and frontend development, UX/UI, localization, integrations and QA."
-          },
-          {
-            "id": "result",
-            "title": "Result",
-            "copy": "A bilingual, responsive Shopify sales channel with online prescription ordering."
-          }
-        ],
-        "overview": [
-          {
-            "id": "context",
-            "title": "Business Context",
-            "copy": "Staroptic launched MyStar as a dedicated online brand and sales channel."
-          },
-          {
-            "id": "challenge",
-            "title": "Challenge",
-            "copy": "A complex eyewear catalogue and key parts of the in-store optical process needed a clear online structure."
-          },
-          {
-            "id": "role",
-            "title": "My Role",
-            "copy": "I owned storefront architecture, Shopify and frontend development, UX/UI, localization, technical SEO, app integration, QA and ongoing improvements."
-          }
-        ],
-        "highlightsAria": "Key implementation highlights",
-        "highlights": [
-          {
-            "id": "highlight-1",
-            "title": "Store Architecture",
-            "copy": "A clear structure connects sunglasses, prescription glasses, women’s and men’s collections across the storefront."
-          },
-          {
-            "id": "highlight-2",
-            "title": "Product Discovery",
-            "copy": "Collections and filters help customers narrow the catalogue by relevant eyewear characteristics."
-          },
-          {
-            "id": "highlight-3",
-            "title": "Product Page UX",
-            "copy": "Pricing, frame specifications, sizing and purchase options are organized to reduce uncertainty."
-          }
-        ],
-        "prescription": {
-          "label": "Standout Feature",
-          "title": "Prescription ordering adapted to the real optical sales process",
-          "summary": "I adapted a third-party prescription flow to Staroptic’s real sales process.",
-          "copy": "I integrated and configured a third-party application, adapting the flow to Staroptic’s requirements and the information customers need when ordering prescription glasses.",
-          "contributionsAria": "Prescription ordering contributions",
-          "contributions": [
-            {
-              "id": "contribution-1",
-              "label": "App Integration"
-            },
-            {
-              "id": "contribution-2",
-              "label": "Configuration & Adaptation"
-            },
-            {
-              "id": "contribution-3",
-              "label": "UX Flow"
-            },
-            {
-              "id": "contribution-4",
-              "label": "Optical Team Collaboration"
-            }
-          ]
-        },
-        "proof": {
-          "label": "Visual Proof"
-        },
-        "details": {
-          "title": "More of the thinking behind the storefront",
-          "copy": "The prescription-ordering UX was defined in consultation with Staroptic employees so the online journey reflects the real optical sales process.",
-          "expand": "View more details",
-          "collapse": "Show less"
-        },
-        "visuals": {
-          "home": {
-            "alt": "MyStar Serbian storefront homepage displayed in a desktop browser layout",
-            "caption": "Dedicated online storefront for Staroptic"
-          },
-          "mobile": {
-            "alt": "Responsive MyStar storefront homepage on mobile"
-          },
-          "prescription": {
-            "alt": "MyStar prescription ordering interface for selecting the required type of vision correction",
-            "caption": "Prescription ordering flow"
-          },
-          "collection": {
-            "alt": "MyStar women’s prescription glasses collection with color, shape and material filters",
-            "caption": "Collection architecture and product discovery"
-          },
-          "product": {
-            "alt": "MyStar prescription glasses product page with product imagery, pricing and ordering information",
-            "caption": "Product information structured to reduce uncertainty"
-          }
-        },
-        "outcomes": {
-          "label": "Delivered & Ongoing",
-          "title": "Built, launched and still evolving.",
-          "items": [
-            {
-              "id": "outcome-1",
-              "label": "Live Shopify Sales Channel"
-            },
-            {
-              "id": "outcome-2",
-              "label": "Serbian & English Storefront"
-            },
-            {
-              "id": "outcome-3",
-              "label": "Online Prescription Ordering"
-            },
-            {
-              "id": "outcome-4",
-              "label": "Responsive Desktop & Mobile Experience"
-            }
-          ]
-        },
-        "capabilitiesAria": "Project capabilities",
-        "capabilities": [
-          {
-            "id": "capability-1",
-            "label": "Shopify Development"
-          },
-          {
-            "id": "capability-2",
-            "label": "Frontend Development"
-          },
-          {
-            "id": "capability-3",
-            "label": "Store Architecture"
-          },
-          {
-            "id": "capability-4",
-            "label": "UX/UI"
-          },
-          {
-            "id": "capability-5",
-            "label": "App Integration"
-          },
-          {
-            "id": "capability-6",
-            "label": "Localization"
-          },
-          {
-            "id": "capability-7",
-            "label": "Technical SEO"
-          }
-        ],
-        "cta": "Visit MyStar"
-      },
       "testimonials": {
         "label": "Client Feedback",
         "title": "What it’s like to work with me.",
@@ -375,6 +1544,8 @@
         "previousLabel": "Previous testimonial",
         "nextLabel": "Next testimonial",
         "statusTemplate": "Client feedback {current} of {total}",
+        "readLabel": "Read the full testimonial",
+        "collapseLabel": "Show less",
         "verifiedLabel": "Verified Client",
         "entries": [
           {
@@ -415,9 +1586,16 @@
       },
       "services": {
         "label": "Services",
-        "title": "What do you need to build-or improve?",
+        "title": "What do you need to build or improve?",
+        "titleHighlight": "build or improve",
+        "guide": {
+          "title": "Explore the services",
+          "shopify": "New Shopify stores and improvements to existing ones.",
+          "web": "Custom websites and redesigns for your business."
+        },
         "intro": "From focused websites to complex platforms and online stores, I shape the solution around the problem, the people using it and the way your business works.",
         "groupLabels": {
+          "moreInfo": "More information",
           "bestFor": "Best for",
           "whatYouGet": "What you get"
         },
@@ -425,12 +1603,12 @@
           {
             "id": "custom-websites",
             "eyebrow": "01 / Websites",
-            "title": "Custom Websites & Web Solutions",
-            "description": "Custom websites built around the way your business actually needs to work.",
+            "title": "Website Design & Redesign",
+            "description": "Clear websites that help visitors find information and get in touch.",
             "points": [
               {
                 "id": "point-1",
-                "label": "New websites or strategic redesigns"
+                "label": "New sites and strategic redesigns"
               },
               {
                 "id": "point-2",
@@ -438,41 +1616,41 @@
               },
               {
                 "id": "point-3",
-                "label": "Custom functionality beyond standard templates"
+                "label": "Features beyond standard templates"
               }
             ],
-            "solution": "A polished, scalable website shaped around your real business requirements."
+            "solution": "A polished website that can grow with your business."
           },
           {
             "id": "web-applications",
             "eyebrow": "02 / Web Products",
-            "title": "Web Applications & Custom Platforms",
-            "description": "Interactive digital products built around users, data and workflows.",
+            "title": "Custom Web Applications",
+            "description": "Custom platforms built around your users, data and workflows.",
             "points": [
               {
                 "id": "point-1",
-                "label": "Internal tools and operational dashboards"
+                "label": "Internal tools and dashboards"
               },
               {
                 "id": "point-2",
-                "label": "Customer portals and data-driven interfaces"
+                "label": "Customer portals and interfaces"
               },
               {
                 "id": "point-3",
-                "label": "Custom workflows, APIs and platforms"
+                "label": "Workflows, APIs and integrations"
               }
             ],
-            "solution": "A clear, maintainable application shaped around the workflow it needs to support."
+            "solution": "A maintainable application that supports your daily work."
           },
           {
             "id": "shopify",
             "eyebrow": "03 / E-commerce",
-            "title": "Shopify & E-commerce Development",
-            "description": "Online stores designed around customer experience and daily operations.",
+            "title": "Shopify Store Development",
+            "description": "Online stores designed for shoppers and easy to run day to day.",
             "points": [
               {
                 "id": "point-1",
-                "label": "Shopify builds, migrations and restructuring"
+                "label": "New stores, rebuilds and migrations"
               },
               {
                 "id": "point-2",
@@ -480,47 +1658,18 @@
               },
               {
                 "id": "point-3",
-                "label": "Performance, localization and technical SEO"
+                "label": "Speed, localization and technical SEO"
               }
             ],
-            "solution": "A scalable e-commerce experience built to support selling and managing the store."
+            "solution": "A scalable store that supports sales and simplifies management."
           }
-        ],
-        "expertise": {
-          "label": "Applied across every project",
-          "ariaLabel": "Supporting expertise",
-          "items": [
-            {
-              "id": "ux",
-              "label": "UX/UI Implementation"
-            },
-            {
-              "id": "seo",
-              "label": "Technical SEO"
-            },
-            {
-              "id": "performance",
-              "label": "Performance Optimization"
-            },
-            {
-              "id": "integrations",
-              "label": "Integrations"
-            },
-            {
-              "id": "localization",
-              "label": "Localization"
-            },
-            {
-              "id": "qa",
-              "label": "QA & Launch"
-            }
-          ]
-        },
-        "cta": "Discuss a Project"
+        ]
       },
       "about": {
+        "experienceLink": "Experience and education",
         "label": "Why Work With Me",
         "title": "Thoughtful decisions, precise execution and clear ownership.",
+        "titleHighlight": "Thoughtful decisions, precise execution",
         "intro": "I stay close to both the business goal and the implementation-asking the right questions early, identifying UX and technical risks, and carrying each decision through to a launch-ready result.",
         "portraitAlt": "Portrait of Kristina Glišović",
         "differentiators": [
@@ -553,10 +1702,16 @@
       "credibility": {
         "label": "Experience & Education",
         "title": "Shopify specialization backed by engineering depth and academic distinction.",
+        "titleHighlight": "engineering depth",
         "intro": "My professional path combines current Shopify agency work with lead responsibility in enterprise software development, supported by an academic progression marked by exceptional performance and repeated official recognition.",
         "current": "Current",
         "present": "Present",
-        "experienceTitle": "Professional Experience",
+        "currentRole": "Current role",
+        "experience": {
+          "title": "Professional Experience",
+          "titleHighlight": "Experience",
+          "intro": "At Belgrade Waterworks and Sewerage, I develop internal applications that people use every day. At Codersy, a Shopify Plus Partner agency, I build online stores for clients, from implementing the user interface to delivering the finished store."
+        },
         "roles": [
           {
             "id": "codersy",
@@ -597,6 +1752,8 @@
         ],
         "education": {
           "title": "Education & Academic Distinction",
+          "titleHighlight": "Academic Distinction",
+          "recognitionsTitle": "Academic honors",
           "intro": "A continuous progression from applied Information Technology foundations to a master’s degree, supported by exceptional academic performance and official recognition across two academic cycles.",
           "its": {
             "stage": "Master studies",
@@ -657,6 +1814,7 @@
       "process": {
         "label": "How We Work Together",
         "title": "A clear path from first conversation to launch.",
+        "titleHighlight": "from first conversation to launch",
         "intro": "You always know what is being decided, what comes next and what I need from you. I keep the process focused and involve you at the points where your input matters.",
         "steps": [
           {
@@ -685,14 +1843,15 @@
       "guarantee": {
         "label": "A Personal Standard",
         "title": "Everything I promise, I stand behind.",
-        "primary": "I take personal responsibility for the quality of every project I deliver-from the decisions made along the way to the details that shape the finished result. The work should feel considered, dependable and ready for real use.",
+        "titleHighlight": "stand behind",
+        "primary": "I take personal responsibility for the quality of every project I deliver, from the decisions made along the way to the details that shape the finished result. The work should feel considered, dependable and ready for real use.",
         "followup": "If something needs refinement, I refine it.",
         "role": "Web Solutions Developer · Shopify Specialist",
         "signatureNote": "My personal commitment to quality, clear communication and follow-through."
       },
       "contact": {
-        "label": "Start a Conversation",
-        "title": "Have a project in mind? Let’s talk.",
+        "label": "Contact me",
+        "title": "Have a project in mind? Contact me.",
         "intro": "Tell me what you’re building, improving or trying to solve. I’ll respond personally and let you know how I can help.",
         "emailLabel": "Email me directly",
         "emailAria": "Email Kristina at hello@kristinaglisovic.dev",
@@ -788,6 +1947,24 @@
       }
     },
     "sr": {
+      "sectionOverview": {
+        "label": "Pregled sekcija",
+        "home": "Uvod",
+        "services": "Usluge",
+        "process": "Proces",
+        "about": "O meni",
+        "experience": "Iskustvo",
+        "testimonials": "Preporuke",
+        "guarantee": "Lični standard",
+        "contact": "Kontakt",
+        "problems": "Izazovi",
+        "work": "Pristup",
+        "quality": "Kvalitet",
+        "collaboration": "Saradnja",
+        "faq": "Česta pitanja",
+        "paths": "Opcije izrade",
+        "caseStudy": "Studija slučaja"
+      },
       "lang": "sr-Latn",
       "meta": {
         "title": "Kristina Glišović | Web Developer & Shopify Specialist",
@@ -811,7 +1988,7 @@
       "nav": {
         "primaryAria": "Glavna navigacija",
         "mobileAria": "Mobilna navigacija",
-        "cta": "Započnimo razgovor",
+        "cta": "Kontaktirajte me",
         "items": [
           {
             "id": "services",
@@ -839,6 +2016,12 @@
           }
         ]
       },
+      "featuredProjects": {
+        "title": "Odabrani projekti",
+        "nextProject": "Sledeći projekat",
+        "residences": "Interaktivni sajt za nekretnine sa 3D prikazom stanova",
+        "mystar": "Shopify optika sa prilagođenim unosom recepta"
+      },
       "hero": {
         "badge": "Dostupna za nove projekte",
         "title": {
@@ -849,7 +2032,7 @@
         },
         "description": {
           "prefix": "Kreiram i razvijam ",
-          "emphasis1": "sajtove po meri, web aplikacije i Shopify prodavnice",
+          "emphasis1": "poslovne sajtove, web aplikacije i Shopify prodavnice",
           "middle": " sa fokusom na ",
           "emphasis2": "UX, performanse, tehnički SEO i preciznu realizaciju do poslednjeg detalja",
           "suffix": "."
@@ -861,7 +2044,7 @@
           },
           {
             "id": "contact",
-            "label": "Razgovarajmo o projektu"
+            "label": "Kontaktirajte me"
           }
         ],
         "proof": [
@@ -882,199 +2065,15 @@
           }
         ]
       },
-      "projects": {
-        "label": "Odabrani projekat",
-        "title": "MyStar - Novi e-commerce kanal za Staroptic",
-        "intro": "MyStar sam razvila od početka kao Staropticov dvojezični Shopify prodajni kanal za naočare i online poručivanje dioptrijskih modela.",
-        "metaAria": "Podaci o projektu",
-        "meta": [
-          {
-            "id": "storefront",
-            "label": "Shopify Storefront"
-          },
-          {
-            "id": "role",
-            "label": "Samostalni razvoj"
-          },
-          {
-            "id": "languages",
-            "label": "Srpski i engleski"
-          },
-          {
-            "id": "status",
-            "label": "Kontinuiran rad"
-          }
-        ],
-        "ownership": "Samostalni razvoj · Izgrađeno od početka",
-        "snapshot": [
-          {
-            "id": "challenge",
-            "title": "Izazov",
-            "copy": "Složen katalog naočara i proces prodaje u optici pretočiti u jasno online iskustvo."
-          },
-          {
-            "id": "role",
-            "title": "Moja uloga",
-            "copy": "Arhitektura storefronta, Shopify/frontend razvoj, UX/UI, lokalizacija, integracije i QA."
-          },
-          {
-            "id": "result",
-            "title": "Rezultat",
-            "copy": "Dvojezičan, responsive Shopify prodajni kanal sa online poručivanjem dioptrijskih naočara."
-          }
-        ],
-        "overview": [
-          {
-            "id": "context",
-            "title": "Poslovni kontekst",
-            "copy": "Staroptic je kroz MyStar pokrenuo zaseban online brend i prodajni kanal."
-          },
-          {
-            "id": "challenge",
-            "title": "Izazov",
-            "copy": "Složen katalog i ključne delove stručnog procesa prodaje naočara trebalo je jasno prilagoditi online okruženju."
-          },
-          {
-            "id": "role",
-            "title": "Moja uloga",
-            "copy": "Preuzela sam arhitekturu storefronta, Shopify i frontend razvoj, UX/UI, lokalizaciju, tehnički SEO, integraciju aplikacija, QA i dalja unapređenja."
-          }
-        ],
-        "highlightsAria": "Ključni delovi implementacije",
-        "highlights": [
-          {
-            "id": "highlight-1",
-            "title": "Arhitektura prodavnice",
-            "copy": "Jasna podela povezuje sunčane i dioptrijske modele sa ženskim i muškim kolekcijama."
-          },
-          {
-            "id": "highlight-2",
-            "title": "Pronalaženje proizvoda",
-            "copy": "Kolekcije i filteri pomažu kupcima da suze izbor prema relevantnim karakteristikama naočara."
-          },
-          {
-            "id": "highlight-3",
-            "title": "UX produkt stranice",
-            "copy": "Cena, specifikacije rama, dimenzije i opcije kupovine organizovane su tako da smanje nedoumice."
-          }
-        ],
-        "prescription": {
-          "label": "Ključna funkcionalnost",
-          "title": "Poručivanje dioptrijskih naočara prilagođeno stvarnom procesu optike",
-          "summary": "Tok aplikacije treće strane prilagodila sam stvarnom prodajnom procesu Staroptica.",
-          "copy": "Integrisala sam i konfigurisala aplikaciju treće strane, prilagođavajući tok zahtevima Staroptica i informacijama potrebnim za poručivanje dioptrijskih naočara.",
-          "contributionsAria": "Doprinos procesu poručivanja",
-          "contributions": [
-            {
-              "id": "contribution-1",
-              "label": "Integracija aplikacije"
-            },
-            {
-              "id": "contribution-2",
-              "label": "Konfiguracija i prilagođavanje"
-            },
-            {
-              "id": "contribution-3",
-              "label": "UX tok"
-            },
-            {
-              "id": "contribution-4",
-              "label": "Saradnja sa timom optike"
-            }
-          ]
-        },
-        "proof": {
-          "label": "Vizuelni prikaz"
-        },
-        "details": {
-          "title": "Više o odlukama iza storefronta",
-          "copy": "UX tok poručivanja definisan je u konsultaciji sa zaposlenima u Staropticu kako bi online iskustvo pratilo stvarni proces optike.",
-          "expand": "Pogledaj više detalja",
-          "collapse": "Prikaži manje"
-        },
-        "visuals": {
-          "home": {
-            "alt": "Početna stranica MyStar prodavnice na srpskom jeziku u desktop prikazu",
-            "caption": "Zaseban online storefront za Staroptic"
-          },
-          "mobile": {
-            "alt": "Responsive prikaz početne stranice MyStar prodavnice na mobilnom uređaju"
-          },
-          "prescription": {
-            "alt": "MyStar interfejs za poručivanje dioptrijskih naočara i izbor tipa dioptrije",
-            "caption": "Tok poručivanja dioptrijskih naočara"
-          },
-          "collection": {
-            "alt": "MyStar kolekcija ženskih dioptrijskih naočara sa filterima za boju, oblik i materijal",
-            "caption": "Arhitektura kolekcija i pronalaženje proizvoda"
-          },
-          "product": {
-            "alt": "MyStar produkt stranica sa fotografijama, cenom i informacijama za poručivanje dioptrijskih naočara",
-            "caption": "Informacije organizovane tako da smanje nedoumice pri kupovini"
-          }
-        },
-        "outcomes": {
-          "label": "Isporučeno i aktivno",
-          "title": "Izgrađena, lansirana i nastavlja da se razvija.",
-          "items": [
-            {
-              "id": "outcome-1",
-              "label": "Aktivan Shopify prodajni kanal"
-            },
-            {
-              "id": "outcome-2",
-              "label": "Storefront na srpskom i engleskom"
-            },
-            {
-              "id": "outcome-3",
-              "label": "Online poručivanje dioptrijskih naočara"
-            },
-            {
-              "id": "outcome-4",
-              "label": "Responsive desktop i mobilno iskustvo"
-            }
-          ]
-        },
-        "capabilitiesAria": "Oblasti rada na projektu",
-        "capabilities": [
-          {
-            "id": "capability-1",
-            "label": "Shopify Development"
-          },
-          {
-            "id": "capability-2",
-            "label": "Frontend Development"
-          },
-          {
-            "id": "capability-3",
-            "label": "Arhitektura prodavnice"
-          },
-          {
-            "id": "capability-4",
-            "label": "UX/UI"
-          },
-          {
-            "id": "capability-5",
-            "label": "Integracija aplikacija"
-          },
-          {
-            "id": "capability-6",
-            "label": "Lokalizacija"
-          },
-          {
-            "id": "capability-7",
-            "label": "Tehnički SEO"
-          }
-        ],
-        "cta": "Poseti MyStar"
-      },
       "testimonials": {
-        "label": "Utisci klijenata",
+        "label": "Iskustva klijenata",
         "title": "Kako izgleda saradnja sa mnom.",
-        "intro": "Utisci klijenata daju konkretniju sliku o tome kako saradnja izgleda u praksi - od komunikacije i procesa rada do završnog rezultata.",
-        "previousLabel": "Prethodni utisak",
-        "nextLabel": "Sledeći utisak",
-        "statusTemplate": "Utisak klijenta {current} od {total}",
+        "intro": "Iskustva klijenata pokazuju kako saradnja izgleda u praksi, od komunikacije i procesa rada do završnog rezultata.",
+        "previousLabel": "Prethodno iskustvo",
+        "nextLabel": "Sledeće iskustvo",
+        "statusTemplate": "Iskustvo klijenta {current} od {total}",
+        "readLabel": "Pročitaj celo iskustvo",
+        "collapseLabel": "Prikaži manje",
         "verifiedLabel": "Verifikovan klijent",
         "entries": [
           {
@@ -1084,7 +2083,7 @@
             "image": "assets/testimonial-vladan-vukanovic.webp",
             "quote": "Sa Kristinom sam sarađivao na izradi oba naša sajta, SOHO i Blossom, gde je bila zadužena i za dizajn i za kompletnu implementaciju.\n\nOno što mi je posebno značilo u saradnji sa njom jeste to što je veoma vredna, brza i pouzdana, ali pre svega što uvek ima želju da pomogne i pronađe rešenje. Kad god sam imao neki dodatni zahtev ili je trebalo nešto promeniti, doraditi ili objasniti, uvek je izlazila u susret.\n\nNa kraju projekta pripremila nam je i video tutorijale u kojima je detaljno objasnila sve što nam je potrebno za dalji rad, što nam je dosta olakšalo samostalno vođenje sajtova.\n\nKristina svoj posao radi stvarno dobro i sa njom je jednostavno i prijatno sarađivati. Rado bih ponovo radio sa njom.",
             "name": "Vladan Vukanović",
-            "role": "Vlasnik SOHO-a i Blossom-a",
+            "role": "Vlasnik brendova SOHO i Blossom",
             "company": "SOHO & Blossom",
             "location": "Beograd, Srbija",
             "service": "Web Design & Development"
@@ -1116,8 +2115,15 @@
       "services": {
         "label": "Usluge",
         "title": "Šta želite da izgradite ili unapredite?",
+        "titleHighlight": "izgradite ili unapredite",
+        "guide": {
+          "title": "Više o uslugama",
+          "shopify": "Izrada novih i unapređenje postojećih Shopify prodavnica.",
+          "web": "Izrađujem i redizajniram sajtove koji jasno predstavljaju vaše poslovanje."
+        },
         "intro": "Od jasnih poslovnih sajtova do kompleksnih platformi i online prodavnica, rešenje oblikujem prema konkretnom problemu, korisnicima i načinu na koji vaše poslovanje funkcioniše.",
         "groupLabels": {
+          "moreInfo": "Više informacija",
           "bestFor": "Najbolje za",
           "whatYouGet": "Šta dobijate"
         },
@@ -1125,12 +2131,12 @@
           {
             "id": "custom-websites",
             "eyebrow": "01 / Sajtovi",
-            "title": "Sajtovi i web rešenja po meri",
-            "description": "Sajtovi po meri načina na koji vaše poslovanje zaista treba da funkcioniše.",
+            "title": "Izrada i redizajn sajtova",
+            "description": "Pregledni sajtovi koji posetiocima olakšavaju da pronađu informacije i stupe u kontakt.",
             "points": [
               {
                 "id": "point-1",
-                "label": "Novi sajtovi ili strateški redizajn"
+                "label": "Novi sajtovi i strateški redizajn"
               },
               {
                 "id": "point-2",
@@ -1138,89 +2144,60 @@
               },
               {
                 "id": "point-3",
-                "label": "Funkcionalnosti po meri izvan standardnih šablona"
+                "label": "Funkcionalnosti izvan šablona"
               }
             ],
-            "solution": "Promišljen, skalabilan sajt oblikovan prema stvarnim poslovnim zahtevima."
+            "solution": "Profesionalan sajt koji može da raste uz vaše poslovanje."
           },
           {
             "id": "web-applications",
             "eyebrow": "02 / Web proizvodi",
-            "title": "Web aplikacije i platforme po meri",
-            "description": "Interaktivni digitalni proizvodi oblikovani prema korisnicima, podacima i procesima.",
+            "title": "Razvoj poslovnih web aplikacija",
+            "description": "Platforme prilagođene vašim korisnicima, podacima i radnim procesima.",
             "points": [
               {
                 "id": "point-1",
-                "label": "Interni alati i operativni dashboardi"
+                "label": "Interni alati i dashboardi"
               },
               {
                 "id": "point-2",
-                "label": "Korisnički portali i interfejsi zasnovani na podacima"
+                "label": "Korisnički portali i interfejsi"
               },
               {
                 "id": "point-3",
-                "label": "Tokovi rada, API integracije i platforme po meri"
+                "label": "Tokovi rada, API-ji i integracije"
               }
             ],
-            "solution": "Jasna i održiva aplikacija prilagođena procesu koji treba da podrži."
+            "solution": "Aplikacija laka za održavanje, prilagođena vašem radu."
           },
           {
             "id": "shopify",
             "eyebrow": "03 / E-commerce",
-            "title": "Razvoj Shopify prodavnica i e-commerce rešenja",
-            "description": "Online prodavnice oblikovane prema iskustvu kupaca i svakodnevnom poslovanju.",
+            "title": "Izrada Shopify prodavnica",
+            "description": "Online prodavnice prilagođene kupcima i jednostavne za svakodnevni rad.",
             "points": [
               {
                 "id": "point-1",
-                "label": "Shopify izrada, migracije i reorganizacija"
+                "label": "Nove prodavnice, dorade i migracije"
               },
               {
                 "id": "point-2",
-                "label": "UX, teme po meri i integracije"
+                "label": "UX, razvoj tema i integracije"
               },
               {
                 "id": "point-3",
-                "label": "Performanse, lokalizacija i tehnički SEO"
+                "label": "Brzina, lokalizacija i tehnički SEO"
               }
             ],
-            "solution": "Skalabilno e-commerce rešenje koje podržava prodaju i upravljanje prodavnicom."
+            "solution": "Skalabilna prodavnica koja olakšava prodaju i upravljanje."
           }
-        ],
-        "expertise": {
-          "label": "Primenjeno u svakom projektu",
-          "ariaLabel": "Dodatna ekspertiza",
-          "items": [
-            {
-              "id": "ux",
-              "label": "UX/UI realizacija"
-            },
-            {
-              "id": "seo",
-              "label": "Tehnički SEO"
-            },
-            {
-              "id": "performance",
-              "label": "Optimizacija performansi"
-            },
-            {
-              "id": "integrations",
-              "label": "Integracije"
-            },
-            {
-              "id": "localization",
-              "label": "Lokalizacija"
-            },
-            {
-              "id": "qa",
-              "label": "QA i lansiranje"
-            }
-          ]
-        },
-        "cta": "Razgovarajmo o projektu"
+        ]
       },
       "about": {
+        "experienceLink": "Iskustvo i obrazovanje",
         "label": "Zašto sarađivati sa mnom",
         "title": "Promišljene odluke, precizna realizacija i jasna odgovornost.",
+        "titleHighlight": "Promišljene odluke, precizna realizacija",
         "intro": "Podjednako sam uključena u razumevanje poslovnog cilja i samu realizaciju-na početku postavljam prava pitanja, prepoznajem UX i tehničke rizike i svaku odluku sprovodim do rešenja spremnog za lansiranje.",
         "portraitAlt": "Portret Kristine Glišović",
         "differentiators": [
@@ -1253,10 +2230,16 @@
       "credibility": {
         "label": "Iskustvo i obrazovanje",
         "title": "Shopify specijalizacija oslonjena na inženjersku dubinu i akademska dostignuća.",
+        "titleHighlight": "inženjersku dubinu",
         "intro": "Moj profesionalni put povezuje aktuelni rad u Shopify agenciji sa vodećom ulogom u razvoju poslovno kritičnih softverskih sistema, uz akademski razvoj obeležen izuzetnim uspehom i ponovljenim zvaničnim priznanjima.",
         "current": "Trenutno",
         "present": "Danas",
-        "experienceTitle": "Profesionalno iskustvo",
+        "currentRole": "Trenutna uloga",
+        "experience": {
+          "title": "Profesionalno iskustvo",
+          "titleHighlight": "iskustvo",
+          "intro": "U JKP „Beogradski vodovod i kanalizacija“ razvijam interne aplikacije koje korisnici svakodnevno koriste. U Codersy-ju, agenciji koja je Shopify Plus partner, razvijam onlajn prodavnice za klijente, od izrade korisničkog interfejsa do isporuke."
+        },
         "roles": [
           {
             "id": "codersy",
@@ -1297,6 +2280,8 @@
         ],
         "education": {
           "title": "Obrazovanje i akademska dostignuća",
+          "titleHighlight": "akademska dostignuća",
+          "recognitionsTitle": "Akademska priznanja",
           "intro": "Kontinuirani akademski razvoj od praktične osnove u informacionim tehnologijama do master studija, praćen izuzetnim uspehom i zvaničnim priznanjima u dva odvojena akademska ciklusa.",
           "its": {
             "stage": "Master studije",
@@ -1357,6 +2342,7 @@
       "process": {
         "label": "Kako izgleda saradnja",
         "title": "Jasan put od prvog razgovora do lansiranja.",
+        "titleHighlight": "od prvog razgovora do lansiranja",
         "intro": "U svakom trenutku znate koje odluke donosimo, šta sledi i šta mi je potrebno sa vaše strane. Proces držim fokusiranim i uključujem vas onda kada je vaš doprinos važan.",
         "steps": [
           {
@@ -1385,14 +2371,15 @@
       "guarantee": {
         "label": "Lični standard",
         "title": "Za sve što obećam, ličnim imenom stojim iza toga.",
-        "primary": "Lično preuzimam odgovornost za kvalitet svakog projekta koji isporučim-od odluka koje donosimo tokom saradnje do detalja koji oblikuju završni rezultat. Rešenje treba da bude promišljeno, pouzdano i spremno za stvarnu upotrebu.",
+        "titleHighlight": "ličnim imenom stojim iza toga",
+        "primary": "Lično preuzimam odgovornost za kvalitet svakog projekta koji isporučim, od odluka koje donosimo tokom saradnje do detalja koji oblikuju završni rezultat. Rešenje treba da bude promišljeno, pouzdano i spremno za stvarnu upotrebu.",
         "followup": "Ako nešto zahteva doradu, dorađujem ga.",
         "role": "Web Developer · Shopify Specialist",
         "signatureNote": "Moj lični potpis na kvalitet, jasnu komunikaciju i odgovornu isporuku."
       },
       "contact": {
-        "label": "Započnimo razgovor",
-        "title": "Imate projekat na umu? Pišite mi.",
+        "label": "Kontaktirajte me",
+        "title": "Kako mogu da vam pomognem?",
         "intro": "Pišite mi šta razvijate, unapređujete ili pokušavate da rešite. Odgovoriću vam lično i jasno reći kako mogu da pomognem.",
         "emailLabel": "Pišite mi direktno",
         "emailAria": "Pošaljite email Kristini na hello@kristinaglisovic.dev",
@@ -1420,7 +2407,7 @@
               "label": "U čemu vam je potrebna pomoć?",
               "placeholder": "Izaberite tip projekta",
               "options": [
-                "Sajt po meri",
+                "Novi sajt",
                 "Web aplikacija / platforma",
                 "Shopify / E-commerce",
                 "Redizajn / unapređenja",
@@ -1488,6 +2475,24 @@
       }
     },
     "de": {
+      "sectionOverview": {
+        "label": "Seitenabschnitte",
+        "home": "Einführung",
+        "services": "Leistungen",
+        "process": "Ablauf",
+        "about": "Über mich",
+        "experience": "Erfahrung",
+        "testimonials": "Referenzen",
+        "guarantee": "Garantie",
+        "contact": "Kontakt",
+        "problems": "Hürden",
+        "work": "Arbeitsweise",
+        "quality": "Qualität",
+        "collaboration": "Zusammenarbeit",
+        "faq": "FAQ",
+        "paths": "Projektoptionen",
+        "caseStudy": "Fallstudie"
+      },
       "lang": "de",
       "meta": {
         "title": "Kristina Glišović | Webentwicklerin & Shopify-Spezialistin",
@@ -1511,7 +2516,7 @@
       "nav": {
         "primaryAria": "Hauptnavigation",
         "mobileAria": "Mobile Navigation",
-        "cta": "Projekt besprechen",
+        "cta": "Kontaktieren Sie mich",
         "items": [
           {
             "id": "services",
@@ -1539,6 +2544,12 @@
           }
         ]
       },
+      "featuredProjects": {
+        "title": "Ausgewählte Projekte",
+        "nextProject": "Nächstes Projekt",
+        "residences": "Interaktive Immobilienwebsite mit 3D-Wohnungsansicht",
+        "mystar": "Shopify-Onlineshop für Brillen mit Sehstärkeneingabe"
+      },
       "hero": {
         "badge": "Verfügbar für neue Projekte",
         "title": {
@@ -1561,7 +2572,7 @@
           },
           {
             "id": "contact",
-            "label": "Projekt besprechen"
+            "label": "Kontaktieren Sie mich"
           }
         ],
         "proof": [
@@ -1582,192 +2593,6 @@
           }
         ]
       },
-      "projects": {
-        "label": "Ausgewähltes Projekt",
-        "title": "MyStar - vom stationären Handel zum E-Commerce",
-        "intro": "Ich habe MyStar von Grund auf als zweisprachigen Shopify-Vertriebskanal von Staroptic für Brillen und Bestellungen von Brillen mit Sehstärke entwickelt.",
-        "metaAria": "Projektmetadaten",
-        "meta": [
-          {
-            "id": "storefront",
-            "label": "Shopify-Storefront"
-          },
-          {
-            "id": "role",
-            "label": "Alleinige Entwicklerin"
-          },
-          {
-            "id": "languages",
-            "label": "Serbisch & Englisch"
-          },
-          {
-            "id": "status",
-            "label": "Live / laufende Betreuung"
-          }
-        ],
-        "ownership": "Alleinige Entwicklerin · Von Grund auf umgesetzt",
-        "snapshot": [
-          {
-            "id": "challenge",
-            "title": "Herausforderung",
-            "copy": "Einen komplexen Brillenkatalog und den optischen Verkaufsprozess in ein klares Online-Erlebnis zu übersetzen."
-          },
-          {
-            "id": "role",
-            "title": "Meine Rolle",
-          "copy": "Shop-Architektur, Shopify- und Frontend-Entwicklung, UX/UI, Lokalisierung, Integrationen und Qualitätssicherung."
-          },
-          {
-            "id": "result",
-            "title": "Ergebnis",
-            "copy": "Ein zweisprachiger, responsiver Shopify-Vertriebskanal mit Online-Bestellung für Brillen mit Sehstärke."
-          }
-        ],
-        "overview": [
-          {
-            "id": "context",
-            "title": "Geschäftlicher Kontext",
-            "copy": "Staroptic hat MyStar als eigenständige Online-Marke mit eigenem Vertriebskanal eingeführt."
-          },
-          {
-            "id": "challenge",
-            "title": "Herausforderung",
-            "copy": "Ein komplexer Brillenkatalog und wesentliche Teile des stationären optischen Verkaufsprozesses brauchten eine klare Online-Struktur."
-          },
-          {
-            "id": "role",
-            "title": "Meine Rolle",
-          "copy": "Ich verantwortete Shop-Architektur, Shopify- und Frontend-Entwicklung, UX/UI, Lokalisierung, technisches SEO, App-Integration, Qualitätssicherung und laufende Verbesserungen."
-          }
-        ],
-        "highlightsAria": "Wichtige Details der Umsetzung",
-        "highlights": [
-          {
-            "id": "highlight-1",
-            "title": "Shop-Architektur",
-            "copy": "Eine klare Struktur verbindet Sonnenbrillen, Brillen mit Sehstärke sowie Damen- und Herrenkollektionen im gesamten Shop."
-          },
-          {
-            "id": "highlight-2",
-            "title": "Produktfindung",
-            "copy": "Kollektionen und Filter helfen Kundinnen und Kunden, den Katalog nach relevanten Brillenmerkmalen einzugrenzen."
-          },
-          {
-            "id": "highlight-3",
-            "title": "UX der Produktseite",
-            "copy": "Preise, Fassungsdetails, Größen und Kaufoptionen sind so strukturiert, dass Unsicherheiten reduziert werden."
-          }
-        ],
-        "prescription": {
-          "label": "Besondere Funktion",
-          "title": "Brillenbestellung mit Sehstärke, abgestimmt auf den realen Verkaufsprozess",
-          "summary": "Ich habe den Bestellablauf einer Drittanbieter-App für Brillen mit Sehstärke an den tatsächlichen Verkaufsprozess von Staroptic angepasst.",
-          "copy": "Ich habe eine Drittanbieter-App integriert und konfiguriert und den Ablauf an die Anforderungen von Staroptic sowie an die Informationen angepasst, die Kundinnen und Kunden bei der Bestellung einer Brille mit Sehstärke benötigen.",
-          "contributionsAria": "Beiträge zur Bestellung mit Sehstärke",
-          "contributions": [
-            {
-              "id": "contribution-1",
-              "label": "App-Integration"
-            },
-            {
-              "id": "contribution-2",
-              "label": "Konfiguration & Anpassung"
-            },
-            {
-              "id": "contribution-3",
-              "label": "UX-Ablauf"
-            },
-            {
-              "id": "contribution-4",
-              "label": "Zusammenarbeit mit dem Optikteam"
-            }
-          ]
-        },
-        "proof": {
-          "label": "Visueller Einblick"
-        },
-        "details": {
-          "title": "Mehr zu den Überlegungen hinter dem Online-Shop",
-          "copy": "Die UX der Bestellung mit Sehstärke wurde gemeinsam mit Mitarbeitenden von Staroptic definiert, damit der Online-Ablauf den realen optischen Verkaufsprozess widerspiegelt.",
-          "expand": "Mehr Details anzeigen",
-          "collapse": "Weniger anzeigen"
-        },
-        "visuals": {
-          "home": {
-            "alt": "Serbische MyStar-Startseite in einer Desktop-Browseransicht",
-            "caption": "Eigener Online-Shop für Staroptic"
-          },
-          "mobile": {
-            "alt": "Responsiver MyStar-Shop auf einem Mobilgerät"
-          },
-          "prescription": {
-            "alt": "MyStar-Oberfläche zur Auswahl der benötigten Sehkorrektur bei einer Brillenbestellung",
-            "caption": "Bestellablauf für Brillen mit Sehstärke"
-          },
-          "collection": {
-            "alt": "MyStar-Kollektion für Damenbrillen mit Sehstärke und Filtern für Farbe, Form und Material",
-            "caption": "Kollektionsarchitektur und Produktfindung"
-          },
-          "product": {
-            "alt": "MyStar-Produktseite für eine Brille mit Sehstärke mit Bildern, Preis und Bestellinformationen",
-            "caption": "Produktinformationen, klar strukturiert gegen Unsicherheiten"
-          }
-        },
-        "outcomes": {
-          "label": "Umgesetzt & laufend betreut",
-          "title": "Entwickelt, veröffentlicht und kontinuierlich weiterentwickelt.",
-          "items": [
-            {
-              "id": "outcome-1",
-              "label": "Aktiver Shopify-Vertriebskanal"
-            },
-            {
-              "id": "outcome-2",
-              "label": "Shop auf Serbisch & Englisch"
-            },
-            {
-              "id": "outcome-3",
-              "label": "Online-Bestellung mit Sehstärke"
-            },
-            {
-              "id": "outcome-4",
-              "label": "Responsive Nutzung auf Desktop und Mobilgeräten"
-            }
-          ]
-        },
-        "capabilitiesAria": "Projektkompetenzen",
-        "capabilities": [
-          {
-            "id": "capability-1",
-            "label": "Shopify-Entwicklung"
-          },
-          {
-            "id": "capability-2",
-            "label": "Frontend-Entwicklung"
-          },
-          {
-            "id": "capability-3",
-            "label": "Shop-Architektur"
-          },
-          {
-            "id": "capability-4",
-            "label": "UX/UI"
-          },
-          {
-            "id": "capability-5",
-            "label": "App-Integration"
-          },
-          {
-            "id": "capability-6",
-            "label": "Lokalisierung"
-          },
-          {
-            "id": "capability-7",
-            "label": "Technisches SEO"
-          }
-        ],
-        "cta": "MyStar besuchen"
-      },
       "testimonials": {
         "label": "Kundenstimmen",
         "title": "So fühlt sich die Zusammenarbeit mit mir an.",
@@ -1775,6 +2600,8 @@
         "previousLabel": "Vorherige Kundenstimme",
         "nextLabel": "Nächste Kundenstimme",
         "statusTemplate": "Kundenstimme {current} von {total}",
+        "readLabel": "Ganze Kundenstimme lesen",
+        "collapseLabel": "Weniger anzeigen",
         "verifiedLabel": "Verifizierter Kunde",
         "entries": [
           {
@@ -1816,8 +2643,15 @@
       "services": {
         "label": "Leistungen",
         "title": "Was möchten Sie entwickeln oder verbessern?",
+        "titleHighlight": "entwickeln oder verbessern",
+        "guide": {
+          "title": "Mehr zu den Leistungen",
+          "shopify": "Neue Shopify-Shops und Verbesserungen für bestehende Shops.",
+          "web": "Individuelle Websites und Redesigns für Ihr Unternehmen."
+        },
         "intro": "Von fokussierten Websites bis zu komplexen Plattformen und Online-Shops: Ich richte die Lösung am Problem, an den Nutzenden und an den Abläufen Ihres Unternehmens aus.",
         "groupLabels": {
+          "moreInfo": "Weitere Informationen",
           "bestFor": "Ideal für",
           "whatYouGet": "Das erhalten Sie"
         },
@@ -1825,54 +2659,54 @@
           {
             "id": "custom-websites",
             "eyebrow": "01 / Websites",
-            "title": "Individuelle Websites & Weblösungen",
-            "description": "Individuelle Websites, die auf die tatsächlichen Anforderungen Ihres Unternehmens abgestimmt sind.",
+            "title": "Webdesign & Redesign",
+            "description": "Übersichtliche Websites, auf denen Besucher schnell Informationen und Kontakt finden.",
             "points": [
               {
                 "id": "point-1",
-                "label": "Neue Websites oder strategische Redesigns"
+                "label": "Neue Websites und Redesigns"
               },
               {
                 "id": "point-2",
-                "label": "Produktionsreife Umsetzung"
+                "label": "Umsetzung bis zur Veröffentlichung"
               },
               {
                 "id": "point-3",
-                "label": "Individuelle Funktionen jenseits von Standardvorlagen"
+                "label": "Funktionen über Vorlagen hinaus"
               }
             ],
-            "solution": "Eine hochwertige, skalierbare Website, ausgerichtet an Ihren realen geschäftlichen Anforderungen."
+            "solution": "Eine professionelle Website, die mit Ihrem Unternehmen wächst."
           },
           {
             "id": "web-applications",
             "eyebrow": "02 / Webprodukte",
-            "title": "Webanwendungen & individuelle Plattformen",
-            "description": "Interaktive digitale Produkte, entwickelt rund um Nutzende, Daten und Arbeitsabläufe.",
+            "title": "Individuelle Webanwendungen",
+            "description": "Plattformen für Ihre Nutzer, Daten und täglichen Arbeitsabläufe.",
             "points": [
               {
                 "id": "point-1",
-                "label": "Interne Tools und operative Dashboards"
+                "label": "Interne Tools und Dashboards"
               },
               {
                 "id": "point-2",
-                "label": "Kundenportale und datenbasierte Oberflächen"
+                "label": "Kundenportale und Oberflächen"
               },
               {
                 "id": "point-3",
-                "label": "Individuelle Workflows, APIs und Plattformen"
+                "label": "Workflows, APIs und Integrationen"
               }
             ],
-            "solution": "Eine klare, wartbare Anwendung, abgestimmt auf den Arbeitsablauf, den sie unterstützen soll."
+            "solution": "Eine wartbare Anwendung, die Ihre täglichen Abläufe unterstützt."
           },
           {
             "id": "shopify",
             "eyebrow": "03 / E-Commerce",
-            "title": "Shopify- und E-Commerce-Entwicklung",
-            "description": "Online-Shops, ausgerichtet auf Kundenerlebnis und tägliche Abläufe.",
+            "title": "Shopify-Shop-Entwicklung",
+            "description": "Online-Shops für ein gutes Einkaufserlebnis und eine einfache Verwaltung.",
             "points": [
               {
                 "id": "point-1",
-                "label": "Shopify-Umsetzungen, Migrationen und Neustrukturierungen"
+                "label": "Neue Shops, Umbauten und Migrationen"
               },
               {
                 "id": "point-2",
@@ -1880,47 +2714,18 @@
               },
               {
                 "id": "point-3",
-                "label": "Performance, Lokalisierung und technisches SEO"
+                "label": "Ladezeit, Lokalisierung und technisches SEO"
               }
             ],
-            "solution": "Ein skalierbares E-Commerce-Erlebnis, das Verkauf und tägliche Shop-Verwaltung unterstützt."
+            "solution": "Ein skalierbarer Shop, der Verkauf und Verwaltung erleichtert."
           }
-        ],
-        "expertise": {
-          "label": "In jedem Projekt berücksichtigt",
-          "ariaLabel": "Ergänzende Kompetenzen",
-          "items": [
-            {
-              "id": "ux",
-              "label": "UX/UI-Umsetzung"
-            },
-            {
-              "id": "seo",
-              "label": "Technisches SEO"
-            },
-            {
-              "id": "performance",
-              "label": "Performance-Optimierung"
-            },
-            {
-              "id": "integrations",
-              "label": "Integrationen"
-            },
-            {
-              "id": "localization",
-              "label": "Lokalisierung"
-            },
-            {
-              "id": "qa",
-              "label": "Qualitätssicherung & Veröffentlichung"
-            }
-          ]
-        },
-        "cta": "Projekt besprechen"
+        ]
       },
       "about": {
+        "experienceLink": "Berufserfahrung und Ausbildung",
         "label": "Warum mit mir arbeiten?",
         "title": "Durchdachte Entscheidungen, präzise Umsetzung und klare Verantwortung.",
+        "titleHighlight": "Durchdachte Entscheidungen, präzise Umsetzung",
         "intro": "Ich behalte sowohl das Geschäftsziel als auch die Umsetzung im Blick, stelle früh die richtigen Fragen, erkenne UX- und technische Risiken und führe jede Entscheidung bis zu einem veröffentlichungsreifen Ergebnis.",
         "portraitAlt": "Porträt von Kristina Glišović",
         "differentiators": [
@@ -1953,10 +2758,16 @@
       "credibility": {
         "label": "Erfahrung & Ausbildung",
         "title": "Shopify-Spezialisierung, getragen von technischer Tiefe und akademischer Auszeichnung.",
+        "titleHighlight": "technischer Tiefe",
         "intro": "Mein beruflicher Weg verbindet aktuelle Shopify-Agenturerfahrung mit leitender Verantwortung in der Unternehmenssoftwareentwicklung und einer akademischen Laufbahn mit herausragenden Leistungen und mehrfacher offizieller Anerkennung.",
         "current": "Aktuell",
         "present": "Heute",
-        "experienceTitle": "Berufserfahrung",
+        "currentRole": "Aktuelle Position",
+        "experience": {
+          "title": "Berufserfahrung",
+          "titleHighlight": "erfahrung",
+          "intro": "Beim Belgrader Wasser- und Abwasserbetrieb entwickle ich interne Anwendungen, die täglich genutzt werden. Bei Codersy, einer Shopify-Plus-Partneragentur, entwickle ich Onlineshops für Kunden, von der Umsetzung der Benutzeroberfläche bis zur Übergabe."
+        },
         "roles": [
           {
             "id": "codersy",
@@ -1997,6 +2808,8 @@
         ],
         "education": {
           "title": "Ausbildung & akademische Auszeichnungen",
+          "titleHighlight": "akademische Auszeichnungen",
+          "recognitionsTitle": "Akademische Ehrungen",
           "intro": "Eine kontinuierliche Entwicklung von praxisorientierten Grundlagen der Informationstechnologie bis zum Masterabschluss, begleitet von herausragenden akademischen Leistungen und offiziellen Auszeichnungen in zwei Studienzyklen.",
           "its": {
             "stage": "Masterstudium",
@@ -2057,6 +2870,7 @@
       "process": {
         "label": "So arbeiten wir zusammen",
         "title": "Ein klarer Weg vom ersten Gespräch bis zur Veröffentlichung.",
+        "titleHighlight": "vom ersten Gespräch bis zur Veröffentlichung",
         "intro": "Sie wissen jederzeit, was entschieden wird, was als Nächstes ansteht und was ich von Ihnen benötige. Ich halte den Prozess fokussiert und beziehe Sie genau dann ein, wenn Ihr Input wichtig ist.",
         "steps": [
           {
@@ -2085,13 +2899,14 @@
       "guarantee": {
         "label": "Mein persönlicher Anspruch",
         "title": "Für alles, was ich verspreche, stehe ich ein.",
+        "titleHighlight": "stehe ich ein",
         "primary": "Ich übernehme persönlich Verantwortung für die Qualität jedes Projekts, das ich liefere - von den Entscheidungen im Prozess bis zu den Details, die das fertige Ergebnis prägen. Die Arbeit soll durchdacht, zuverlässig und für den realen Einsatz bereit sein.",
         "followup": "Wenn etwas verfeinert werden muss, verfeinere ich es.",
         "role": "Entwicklerin für Weblösungen · Shopify-Spezialistin",
         "signatureNote": "Mein persönliches Versprechen für Qualität, klare Kommunikation und konsequente Umsetzung."
       },
       "contact": {
-        "label": "Gespräch beginnen",
+        "label": "Kontaktieren Sie mich",
         "title": "Sie haben ein Projekt im Kopf? Schreiben Sie mir.",
         "intro": "Erzählen Sie mir, was Sie entwickeln, verbessern oder lösen möchten. Ich antworte persönlich und sage Ihnen, wie ich helfen kann.",
         "emailLabel": "Direkt per E-Mail schreiben",

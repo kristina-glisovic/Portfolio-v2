@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Generated file. Edit src/content.json and run npm run build. -->
+<!-- Generated file. Edit src/content.json and src/web-service-content.json and run npm run build. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kristinaglisovic.dev/</loc>
@@ -21,5 +21,47 @@
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://kristinaglisovic.dev/sr/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://kristinaglisovic.dev/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kristinaglisovic.dev/" />
+  </url>
+  <url>
+    <loc>https://kristinaglisovic.dev/services/shopify-development/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kristinaglisovic.dev/services/shopify-development/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kristinaglisovic.dev/de/shopify-entwicklung/" />
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://kristinaglisovic.dev/sr/izrada-shopify-prodavnica/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kristinaglisovic.dev/services/shopify-development/" />
+  </url>
+  <url>
+    <loc>https://kristinaglisovic.dev/de/shopify-entwicklung/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kristinaglisovic.dev/services/shopify-development/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kristinaglisovic.dev/de/shopify-entwicklung/" />
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://kristinaglisovic.dev/sr/izrada-shopify-prodavnica/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kristinaglisovic.dev/services/shopify-development/" />
+  </url>
+  <url>
+    <loc>https://kristinaglisovic.dev/sr/izrada-shopify-prodavnica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kristinaglisovic.dev/services/shopify-development/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kristinaglisovic.dev/de/shopify-entwicklung/" />
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://kristinaglisovic.dev/sr/izrada-shopify-prodavnica/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kristinaglisovic.dev/services/shopify-development/" />
+  </url>
+  <url>
+    <loc>https://kristinaglisovic.dev/services/web-development/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kristinaglisovic.dev/services/web-development/" />
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://kristinaglisovic.dev/sr/izrada-sajtova/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kristinaglisovic.dev/de/webentwicklung/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kristinaglisovic.dev/services/web-development/" />
+  </url>
+  <url>
+    <loc>https://kristinaglisovic.dev/sr/izrada-sajtova/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kristinaglisovic.dev/services/web-development/" />
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://kristinaglisovic.dev/sr/izrada-sajtova/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kristinaglisovic.dev/de/webentwicklung/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kristinaglisovic.dev/services/web-development/" />
+  </url>
+  <url>
+    <loc>https://kristinaglisovic.dev/de/webentwicklung/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kristinaglisovic.dev/services/web-development/" />
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://kristinaglisovic.dev/sr/izrada-sajtova/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kristinaglisovic.dev/de/webentwicklung/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kristinaglisovic.dev/services/web-development/" />
   </url>
 </urlset>

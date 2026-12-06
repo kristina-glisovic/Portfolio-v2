@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="{{attr:lang}}" class="performance-mode" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title data-content="meta.title"></title>
+  <meta name="description" content="" data-content-content="meta.description" />
+  <meta name="author" content="{{attr:shared.site.author}}" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="theme-color" content="{{attr:shared.site.themeColor}}" />
+  <link rel="canonical" href="{{attr:seo.canonical}}" />
+  {{seoHeadAlternates}}
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="" data-content-content="meta.title" />
+  <meta property="og:description" content="" data-content-content="meta.description" />
+  <meta property="og:site_name" content="{{attr:shared.site.name}}" />
+  <meta property="og:locale" content="{{attr:meta.ogLocale}}" />
+  {{ogAlternateLocales}}
+  <meta property="og:url" content="{{attr:seo.canonical}}" />
+  <meta property="og:image" content="{{attr:seo.ogImageUrl}}" />
+  <meta property="og:image:width" content="{{attr:shared.site.ogImageWidth}}" />
+  <meta property="og:image:height" content="{{attr:shared.site.ogImageHeight}}" />
+  <meta property="og:image:alt" content="{{attr:meta.ogImageAlt}}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="" data-content-content="meta.title" />
+  <meta name="twitter:description" content="" data-content-content="meta.description" />
+  <meta name="twitter:image" content="{{attr:seo.ogImageUrl}}" />
+  <meta name="twitter:image:alt" content="{{attr:meta.ogImageAlt}}" />
+  <link rel="icon" href="{{assetPrefix}}favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="{{assetPrefix}}favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="{{assetPrefix}}favicon-16.png" type="image/png" sizes="16x16" />
+  <link rel="icon" href="{{rootPrefix}}favicon.ico" type="image/x-icon" sizes="32x32" />
+  <link rel="apple-touch-icon" href="{{assetPrefix}}apple-touch-icon.png" sizes="180x180" />
+  <script type="application/ld+json">{{json:seo.jsonLd}}</script>
+  <style data-critical-css>{{criticalCss}}</style>
+  <link rel="preload" href="{{assetPrefix}}style.css?v=20261206-next-project" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="{{assetPrefix}}style.css?v=20261206-next-project"></noscript>
+</head>
+<body class="shopify-page web-page">
+  <a href="#main-content" class="skip-link" data-content="a11y.skip"></a>
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="{{homePath}}" class="nav-logo" aria-label="{{attr:shared.name}}">
+        <span class="nav-logo-mark" aria-hidden="true"><img class="nav-signature-svg" src="{{assetPrefix}}brand/signature-symbol-source.svg" alt="" width="61" height="50" /></span>
+        <span class="nav-logo-text">{{text:shared.name}}</span>
+      </a>
+      <nav class="nav-links" aria-label="" data-content-aria-label="nav.primaryAria">
+        <a href="{{homePath}}" data-content="nav.homeLabel"></a>
+        {{servicesNav:desktop}}
+        <a href="#work" data-content="nav.workLabel"></a>
+        <a href="#process" data-content="nav.processLabel"></a>
+        <a href="#faq" data-content="nav.faqLabel"></a>
+      </nav>
+      <div class="nav-right">
+        <div class="nav-controls">{{localeMenu:desktop}}</div>
+        <a href="{{contactPath}}" class="nav-cta" data-content="nav.cta"></a>
+        <button class="nav-hamburger" id="hamburger" aria-label="{{attr:ui.menuOpen}}" data-label-open="{{attr:ui.menuOpen}}" data-label-close="{{attr:ui.menuClose}}" aria-controls="nav-mobile" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <nav class="nav-mobile" id="nav-mobile" aria-hidden="true" aria-label="" data-content-aria-label="nav.mobileAria">
+    <div class="nav-mobile-panel">
+      <div class="nav-mobile-top">
+        <div class="nav-mobile-brand-row">
+          <a href="{{homePath}}" class="nav-mobile-brand"><span class="nav-logo-mark" aria-hidden="true"><img class="nav-signature-svg" src="{{assetPrefix}}brand/signature-symbol-source.svg" alt="" width="61" height="50" /></span><span class="nav-mobile-brand-name">{{text:shared.name}}</span></a>
+          <button class="nav-mobile-close" type="button" data-mobile-menu-close aria-label="{{attr:ui.menuClose}}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg></button>
+        </div>
+        <a href="{{contactPath}}" class="nav-mobile-cta" data-content="nav.cta"></a>
+      </div>
+      <div class="nav-mobile-links">
+        <a href="{{homePath}}" class="nav-mobile-link" data-content="nav.homeLabel"></a>
+        {{servicesNav:mobile}}
+        <a href="#work" class="nav-mobile-link" data-content="nav.workLabel"></a>
+        <a href="#process" class="nav-mobile-link" data-content="nav.processLabel"></a>
+        <a href="#faq" class="nav-mobile-link" data-content="nav.faqLabel"></a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content" tabindex="-1" data-section-overview="{{attr:sectionOverview.label}}">
+    <section class="web-hero" id="home" aria-labelledby="web-heading" data-section-label="{{attr:sectionOverview.home}}">
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div><div class="hero-orb hero-orb-2" aria-hidden="true"></div><div class="hero-grid" aria-hidden="true"></div>
+      <div class="container web-hero-inner">
+        <nav class="shopify-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="{{homePath}}"><svg class="shopify-breadcrumb-home" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.75 9 7.25-6 7.25 6v7.5a.75.75 0 0 1-.75.75H3.5a.75.75 0 0 1-.75-.75V9Z"/><path d="M7.5 17.25v-5.5h5v5.5"/></svg><span data-content="breadcrumb.home"></span></a></li><li><svg class="shopify-breadcrumb-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 2.5 3.5 3.5-3.5 3.5"/></svg><span aria-current="page" data-content="breadcrumb.current"></span></li></ol></nav>
+        <div class="web-hero-layout">
+          <div class="web-hero-copy"><h1 id="web-heading" data-service-title>{{heading:hero}}</h1><p class="web-hero-intro shopify-enter">{{webHeroIntro}}</p>{{webHeroSupport}}<div class="web-hero-actions shopify-enter"><a class="btn btn-primary" href="#contact"><span data-content="hero.primaryCta"></span><span aria-hidden="true">→</span></a></div></div>
+          <a class="web-hero-visual shopify-enter" href="#work" aria-label="{{attr:hero.visualLabel}}">
+            <div class="web-browser">
+              <div class="web-browser-top" aria-hidden="true">
+                <span class="project-browser-controls"><i></i><i></i><i></i></span>
+                <span class="project-browser-address">kg-residences-app.kristinaglisovic.dev</span>
+              </div>
+              <img class="web-browser-shot" src="{{assetPrefix}}projects/residences/desktop.webp" alt="{{attr:hero.desktopAlt}}" width="1360" height="820" fetchpriority="high" decoding="async">
+            </div>
+            <div class="web-phone phone-iphone-17-pro">
+              <div class="phone-display">
+                <img src="{{assetPrefix}}projects/residences/mobile.webp" alt="{{attr:hero.mobileAlt}}" width="390" height="690" decoding="async">
+              </div>
+              <span class="phone-left-buttons" aria-hidden="true"></span>
+              <span class="phone-right-buttons" aria-hidden="true"></span>
+            </div>
+            <span class="project-preview-caption">{{text:hero.visualLabel}} <span aria-hidden="true">↘</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <div class="divider" aria-hidden="true"></div>
+    <section class="web-section web-problems" id="challenges" aria-labelledby="web-problems-title" data-section-label="{{attr:sectionOverview.problems}}">
+      <div class="container">
+        <header class="web-problems-heading shopify-enter">
+          <p class="section-label section-overview-label" data-content="sectionOverview.problems"></p>
+          <h2 id="web-problems-title" data-service-title>{{heading:problems}}</h2>
+        </header>
+        <div class="web-problem-grid">{{webProblemCards}}</div>
+      </div>
+    </section>
+    <div class="divider" aria-hidden="true"></div>
+    <section class="web-section web-services" id="services" aria-labelledby="web-services-title" data-section-label="{{attr:sectionOverview.services}}"><div class="container"><header class="web-editorial-heading shopify-enter"><p class="section-label section-overview-label" data-content="sectionOverview.services"></p><h2 id="web-services-title" data-service-title>{{heading:services}}</h2><p class="web-section-intro" data-content="services.intro"></p></header><div class="web-services-layout"><div class="web-services-primary"><p class="web-overline" data-content="services.primaryLabel"></p>{{webPrimaryServices}}</div><div class="web-services-support"><p class="web-overline" data-content="services.supportLabel"></p>{{webSupportingServices}}</div></div></div></section>
+    <div class="divider" aria-hidden="true"></div>
+    <section class="web-section web-evolution" id="process" aria-labelledby="web-process-title" data-section-label="{{attr:sectionOverview.process}}">
+      <div class="container web-evolution-layout">
+        <header class="web-editorial-heading shopify-enter">
+          <p class="section-label section-overview-label" data-content="sectionOverview.process"></p>
+          <h2 id="web-process-title" data-service-title>{{heading:process}}</h2>
+        </header>
+        <ol class="web-evolution-steps" role="list">{{webProcessSteps}}</ol>
+      </div>
+    </section>
+    <div class="divider" aria-hidden="true"></div>
+    <section class="web-section web-work" id="work" aria-labelledby="web-work-title" data-section-label="{{attr:nav.workLabel}}">
+      <div class="container">
+        <header class="web-work-header shopify-enter">
+          <p class="section-label section-overview-label">{{text:work.label}}</p>
+          <h2 id="web-work-title" data-service-title><span class="gradient-text">{{text:work.title}}</span> <span class="web-work-subtitle">{{text:work.subtitle}}</span></h2>
+          <p class="web-work-intro">{{text:work.intro}}</p>
+        </header>
+        <div class="web-work-cover shopify-enter">
+          <div class="web-work-cover-frame">
+            <img class="web-work-cover-image" src="{{assetPrefix}}projects/kg-dev-residences.webp" alt="{{attr:work.coverAlt}}" width="1280" height="720" loading="lazy" decoding="async">
+            <div class="web-work-actions">
+              <a class="btn btn-primary" href="{{attr:shared.urls.kgResidences}}">{{text:work.projectLink}} <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="https://www.instagram.com/p/DgSxRXJAdwB/"><span aria-hidden="true">▷</span> {{text:work.reelLink}}</a>
+            </div>
+          </div>
+        </div>
+        <div class="web-work-story">{{webWorkStory}}</div>
+        {{projectGallery}}
+        {{relatedProject}}
+      </div>
+    </section>
+    <div class="divider" aria-hidden="true"></div>
+    <section class="web-section web-quality" id="quality" aria-labelledby="web-quality-title" data-section-label="{{attr:sectionOverview.quality}}">
+      <div class="container">
+        <header class="web-editorial-heading shopify-enter">
+          <p class="section-label section-overview-label" data-content="sectionOverview.quality"></p>
+          <h2 id="web-quality-title" data-service-title>{{heading:quality}}</h2>
+        </header>
+        <div class="web-quality-grid">
+          {{webQualityCards}}
+        </div>
+      </div>
+    </section>
+    <div class="divider" aria-hidden="true"></div>
+    <section class="web-section web-personal" id="collaboration" aria-labelledby="web-why-title" data-section-label="{{attr:sectionOverview.collaboration}}"><div class="container web-personal-layout"><header class="web-editorial-heading shopify-enter"><p class="section-label section-overview-label" data-content="sectionOverview.collaboration"></p><h2 id="web-why-title" data-service-title>{{heading:why}}</h2><p class="web-section-intro" data-content="why.intro"></p></header><div class="web-personal-list">{{webWhyRows}}</div></div></section>
+    <div class="divider" aria-hidden="true"></div>
+    <section class="shopify-section" id="faq" aria-labelledby="web-faq-title" data-section-label="{{attr:sectionOverview.faq}}"><div class="container shopify-faq-layout"><header class="shopify-section-header"><p class="section-label section-overview-label" data-content="sectionOverview.faq"></p><h2 id="web-faq-title" data-service-title>{{text:faq.title}}</h2></header><div class="shopify-faq-list">{{webFaqItems}}</div></div></section>
+    <div class="divider" aria-hidden="true"></div>
+    <section class="contact section" id="contact" aria-labelledby="web-contact-title" data-section-label="{{attr:sectionOverview.contact}}"><div class="container"><div class="contact-editorial"><header class="contact-copy"><div class="section-label section-overview-label reveal" data-content="sectionOverview.contact"></div><h2 class="section-title" id="web-contact-title" data-service-title>{{text:contactSection.title}}</h2><p class="contact-intro reveal reveal-delay-2" data-content="contactSection.copy"></p></header>{{contactDirect}}{{contactForm}}</div></div></section>
+  </main>
+  {{footer}}
+  <script src="{{assetPrefix}}main.js?v=20261206-project-gallery" defer></script>
+</body>
+</html>
