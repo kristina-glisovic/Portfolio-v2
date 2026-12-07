@@ -362,12 +362,12 @@
     gap: var(--service-hero-gap);
 }
 .shopify-page :is(.shopify-hero-inner, .web-hero-inner) > .shopify-breadcrumb { margin-bottom: 0; }
-:lang(sr) .shopify-page :is(.shopify-hero-inner, .web-hero-inner) > .shopify-breadcrumb {
+.shopify-page :is(.shopify-hero-inner, .web-hero-inner) > .shopify-breadcrumb {
     position: relative;
     inset-block-start: clamp(.625rem, 1.2vw, 1rem);
 }
 @media (max-width: 767px) {
-    :lang(sr) .shopify-page :is(.shopify-hero-inner, .web-hero-inner) > .shopify-breadcrumb {
+    .shopify-page :is(.shopify-hero-inner, .web-hero-inner) > .shopify-breadcrumb {
         inset-block-start: .125rem;
     }
 }
@@ -420,18 +420,18 @@
     .shopify-page .shopify-hero, .web-page .web-hero {
         padding-block: calc(var(--hero-nav-offset) - .5rem) 1.25rem;
     }
-    :lang(sr) .web-page .web-hero {
+    .web-page .web-hero {
         min-block-size: 0;
         padding-block-end: 1.75rem;
     }
     .shopify-page :is(.shopify-hero-inner, .web-hero-inner) { gap: .75rem; }
     .shopify-page .shopify-hero-layout { row-gap: 0; }
     .web-page .web-hero-layout { gap: 1rem; }
-    :lang(sr) .web-page .web-hero-layout {
+    .web-page .web-hero-layout {
         grid-template-areas: "visual" "copy";
     }
-    :lang(sr) .web-page .web-hero-visual { grid-area: visual; }
-    :lang(sr) .web-page .web-hero-copy { grid-area: copy; }
+    .web-page .web-hero-visual { grid-area: visual; }
+    .web-page .web-hero-copy { grid-area: copy; }
     .shopify-page .shopify-hero h1 {
         max-width: none;
         font-size: clamp(2rem, 9vw, 3rem);
@@ -457,26 +457,22 @@
         width: min(100%, 25rem);
         padding-block-end: 1rem;
     }
-    :not(:lang(sr)) .shopify-page .shopify-project-preview {
-        width: min(100%, 18rem);
-        padding-inline-end: 3.5rem;
-    }
-    :lang(sr) .shopify-page .shopify-project-preview { padding-inline-end: 1rem; }
-    :lang(sr) .shopify-page .shopify-project-desktop > img {
+    .shopify-page .shopify-project-preview { padding-inline-end: 1rem; }
+    .shopify-page .shopify-project-desktop > img {
         aspect-ratio: 1360 / 820;
         object-fit: cover;
         object-position: center top;
     }
-    :lang(sr) .shopify-project-preview .project-preview-caption { min-block-size: 2.7em; }
+    .shopify-project-preview .project-preview-caption { min-block-size: 2.7em; }
 }
 
 @media (max-width: 700px) {
-    .shopify-page .shopify-hero, :lang(sr) .web-page .web-hero {
+    .shopify-page .shopify-hero, .web-page .web-hero {
         padding-block: calc(var(--hero-nav-offset) - 1rem) 2rem;
     }
-    :lang(sr) .web-page .web-hero { padding-block-end: 2.5rem; }
-    .shopify-page .shopify-hero-inner, :lang(sr) .web-page .web-hero-inner { gap: 1.15rem; }
-    :lang(sr) .web-page .web-hero-visual { margin-block-start: .35rem; }
+    .web-page .web-hero { padding-block-end: 2.5rem; }
+    .shopify-page .shopify-hero-inner, .web-page .web-hero-inner { gap: 1.15rem; }
+    .web-page .web-hero-visual { margin-block-start: .35rem; }
     .shopify-page .shopify-hero h1 { margin-block-start: 1rem; }
     .shopify-page .shopify-hero-intro { margin-block-start: 1.1rem; }
     .shopify-page .shopify-hero-support { margin-block-start: .95rem; }
