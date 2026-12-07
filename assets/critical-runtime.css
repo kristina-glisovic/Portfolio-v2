@@ -1,3 +1,16 @@
+/* Align the language flag and code before the deferred stylesheet loads. */
+.language-menu-code {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+}
+
+.language-menu-code img {
+    flex: 0 0 auto;
+    object-fit: contain;
+    border-radius: 2px;
+}
+
 /* Runtime-added line wrappers must be styled before the deferred stylesheet arrives. */
 .scroll-line-reveal.is-line-enhanced {
     display: grid;
